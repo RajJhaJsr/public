@@ -1,0 +1,13 @@
+target/
+.idea/
+*.iml
+.env
+/reports/
+lab-data/
+node_modules/
+.promptfoo/
+.env.*
+!.env.example
+.local/
+hs_err_pid*.log
+replay_pid*.log

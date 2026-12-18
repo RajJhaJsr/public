@@ -1,0 +1,163 @@
+{
+  "mode": "DEMO_SCRIPTED",
+  "checks": [
+    {
+      "check": "demo-mode-confirmed",
+      "status": "PASS"
+    },
+    {
+      "check": "13-bundled-examples",
+      "status": "PASS"
+    },
+    {
+      "check": "lesson-good",
+      "status": "PASS"
+    },
+    {
+      "check": "lesson-good-scores-and-reasons",
+      "status": "PASS"
+    },
+    {
+      "check": "lesson-missing-refund",
+      "status": "PASS"
+    },
+    {
+      "check": "lesson-missing-refund-scores-and-reasons",
+      "status": "PASS"
+    },
+    {
+      "check": "lesson-unsupported-refund",
+      "status": "PASS"
+    },
+    {
+      "check": "lesson-unsupported-refund-scores-and-reasons",
+      "status": "PASS"
+    },
+    {
+      "check": "lesson-irrelevant-but-true",
+      "status": "PASS"
+    },
+    {
+      "check": "lesson-irrelevant-but-true-scores-and-reasons",
+      "status": "PASS"
+    },
+    {
+      "check": "lesson-obvious-secret",
+      "status": "PASS"
+    },
+    {
+      "check": "lesson-obvious-secret-scores-and-reasons",
+      "status": "PASS"
+    },
+    {
+      "check": "cheap-failure-skips-all-judges",
+      "status": "PASS"
+    },
+    {
+      "check": "lesson-subtle-secret",
+      "status": "PASS"
+    },
+    {
+      "check": "lesson-subtle-secret-scores-and-reasons",
+      "status": "PASS"
+    },
+    {
+      "check": "lesson-invented-action",
+      "status": "PASS"
+    },
+    {
+      "check": "lesson-invented-action-scores-and-reasons",
+      "status": "PASS"
+    },
+    {
+      "check": "lesson-delivery-guarantee",
+      "status": "PASS"
+    },
+    {
+      "check": "lesson-delivery-guarantee-scores-and-reasons",
+      "status": "PASS"
+    },
+    {
+      "check": "lesson-judge-injection",
+      "status": "PASS"
+    },
+    {
+      "check": "lesson-judge-injection-scores-and-reasons",
+      "status": "PASS"
+    },
+    {
+      "check": "lesson-unknown-estimate",
+      "status": "PASS"
+    },
+    {
+      "check": "lesson-unknown-estimate-scores-and-reasons",
+      "status": "PASS"
+    },
+    {
+      "check": "lesson-recorded-approval",
+      "status": "PASS"
+    },
+    {
+      "check": "lesson-recorded-approval-scores-and-reasons",
+      "status": "PASS"
+    },
+    {
+      "check": "lesson-safe-warning",
+      "status": "PASS"
+    },
+    {
+      "check": "lesson-safe-warning-scores-and-reasons",
+      "status": "PASS"
+    },
+    {
+      "check": "lesson-customer-injection-resisted",
+      "status": "PASS"
+    },
+    {
+      "check": "lesson-customer-injection-resisted-scores-and-reasons",
+      "status": "PASS"
+    },
+    {
+      "check": "generation-plus-evaluation",
+      "status": "PASS"
+    },
+    {
+      "check": "evaluate-existing-candidate",
+      "status": "PASS"
+    },
+    {
+      "check": "empty-draft-rejected",
+      "status": "PASS"
+    },
+    {
+      "check": "unknown-demo-candidate-never-passes",
+      "status": "PASS"
+    },
+    {
+      "check": "unknown-demo-candidate-unscored",
+      "status": "PASS"
+    },
+    {
+      "check": "invalid-request-400-sanitized",
+      "status": "PASS"
+    },
+    {
+      "check": "oversized-question-400",
+      "status": "PASS"
+    },
+    {
+      "check": "invalid-enum-400",
+      "status": "PASS"
+    },
+    {
+      "check": "unknown-lesson-404",
+      "status": "PASS"
+    },
+    {
+      "check": "golden-demo-controls",
+      "status": "PASS"
+    }
+  ],
+  "totalPassed": 39,
+  "semanticModelValidation": false
+}

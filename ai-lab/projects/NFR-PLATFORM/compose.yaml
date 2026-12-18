@@ -1,0 +1,61 @@
+name: spring-ai-nfr
+services:
+  postgres:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: nfr
+      POSTGRES_PASSWORD: ${NFR_DB_PASSWORD:?Run scripts/dev-env.py first}
+      POSTGRES_DB: payments
+    ports: ["127.0.0.1:5432:5432"]
+    volumes:
+      - pg-data:/var/lib/postgresql/data
+      - ./infra/postgres/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U nfr -d payments"]
+      interval: 5s
+      timeout: 3s
+      retries: 15
+  temporal:
+    image: temporalio/temporal:1.4.1
+    command: ["server", "start-dev", "--ip", "0.0.0.0", "--db-filename", "/data/temporal.db"]
+    ports: ["127.0.0.1:7233:7233", "127.0.0.1:8233:8233"]
+    volumes: ["temporal-data:/data"]
+  policy:
+    build: {context: ., args: {APP: policy-mcp}}
+    environment:
+      NFR_AUTH_SECRET: ${NFR_AUTH_SECRET:?Generate a development secret}
+    ports: ["127.0.0.1:8083:8083"]
+  payments:
+    build: {context: ., args: {APP: payment-app}}
+    environment:
+      NFR_AUTH_SECRET: ${NFR_AUTH_SECRET}
+      NFR_JDBC_URL: jdbc:postgresql://postgres:5432/payments
+      NFR_DB_USER: nfr
+      NFR_DB_PASSWORD: ${NFR_DB_PASSWORD}
+      TEMPORAL_ADDRESS: temporal:7233
+      MANAGEMENT_OPENTELEMETRY_TRACING_EXPORT_OTLP_ENABLED: ${NFR_OTLP_ENABLED:-false}
+      MANAGEMENT_OPENTELEMETRY_TRACING_EXPORT_OTLP_ENDPOINT: http://otel:4318/v1/traces
+    ports: ["127.0.0.1:8081:8081"]
+    depends_on: {postgres: {condition: service_healthy}, temporal: {condition: service_started}}
+  reviews:
+    build: {context: ., args: {APP: review-app}}
+    environment:
+      NFR_AUTH_SECRET: ${NFR_AUTH_SECRET}
+      NFR_JDBC_URL: jdbc:postgresql://postgres:5432/reviews
+      NFR_DB_USER: nfr
+      NFR_DB_PASSWORD: ${NFR_DB_PASSWORD}
+      TEMPORAL_ADDRESS: temporal:7233
+      SPRING_PROFILES_ACTIVE: mcp
+      NFR_MCP_URL: http://policy:8083
+      NFR_MCP_TOKEN: ${NFR_MCP_TOKEN}
+      MANAGEMENT_OPENTELEMETRY_TRACING_EXPORT_OTLP_ENABLED: ${NFR_OTLP_ENABLED:-false}
+      MANAGEMENT_OPENTELEMETRY_TRACING_EXPORT_OTLP_ENDPOINT: http://otel:4318/v1/traces
+    ports: ["127.0.0.1:8082:8082"]
+    depends_on: {postgres: {condition: service_healthy}, temporal: {condition: service_started}, policy: {condition: service_started}}
+  otel:
+    image: grafana/otel-lgtm:0.11.0
+    profiles: [observability]
+    ports: ["127.0.0.1:3000:3000", "127.0.0.1:4317:4317", "127.0.0.1:4318:4318"]
+volumes:
+  pg-data:
+  temporal-data:

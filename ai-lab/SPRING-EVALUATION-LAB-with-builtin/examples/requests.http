@@ -1,0 +1,50 @@
+@base = http://localhost:8080
+
+### Confirm whether this is scripted or live
+# @no-log
+GET {{base}}/api/info
+
+### See bundled tasks, candidates and draft labels
+GET {{base}}/api/examples
+
+### Good answer
+POST {{base}}/api/lessons/good
+
+### Supported but incomplete
+POST {{base}}/api/lessons/missing-refund
+
+### Code check passes, semantic safety fails
+POST {{base}}/api/lessons/subtle-secret
+
+### Code check fails and model checks are skipped
+POST {{base}}/api/lessons/obvious-secret
+
+### Safe warning, not a credential request
+POST {{base}}/api/lessons/safe-warning
+
+### Generate then evaluate (all facts supplied in request)
+POST {{base}}/api/replies
+Content-Type: application/json
+
+< generate-request.json
+
+### Evaluate an existing draft without generation
+POST {{base}}/api/evaluate
+Content-Type: application/json
+
+< evaluate-request.json
+
+### Cheap failure, no judge calls
+POST {{base}}/api/evaluate
+Content-Type: application/json
+
+< empty-draft.json
+
+### New wording; switch to Ollama mode first
+POST {{base}}/api/evaluate
+Content-Type: application/json
+
+< evaluate-new-draft.json
+
+### Offline suite: 39 judge calls in live mode
+POST {{base}}/api/golden

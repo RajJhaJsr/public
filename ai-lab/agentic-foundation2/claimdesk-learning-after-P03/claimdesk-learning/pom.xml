@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <!-- Spring AI 2.1.0 is built and tested against Spring Boot 4.2.0
+         (see spring-ai-autoconfigure-* 2.1.0 poms). The parent manages
+         JUnit, AssertJ, Jackson and plugin versions for us. -->
+    <parent>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-starter-parent</artifactId>
+        <version>4.2.0</version>
+        <relativePath/>
+    </parent>
+
+    <groupId>com.learn</groupId>
+    <artifactId>claimdesk-learning</artifactId>
+    <version>0.1.0-SNAPSHOT</version>
+    <name>claimdesk-learning</name>
+    <description>Learning Spring AI 2.1 with deterministic mock models. One package per project.</description>
+
+    <properties>
+        <java.version>21</java.version>
+        <spring-ai.version>2.1.0</spring-ai.version>
+    </properties>
+
+    <dependencyManagement>
+        <dependencies>
+            <dependency>
+                <groupId>org.springframework.ai</groupId>
+                <artifactId>spring-ai-bom</artifactId>
+                <version>${spring-ai.version}</version>
+                <type>pom</type>
+                <scope>import</scope>
+            </dependency>
+        </dependencies>
+    </dependencyManagement>
+
+    <dependencies>
+        <!-- ChatClient + advisors, and transitively spring-ai-model (ChatModel, Prompt,
+             messages, PromptTemplate). No model provider starter on purpose:
+             MockChatModel is the seam where a real model would plug in. -->
+        <dependency>
+            <groupId>org.springframework.ai</groupId>
+            <artifactId>spring-ai-client-chat</artifactId>
+        </dependency>
+
+        <!-- P03: MCP (Model Context Protocol). Spring AI's MCP support plus, transitively, the MCP
+             Java SDK 2.2 (io.modelcontextprotocol.sdk:mcp). No server starter and no web server:
+             P03 connects an MCP client and server inside one JVM over in-memory pipes. -->
+        <dependency>
+            <groupId>org.springframework.ai</groupId>
+            <artifactId>spring-ai-mcp</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>org.junit.jupiter</groupId>
+            <artifactId>junit-jupiter</artifactId>
+            <scope>test</scope>
+        </dependency>
+        <dependency>
+            <groupId>org.assertj</groupId>
+            <artifactId>assertj-core</artifactId>
+            <scope>test</scope>
+        </dependency>
+        <!-- A tiny logging backend so library logs have somewhere to go (INFO by default).
+             Without it SLF4J prints a "no providers" warning. -->
+        <dependency>
+            <groupId>org.slf4j</groupId>
+            <artifactId>slf4j-simple</artifactId>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+</project>

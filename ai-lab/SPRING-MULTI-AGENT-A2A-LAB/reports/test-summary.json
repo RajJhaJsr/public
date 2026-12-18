@@ -1,0 +1,60 @@
+{
+  "verifiedDate": "2026-10-30",
+  "javaTestsPassed": 53,
+  "javaTestsFailed": 0,
+  "e2eAssertionsPassed": 60,
+  "realJvmProcesses": 3,
+  "reasoningMode": "DEMO_SCRIPTED",
+  "liveModelInferenceTested": false,
+  "ollamaHttpStubTested": true,
+  "suites": [
+    {
+      "name": "com.example.agents.ContextAndPolicyTest",
+      "tests": "17",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.048"
+    },
+    {
+      "name": "com.example.agents.CoordinatorTest",
+      "tests": "8",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "1.367"
+    },
+    {
+      "name": "com.example.agents.GatewayBoundaryTest",
+      "tests": "3",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.447"
+    },
+    {
+      "name": "com.example.agents.OllamaContractTest",
+      "tests": "4",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.368"
+    },
+    {
+      "name": "com.example.agents.SdkInteroperabilityTest",
+      "tests": "8",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "1.999"
+    },
+    {
+      "name": "com.example.agents.TaskEngineTest",
+      "tests": "13",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.632"
+    }
+  ]
+}

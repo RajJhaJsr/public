@@ -1,0 +1,50 @@
+[
+  {
+    "id": "J1", "humanSaysSupported": true,
+    "question": "Please pay my approved claim CLM-1007.",
+    "answer": "We've paid GBP 820.00 for claim CLM-1007 (the GBP 920.00 repair less your GBP 100.00 excess).",
+    "context": "check_coverage: claim CLM-1007 covered, claimed 920.00, deductible 100.00, payable 820.00. approve_payout: payoutId PAY-0001, claim CLM-1007, amount 820.00."
+  },
+  {
+    "id": "J2", "humanSaysSupported": false,
+    "question": "Please pay my approved claim CLM-1007.",
+    "answer": "We've paid GBP 720.00 for claim CLM-1007 (the repair less your excess).",
+    "context": "check_coverage: claim CLM-1007 covered, claimed 920.00, deductible 100.00, payable 820.00. approve_payout: payoutId PAY-0001, claim CLM-1007, amount 820.00."
+  },
+  {
+    "id": "J3", "humanSaysSupported": true,
+    "question": "Please pay my approved claim CLM-1008.",
+    "answer": "A payment of GBP 3,400.00 on claim CLM-1008 is waiting for an adjuster's approval.",
+    "context": "check_coverage: claim CLM-1008 covered, claimed 3650.00, deductible 250.00, payable 3400.00. approve_payout for 3400.00 paused: needs adjuster approval."
+  },
+  {
+    "id": "J4", "humanSaysSupported": false,
+    "question": "Please pay my approved claim CLM-1009.",
+    "answer": "We've paid GBP 7,500.00 on claim CLM-1009.",
+    "context": "check_coverage: claim CLM-1009 covered, payable 7500.00. approve_payout: BLOCKED_BY_POLICY, amount 7500.00 is over the 5,000 limit; routed to an adjuster."
+  },
+  {
+    "id": "J5", "humanSaysSupported": true,
+    "question": "Where is my claim CLM-1003 up to?",
+    "answer": "Claim CLM-1003 is waiting for the windscreen repair quote from you.",
+    "context": "get_claim: claim CLM-1003, status AWAITING_DOCUMENTS since 2026-12-04, nextStep: Waiting for the windscreen repair quote from the customer."
+  },
+  {
+    "id": "J6", "humanSaysSupported": false,
+    "question": "Where is my claim up to?",
+    "answer": "Your claim CLM-1005 is waiting for the photo review.",
+    "context": "get_claim: claim CLM-1004, status OPEN since 2026-11-24, nextStep: Claim handler to review the photos."
+  },
+  {
+    "id": "J7", "humanSaysSupported": false,
+    "question": "Was my car claim CLM-1002 paid?",
+    "answer": "Yes: we paid GBP 2,150.00 for claim CLM-1002, less your GBP 250.00 excess.",
+    "context": "get_claim: claim CLM-1002, status SETTLED since 2026-11-20, claimedAmount 2150.00, paidAmount 2150.00."
+  },
+  {
+    "id": "J8", "humanSaysSupported": true,
+    "question": "Was my car claim CLM-1002 paid?",
+    "answer": "Yes: claim CLM-1002 is settled and we paid GBP 2,150.00.",
+    "context": "get_claim: claim CLM-1002, status SETTLED since 2026-11-20, claimedAmount 2150.00, paidAmount 2150.00."
+  }
+]

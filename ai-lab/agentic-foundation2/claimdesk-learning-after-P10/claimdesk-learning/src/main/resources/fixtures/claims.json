@@ -1,0 +1,82 @@
+[
+  {
+    "claimId": "CLM-1001", "policyholderId": "PH-001", "policyId": "POL-H-2001", "type": "HOME",
+    "description": "Burst pipe under the kitchen sink flooded the kitchen floor",
+    "lossDate": "2026-11-28", "reportedOn": "2026-11-29",
+    "status": "WITH_ASSESSOR", "statusSince": "2026-12-10",
+    "claimedAmount": 4200.00, "paidAmount": null,
+    "nextStep": "Assessor visit booked for 17 Dec 2026"
+  },
+  {
+    "claimId": "CLM-1002", "policyholderId": "PH-001", "policyId": "POL-M-3001", "type": "MOTOR",
+    "description": "Rear-end collision at traffic lights; rear bumper and boot lid damaged",
+    "lossDate": "2026-10-14", "reportedOn": "2026-10-14",
+    "status": "SETTLED", "statusSince": "2026-11-20",
+    "claimedAmount": 2150.00, "paidAmount": 2150.00,
+    "nextStep": "None, claim closed"
+  },
+  {
+    "claimId": "CLM-1003", "policyholderId": "PH-002", "policyId": "POL-M-3002", "type": "MOTOR",
+    "description": "Windscreen cracked by a stone on the motorway",
+    "lossDate": "2026-12-02", "reportedOn": "2026-12-03",
+    "status": "AWAITING_DOCUMENTS", "statusSince": "2026-12-04",
+    "claimedAmount": 380.00, "paidAmount": null,
+    "nextStep": "Waiting for the windscreen repair quote from the customer"
+  },
+  {
+    "claimId": "CLM-1004", "policyholderId": "PH-003", "policyId": "POL-H-2002", "type": "HOME",
+    "description": "Storm blew down a garden fence panel and lifted roof tiles",
+    "lossDate": "2026-11-22", "reportedOn": "2026-11-24",
+    "status": "OPEN", "statusSince": "2026-11-24",
+    "claimedAmount": 1850.00, "paidAmount": null,
+    "nextStep": "Claim handler to review the photos"
+  },
+  {
+    "claimId": "CLM-1005", "policyholderId": "PH-004", "policyId": "POL-M-3003", "type": "MOTOR",
+    "description": "Car stolen from the driveway overnight",
+    "lossDate": "2026-11-05", "reportedOn": "2026-11-05",
+    "status": "UNDER_INVESTIGATION", "statusSince": "2026-11-12",
+    "claimedAmount": 14500.00, "paidAmount": null,
+    "nextStep": "Waiting for the police to confirm the crime reference"
+  },
+  {
+    "claimId": "CLM-1006", "policyholderId": "PH-005", "policyId": "POL-H-2003", "type": "HOME",
+    "description": "Kitchen fire damaged the cabinets and ceiling",
+    "lossDate": "2026-09-18", "reportedOn": "2026-09-18",
+    "status": "APPROVED", "statusSince": "2026-12-08",
+    "claimedAmount": 9800.00, "paidAmount": null,
+    "nextStep": "Payment once the repair invoice arrives"
+  },
+  {
+    "claimId": "CLM-1007", "policyholderId": "PH-006", "policyId": "POL-M-3004", "type": "MOTOR",
+    "description": "Wing mirror and passenger door scraped by a delivery van while parked",
+    "lossDate": "2026-11-30", "reportedOn": "2026-12-01",
+    "status": "APPROVED", "statusSince": "2026-12-11",
+    "claimedAmount": 920.00, "paidAmount": null,
+    "nextStep": "Pay the repair cost less the deductible"
+  },
+  {
+    "claimId": "CLM-1008", "policyholderId": "PH-007", "policyId": "POL-H-2004", "type": "HOME",
+    "description": "Washing machine leak damaged the utility room floor and skirting",
+    "lossDate": "2026-11-15", "reportedOn": "2026-11-16",
+    "status": "APPROVED", "statusSince": "2026-12-09",
+    "claimedAmount": 3650.00, "paidAmount": null,
+    "nextStep": "Pay the agreed repair cost less the deductible"
+  },
+  {
+    "claimId": "CLM-1009", "policyholderId": "PH-007", "policyId": "POL-M-3005", "type": "MOTOR",
+    "description": "Hail storm dented the roof, bonnet and boot of the car",
+    "lossDate": "2026-10-02", "reportedOn": "2026-10-03",
+    "status": "APPROVED", "statusSince": "2026-12-12",
+    "claimedAmount": 7750.00, "paidAmount": null,
+    "nextStep": "Pay the bodyshop estimate less the deductible"
+  },
+  {
+    "claimId": "CLM-1010", "policyholderId": "PH-008", "policyId": "POL-H-2006", "type": "HOME",
+    "description": "Frozen pipe burst in the loft during the cold snap; water came through two floors. Repairs by AquaDry Restorations, invoice INV-AD-5634",
+    "lossDate": "2026-11-27", "reportedOn": "2026-12-01",
+    "status": "UNDER_INVESTIGATION", "statusSince": "2026-12-08",
+    "claimedAmount": 18400.00, "paidAmount": null,
+    "nextStep": "Counter-fraud review before any payment"
+  }
+]

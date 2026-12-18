@@ -1,0 +1,38 @@
+{
+  "document": {
+    "filename": "claim-form-CLM-1001.pdf",
+    "md_content": "## Kestrel Mutual\n\n## Home Insurance Claim Form\n\n## 1. Policyholder details\n\nName: Priya Shah\n\nPolicyholder ID: PH-001\n\nPolicy number: POL-H-2001\n\nPostcode: LS6 2AB\n\n## 2. Claim details\n\nClaim number: CLM-1001\n\nDate of loss: 28 November 2026\n\nDate reported: 29 November 2026\n\nCause of loss: Burst pipe under the kitchen sink flooded the kitchen floor.\n\n## 3. Items claimed\n\n| Item                         | Supplier         |   Amount (GBP) |\n|------------------------------|------------------|----------------|\n| Kitchen flooring replacement | Leeds Floors Ltd |       2,450.00 |\n| Kitchen base units           | HomeFit Kitchens |       1,180.00 |\n| Emergency plumber call-out   | AquaFix Plumbing |         320.00 |\n| Dehumidifier hire (7 days)   | DryRight Hire    |         250.00 |\n| Total                        |                  |       4,200.00 |\n\n## 4. Declaration\n\nI declare that the information in this form is true and complete.\n\nSigned: Priya Shah Date: 29 November 2026",
+    "json_content": null,
+    "html_content": null,
+    "text_content": null,
+    "doctags_content": null,
+    "doclang_content": null
+  },
+  "status": "success",
+  "errors": [],
+  "processing_time": 7.040879323000013,
+  "timings": {},
+  "confidence": {
+    "parse_score": 1,
+    "layout_score": 0.9076595485210419,
+    "table_score": null,
+    "ocr_score": null,
+    "mean_score": 0.953829774260521,
+    "low_score": 0.9122765710949898,
+    "mean_grade": "excellent",
+    "low_grade": "excellent",
+    "pages": {
+      "1": {
+        "parse_score": 1,
+        "layout_score": 0.9076595485210419,
+        "table_score": null,
+        "ocr_score": null,
+        "mean_score": 0.953829774260521,
+        "low_score": 0.9122765710949898,
+        "mean_grade": "excellent",
+        "low_grade": "excellent",
+        "pages": {}
+      }
+    }
+  }
+}

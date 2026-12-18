@@ -1,0 +1,49 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: nfr-payments, labels: {app: nfr-payments}}
+spec:
+  replicas: 2
+  selector: {matchLabels: {app: nfr-payments}}
+  strategy: {type: RollingUpdate, rollingUpdate: {maxUnavailable: 0, maxSurge: 1}}
+  template:
+    metadata: {labels: {app: nfr-payments}}
+    spec:
+      terminationGracePeriodSeconds: 45
+      automountServiceAccountToken: false
+      securityContext: {runAsNonRoot: true, runAsUser: 10001, fsGroup: 10001, seccompProfile: {type: RuntimeDefault}}
+      containers:
+        - name: app
+          image: nfr-payments:1.0.0
+          imagePullPolicy: IfNotPresent
+          envFrom: [{secretRef: {name: nfr-payments-config}}]
+          env:
+            - {name: SPRING_PROFILES_ACTIVE, value: production}
+          ports: [{name: http, containerPort: 8081}]
+          resources: {requests: {cpu: 500m, memory: 768Mi}, limits: {cpu: "2", memory: 1536Mi}}
+          securityContext: {allowPrivilegeEscalation: false, readOnlyRootFilesystem: true, capabilities: {drop: [ALL]}}
+          volumeMounts: [{name: tmp, mountPath: /tmp}, {name: temporal-tls, mountPath: /etc/temporal, readOnly: true}]
+          startupProbe: {httpGet: {path: /actuator/health/liveness, port: http}, periodSeconds: 5, failureThreshold: 30}
+          readinessProbe: {httpGet: {path: /actuator/health/readiness, port: http}, periodSeconds: 5}
+          livenessProbe: {httpGet: {path: /actuator/health/liveness, port: http}, periodSeconds: 10}
+      volumes: [{name: tmp, emptyDir: {sizeLimit: 128Mi}}, {name: temporal-tls, secret: {secretName: nfr-temporal-tls}}]
+      topologySpreadConstraints:
+        - {maxSkew: 1, topologyKey: kubernetes.io/hostname, whenUnsatisfiable: ScheduleAnyway, labelSelector: {matchLabels: {app: nfr-payments}}}
+---
+apiVersion: v1
+kind: Service
+metadata: {name: nfr-payments}
+spec: {selector: {app: nfr-payments}, ports: [{port: 8081, targetPort: http}]}
+---
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata: {name: nfr-payments}
+spec: {minAvailable: 1, selector: {matchLabels: {app: nfr-payments}}}
+---
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata: {name: nfr-payments}
+spec:
+  scaleTargetRef: {apiVersion: apps/v1, kind: Deployment, name: nfr-payments}
+  minReplicas: 2
+  maxReplicas: 4
+  metrics: [{type: Resource, resource: {name: cpu, target: {type: Utilization, averageUtilization: 65}}}]

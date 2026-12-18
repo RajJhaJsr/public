@@ -1,0 +1,49 @@
+@baseUrl = http://localhost:8080
+
+### 1. Backend and corpus counts
+GET {{baseUrl}}/api/status
+
+### 2. Original documents
+GET {{baseUrl}}/api/documents
+
+### 3. Structural children
+GET {{baseUrl}}/api/children?documentId=wire-review
+
+### 4. Parents (ordinary source text; not embedded)
+GET {{baseUrl}}/api/parents?documentId=wire-review
+
+### 5. Same child search, two contexts
+POST {{baseUrl}}/api/compare
+Content-Type: application/json
+
+{"query":"client callback verification","topK":1}
+
+### 6. Table headers, units, scope, and note
+POST {{baseUrl}}/api/retrieve
+Content-Type: application/json
+
+{"query":"threshold table","mode":"STRUCTURAL","topK":1}
+
+### 7. Parent adds prerequisites and restrictions
+POST {{baseUrl}}/api/compare
+Content-Type: application/json
+
+{"query":"restart steps","topK":1}
+
+### 8. Unknown topic (empty in keyword demo; vector search may still find neighbors)
+POST {{baseUrl}}/api/retrieve
+Content-Type: application/json
+
+{"query":"photosynthesis chlorophyll","mode":"PARENT_CHILD","topK":3}
+
+### 9. Actual RAG generation: requires Ollama profile and models
+POST {{baseUrl}}/api/ask
+Content-Type: application/json
+
+{"query":"Does successful client callback verification allow release of a held wire?","mode":"PARENT_CHILD","topK":3}
+
+### 10. Invalid topK returns 400
+POST {{baseUrl}}/api/retrieve
+Content-Type: application/json
+
+{"query":"callback","mode":"PARENT_CHILD","topK":0}

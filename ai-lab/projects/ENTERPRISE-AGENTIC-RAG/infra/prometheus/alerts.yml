@@ -1,0 +1,13 @@
+groups:
+  - name: copilot-application
+    rules:
+      - alert: CopilotApiErrors
+        expr: sum(rate(http_server_requests_seconds_count{application="enterprise-knowledge-copilot",status=~"5.."}[5m])) / clamp_min(sum(rate(http_server_requests_seconds_count{application="enterprise-knowledge-copilot"}[5m])), 0.001) > 0.01
+        for: 5m
+        labels: {severity: warning}
+        annotations: {summary: "Copilot API 5xx ratio exceeds 1%; inspect protected run evidence"}
+      - alert: CopilotWorkerUnavailable
+        expr: up{job="copilot"} == 0
+        for: 2m
+        labels: {severity: critical}
+        annotations: {summary: "Copilot scrape target unavailable"}

@@ -1,0 +1,7 @@
+#!/usr/bin/env sh
+cd "$(dirname "$0")" || exit 2
+if [ ! -f target/spring-evaluation-lab-1.0.0-tools.jar ]; then
+  echo 'Build first: ./mvnw verify' >&2
+  exit 2
+fi
+exec java -Xms16m -Xmx128m -XX:+UseSerialGC -jar target/spring-evaluation-lab-1.0.0-tools.jar "$@"

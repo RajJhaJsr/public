@@ -1,0 +1,119 @@
+{
+  "reportedDate": "2026-10-28",
+  "java": "Amazon Corretto 21.0.13",
+  "springBoot": "4.0.9",
+  "springAi": "2.0.2",
+  "testTotals": {
+    "tests": 57,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 6,
+    "passed": 51
+  },
+  "suites": [
+    {
+      "name": "dev.copilot.AdapterContractTests",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "dev.copilot.IngestionTests",
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "dev.copilot.LiveLocalTests",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 2
+    },
+    {
+      "name": "dev.copilot.PolicyTests",
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "dev.copilot.PostgresApplicationTests",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 1
+    },
+    {
+      "name": "dev.copilot.PostgresExtensionTests",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 3
+    },
+    {
+      "name": "dev.copilot.RetrievalAndEvaluationTests",
+      "tests": 12,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "dev.copilot.SpringEvaluatorTests",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "dev.copilot.WorkflowTests",
+      "tests": 15,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  ],
+  "jacocoJUnitOnly": {
+    "INSTRUCTION": {
+      "covered": 13881,
+      "missed": 3888
+    },
+    "BRANCH": {
+      "covered": 853,
+      "missed": 544
+    },
+    "LINE": {
+      "covered": 2367,
+      "missed": 702
+    },
+    "COMPLEXITY": {
+      "covered": 594,
+      "missed": 578
+    },
+    "METHOD": {
+      "covered": 327,
+      "missed": 126
+    },
+    "CLASS": {
+      "covered": 84,
+      "missed": 17
+    }
+  },
+  "httpChecks": 10,
+  "oracleGenerationCases": 20,
+  "retrievalCases": 10,
+  "endToEndAnswerCases": 10,
+  "trajectoryCases": 10,
+  "mode": "FIXTURE_NOT_LIVE_LLM",
+  "productionAcceptance": false,
+  "notRun": [
+    "PostgreSQL extension tests (3)",
+    "PostgreSQL full application test (1)",
+    "DMR/local utility tests (2)",
+    "Docling and cross-encoder live execution",
+    "Expert review and semantic/judge calibration",
+    "Production PITR/failover and sustained inference load"
+  ]
+}

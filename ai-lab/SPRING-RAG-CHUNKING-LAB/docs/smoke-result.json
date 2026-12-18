@@ -1,0 +1,9 @@
+{
+  "result": "PASS",
+  "http_scenarios": 8,
+  "documents": 3,
+  "parents": 7,
+  "children": 19,
+  "structural_context_characters": 579,
+  "parent_context_characters": 1641
+}

@@ -1,0 +1,8 @@
+### Ask the Spring AI stub using the improved prompt.
+POST http://127.0.0.1:8089/api/answer
+Content-Type: application/json
+
+{
+  "prompt": "Answer using the delivery status. Include refund status when asked.",
+  "question": "Where is my order and what about my refund?"
+}

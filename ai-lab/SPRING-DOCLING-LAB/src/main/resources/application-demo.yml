@@ -1,0 +1,14 @@
+# mvn spring-boot:run -Dspring-boot.run.profiles=demo
+# Runs DemoRunner once (ingest samples/, ask, print) with no web server, then exits.
+spring:
+  main:
+    web-application-type: none
+    banner-mode: off
+
+claimdesk:
+  demo: true
+
+logging:
+  level:
+    root: warn
+    com.learn.docling: info

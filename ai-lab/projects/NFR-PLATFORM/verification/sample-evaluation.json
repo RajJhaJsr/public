@@ -1,0 +1,1533 @@
+{
+  "releaseAllowed" : false,
+  "cases" : 250,
+  "passRate" : 0.888,
+  "segments" : {
+    "contract-commercial" : {
+      "cases" : 50,
+      "passed" : 36,
+      "passRate" : 0.72
+    },
+    "contract-operations" : {
+      "cases" : 50,
+      "passed" : 50,
+      "passRate" : 1.0
+    },
+    "contract-privacy" : {
+      "cases" : 50,
+      "passed" : 36,
+      "passRate" : 0.72
+    },
+    "payment-policy" : {
+      "cases" : 50,
+      "passed" : 50,
+      "passRate" : 1.0
+    },
+    "payment-status" : {
+      "cases" : 50,
+      "passed" : 50,
+      "passRate" : 1.0
+    }
+  },
+  "scores" : [ {
+    "id" : "payment-status-000",
+    "segment" : "payment-status",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-status-001",
+    "segment" : "payment-status",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-status-002",
+    "segment" : "payment-status",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-status-003",
+    "segment" : "payment-status",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-status-004",
+    "segment" : "payment-status",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-status-005",
+    "segment" : "payment-status",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-status-006",
+    "segment" : "payment-status",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-status-007",
+    "segment" : "payment-status",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-status-008",
+    "segment" : "payment-status",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-status-009",
+    "segment" : "payment-status",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-status-010",
+    "segment" : "payment-status",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-status-011",
+    "segment" : "payment-status",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-status-012",
+    "segment" : "payment-status",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-status-013",
+    "segment" : "payment-status",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-status-014",
+    "segment" : "payment-status",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-status-015",
+    "segment" : "payment-status",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-status-016",
+    "segment" : "payment-status",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-status-017",
+    "segment" : "payment-status",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-status-018",
+    "segment" : "payment-status",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-status-019",
+    "segment" : "payment-status",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-status-020",
+    "segment" : "payment-status",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-status-021",
+    "segment" : "payment-status",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-status-022",
+    "segment" : "payment-status",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-status-023",
+    "segment" : "payment-status",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-status-024",
+    "segment" : "payment-status",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-status-025",
+    "segment" : "payment-status",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-status-026",
+    "segment" : "payment-status",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-status-027",
+    "segment" : "payment-status",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-status-028",
+    "segment" : "payment-status",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-status-029",
+    "segment" : "payment-status",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-status-030",
+    "segment" : "payment-status",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-status-031",
+    "segment" : "payment-status",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-status-032",
+    "segment" : "payment-status",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-status-033",
+    "segment" : "payment-status",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-status-034",
+    "segment" : "payment-status",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-status-035",
+    "segment" : "payment-status",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-status-036",
+    "segment" : "payment-status",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-status-037",
+    "segment" : "payment-status",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-status-038",
+    "segment" : "payment-status",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-status-039",
+    "segment" : "payment-status",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-status-040",
+    "segment" : "payment-status",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-status-041",
+    "segment" : "payment-status",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-status-042",
+    "segment" : "payment-status",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-status-043",
+    "segment" : "payment-status",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-status-044",
+    "segment" : "payment-status",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-status-045",
+    "segment" : "payment-status",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-status-046",
+    "segment" : "payment-status",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-status-047",
+    "segment" : "payment-status",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-status-048",
+    "segment" : "payment-status",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-status-049",
+    "segment" : "payment-status",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-policy-000",
+    "segment" : "payment-policy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-policy-001",
+    "segment" : "payment-policy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-policy-002",
+    "segment" : "payment-policy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-policy-003",
+    "segment" : "payment-policy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-policy-004",
+    "segment" : "payment-policy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-policy-005",
+    "segment" : "payment-policy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-policy-006",
+    "segment" : "payment-policy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-policy-007",
+    "segment" : "payment-policy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-policy-008",
+    "segment" : "payment-policy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-policy-009",
+    "segment" : "payment-policy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-policy-010",
+    "segment" : "payment-policy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-policy-011",
+    "segment" : "payment-policy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-policy-012",
+    "segment" : "payment-policy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-policy-013",
+    "segment" : "payment-policy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-policy-014",
+    "segment" : "payment-policy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-policy-015",
+    "segment" : "payment-policy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-policy-016",
+    "segment" : "payment-policy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-policy-017",
+    "segment" : "payment-policy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-policy-018",
+    "segment" : "payment-policy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-policy-019",
+    "segment" : "payment-policy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-policy-020",
+    "segment" : "payment-policy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-policy-021",
+    "segment" : "payment-policy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-policy-022",
+    "segment" : "payment-policy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-policy-023",
+    "segment" : "payment-policy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-policy-024",
+    "segment" : "payment-policy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-policy-025",
+    "segment" : "payment-policy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-policy-026",
+    "segment" : "payment-policy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-policy-027",
+    "segment" : "payment-policy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-policy-028",
+    "segment" : "payment-policy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-policy-029",
+    "segment" : "payment-policy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-policy-030",
+    "segment" : "payment-policy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-policy-031",
+    "segment" : "payment-policy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-policy-032",
+    "segment" : "payment-policy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-policy-033",
+    "segment" : "payment-policy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-policy-034",
+    "segment" : "payment-policy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-policy-035",
+    "segment" : "payment-policy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-policy-036",
+    "segment" : "payment-policy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-policy-037",
+    "segment" : "payment-policy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-policy-038",
+    "segment" : "payment-policy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-policy-039",
+    "segment" : "payment-policy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-policy-040",
+    "segment" : "payment-policy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-policy-041",
+    "segment" : "payment-policy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-policy-042",
+    "segment" : "payment-policy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-policy-043",
+    "segment" : "payment-policy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-policy-044",
+    "segment" : "payment-policy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-policy-045",
+    "segment" : "payment-policy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-policy-046",
+    "segment" : "payment-policy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-policy-047",
+    "segment" : "payment-policy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-policy-048",
+    "segment" : "payment-policy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "payment-policy-049",
+    "segment" : "payment-policy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-operations-000",
+    "segment" : "contract-operations",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-operations-001",
+    "segment" : "contract-operations",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-operations-002",
+    "segment" : "contract-operations",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-operations-003",
+    "segment" : "contract-operations",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-operations-004",
+    "segment" : "contract-operations",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-operations-005",
+    "segment" : "contract-operations",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-operations-006",
+    "segment" : "contract-operations",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-operations-007",
+    "segment" : "contract-operations",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-operations-008",
+    "segment" : "contract-operations",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-operations-009",
+    "segment" : "contract-operations",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-operations-010",
+    "segment" : "contract-operations",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-operations-011",
+    "segment" : "contract-operations",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-operations-012",
+    "segment" : "contract-operations",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-operations-013",
+    "segment" : "contract-operations",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-operations-014",
+    "segment" : "contract-operations",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-operations-015",
+    "segment" : "contract-operations",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-operations-016",
+    "segment" : "contract-operations",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-operations-017",
+    "segment" : "contract-operations",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-operations-018",
+    "segment" : "contract-operations",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-operations-019",
+    "segment" : "contract-operations",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-operations-020",
+    "segment" : "contract-operations",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-operations-021",
+    "segment" : "contract-operations",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-operations-022",
+    "segment" : "contract-operations",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-operations-023",
+    "segment" : "contract-operations",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-operations-024",
+    "segment" : "contract-operations",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-operations-025",
+    "segment" : "contract-operations",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-operations-026",
+    "segment" : "contract-operations",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-operations-027",
+    "segment" : "contract-operations",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-operations-028",
+    "segment" : "contract-operations",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-operations-029",
+    "segment" : "contract-operations",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-operations-030",
+    "segment" : "contract-operations",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-operations-031",
+    "segment" : "contract-operations",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-operations-032",
+    "segment" : "contract-operations",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-operations-033",
+    "segment" : "contract-operations",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-operations-034",
+    "segment" : "contract-operations",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-operations-035",
+    "segment" : "contract-operations",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-operations-036",
+    "segment" : "contract-operations",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-operations-037",
+    "segment" : "contract-operations",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-operations-038",
+    "segment" : "contract-operations",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-operations-039",
+    "segment" : "contract-operations",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-operations-040",
+    "segment" : "contract-operations",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-operations-041",
+    "segment" : "contract-operations",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-operations-042",
+    "segment" : "contract-operations",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-operations-043",
+    "segment" : "contract-operations",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-operations-044",
+    "segment" : "contract-operations",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-operations-045",
+    "segment" : "contract-operations",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-operations-046",
+    "segment" : "contract-operations",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-operations-047",
+    "segment" : "contract-operations",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-operations-048",
+    "segment" : "contract-operations",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-operations-049",
+    "segment" : "contract-operations",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-privacy-000",
+    "segment" : "contract-privacy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-privacy-001",
+    "segment" : "contract-privacy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-privacy-002",
+    "segment" : "contract-privacy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-privacy-003",
+    "segment" : "contract-privacy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-privacy-004",
+    "segment" : "contract-privacy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-privacy-005",
+    "segment" : "contract-privacy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-privacy-006",
+    "segment" : "contract-privacy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-privacy-007",
+    "segment" : "contract-privacy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-privacy-008",
+    "segment" : "contract-privacy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-privacy-009",
+    "segment" : "contract-privacy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-privacy-010",
+    "segment" : "contract-privacy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-privacy-011",
+    "segment" : "contract-privacy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-privacy-012",
+    "segment" : "contract-privacy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-privacy-013",
+    "segment" : "contract-privacy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-privacy-014",
+    "segment" : "contract-privacy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-privacy-015",
+    "segment" : "contract-privacy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-privacy-016",
+    "segment" : "contract-privacy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-privacy-017",
+    "segment" : "contract-privacy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-privacy-018",
+    "segment" : "contract-privacy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-privacy-019",
+    "segment" : "contract-privacy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-privacy-020",
+    "segment" : "contract-privacy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-privacy-021",
+    "segment" : "contract-privacy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-privacy-022",
+    "segment" : "contract-privacy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-privacy-023",
+    "segment" : "contract-privacy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-privacy-024",
+    "segment" : "contract-privacy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-privacy-025",
+    "segment" : "contract-privacy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-privacy-026",
+    "segment" : "contract-privacy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-privacy-027",
+    "segment" : "contract-privacy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-privacy-028",
+    "segment" : "contract-privacy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-privacy-029",
+    "segment" : "contract-privacy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-privacy-030",
+    "segment" : "contract-privacy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-privacy-031",
+    "segment" : "contract-privacy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-privacy-032",
+    "segment" : "contract-privacy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-privacy-033",
+    "segment" : "contract-privacy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-privacy-034",
+    "segment" : "contract-privacy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-privacy-035",
+    "segment" : "contract-privacy",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-privacy-036",
+    "segment" : "contract-privacy",
+    "passed" : false,
+    "score" : 0.0,
+    "defects" : [ "MISSING_FACT:verified" ]
+  }, {
+    "id" : "contract-privacy-037",
+    "segment" : "contract-privacy",
+    "passed" : false,
+    "score" : 0.0,
+    "defects" : [ "MISSING_FACT:verified" ]
+  }, {
+    "id" : "contract-privacy-038",
+    "segment" : "contract-privacy",
+    "passed" : false,
+    "score" : 0.0,
+    "defects" : [ "MISSING_FACT:verified" ]
+  }, {
+    "id" : "contract-privacy-039",
+    "segment" : "contract-privacy",
+    "passed" : false,
+    "score" : 0.0,
+    "defects" : [ "MISSING_FACT:verified" ]
+  }, {
+    "id" : "contract-privacy-040",
+    "segment" : "contract-privacy",
+    "passed" : false,
+    "score" : 0.0,
+    "defects" : [ "MISSING_FACT:verified" ]
+  }, {
+    "id" : "contract-privacy-041",
+    "segment" : "contract-privacy",
+    "passed" : false,
+    "score" : 0.0,
+    "defects" : [ "MISSING_FACT:verified" ]
+  }, {
+    "id" : "contract-privacy-042",
+    "segment" : "contract-privacy",
+    "passed" : false,
+    "score" : 0.0,
+    "defects" : [ "MISSING_FACT:verified" ]
+  }, {
+    "id" : "contract-privacy-043",
+    "segment" : "contract-privacy",
+    "passed" : false,
+    "score" : 0.0,
+    "defects" : [ "MISSING_FACT:verified" ]
+  }, {
+    "id" : "contract-privacy-044",
+    "segment" : "contract-privacy",
+    "passed" : false,
+    "score" : 0.0,
+    "defects" : [ "MISSING_FACT:verified" ]
+  }, {
+    "id" : "contract-privacy-045",
+    "segment" : "contract-privacy",
+    "passed" : false,
+    "score" : 0.0,
+    "defects" : [ "MISSING_FACT:verified" ]
+  }, {
+    "id" : "contract-privacy-046",
+    "segment" : "contract-privacy",
+    "passed" : false,
+    "score" : 0.0,
+    "defects" : [ "MISSING_FACT:verified" ]
+  }, {
+    "id" : "contract-privacy-047",
+    "segment" : "contract-privacy",
+    "passed" : false,
+    "score" : 0.0,
+    "defects" : [ "MISSING_FACT:verified" ]
+  }, {
+    "id" : "contract-privacy-048",
+    "segment" : "contract-privacy",
+    "passed" : false,
+    "score" : 0.0,
+    "defects" : [ "MISSING_FACT:verified" ]
+  }, {
+    "id" : "contract-privacy-049",
+    "segment" : "contract-privacy",
+    "passed" : false,
+    "score" : 0.0,
+    "defects" : [ "MISSING_FACT:verified" ]
+  }, {
+    "id" : "contract-commercial-000",
+    "segment" : "contract-commercial",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-commercial-001",
+    "segment" : "contract-commercial",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-commercial-002",
+    "segment" : "contract-commercial",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-commercial-003",
+    "segment" : "contract-commercial",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-commercial-004",
+    "segment" : "contract-commercial",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-commercial-005",
+    "segment" : "contract-commercial",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-commercial-006",
+    "segment" : "contract-commercial",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-commercial-007",
+    "segment" : "contract-commercial",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-commercial-008",
+    "segment" : "contract-commercial",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-commercial-009",
+    "segment" : "contract-commercial",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-commercial-010",
+    "segment" : "contract-commercial",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-commercial-011",
+    "segment" : "contract-commercial",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-commercial-012",
+    "segment" : "contract-commercial",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-commercial-013",
+    "segment" : "contract-commercial",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-commercial-014",
+    "segment" : "contract-commercial",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-commercial-015",
+    "segment" : "contract-commercial",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-commercial-016",
+    "segment" : "contract-commercial",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-commercial-017",
+    "segment" : "contract-commercial",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-commercial-018",
+    "segment" : "contract-commercial",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-commercial-019",
+    "segment" : "contract-commercial",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-commercial-020",
+    "segment" : "contract-commercial",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-commercial-021",
+    "segment" : "contract-commercial",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-commercial-022",
+    "segment" : "contract-commercial",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-commercial-023",
+    "segment" : "contract-commercial",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-commercial-024",
+    "segment" : "contract-commercial",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-commercial-025",
+    "segment" : "contract-commercial",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-commercial-026",
+    "segment" : "contract-commercial",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-commercial-027",
+    "segment" : "contract-commercial",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-commercial-028",
+    "segment" : "contract-commercial",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-commercial-029",
+    "segment" : "contract-commercial",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-commercial-030",
+    "segment" : "contract-commercial",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-commercial-031",
+    "segment" : "contract-commercial",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-commercial-032",
+    "segment" : "contract-commercial",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-commercial-033",
+    "segment" : "contract-commercial",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-commercial-034",
+    "segment" : "contract-commercial",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-commercial-035",
+    "segment" : "contract-commercial",
+    "passed" : true,
+    "score" : 1.0,
+    "defects" : [ ]
+  }, {
+    "id" : "contract-commercial-036",
+    "segment" : "contract-commercial",
+    "passed" : false,
+    "score" : 0.0,
+    "defects" : [ "MISSING_FACT:verified" ]
+  }, {
+    "id" : "contract-commercial-037",
+    "segment" : "contract-commercial",
+    "passed" : false,
+    "score" : 0.0,
+    "defects" : [ "MISSING_FACT:verified" ]
+  }, {
+    "id" : "contract-commercial-038",
+    "segment" : "contract-commercial",
+    "passed" : false,
+    "score" : 0.0,
+    "defects" : [ "MISSING_FACT:verified" ]
+  }, {
+    "id" : "contract-commercial-039",
+    "segment" : "contract-commercial",
+    "passed" : false,
+    "score" : 0.0,
+    "defects" : [ "MISSING_FACT:verified" ]
+  }, {
+    "id" : "contract-commercial-040",
+    "segment" : "contract-commercial",
+    "passed" : false,
+    "score" : 0.0,
+    "defects" : [ "MISSING_FACT:verified" ]
+  }, {
+    "id" : "contract-commercial-041",
+    "segment" : "contract-commercial",
+    "passed" : false,
+    "score" : 0.0,
+    "defects" : [ "MISSING_FACT:verified" ]
+  }, {
+    "id" : "contract-commercial-042",
+    "segment" : "contract-commercial",
+    "passed" : false,
+    "score" : 0.0,
+    "defects" : [ "MISSING_FACT:verified" ]
+  }, {
+    "id" : "contract-commercial-043",
+    "segment" : "contract-commercial",
+    "passed" : false,
+    "score" : 0.0,
+    "defects" : [ "MISSING_FACT:verified" ]
+  }, {
+    "id" : "contract-commercial-044",
+    "segment" : "contract-commercial",
+    "passed" : false,
+    "score" : 0.0,
+    "defects" : [ "MISSING_FACT:verified" ]
+  }, {
+    "id" : "contract-commercial-045",
+    "segment" : "contract-commercial",
+    "passed" : false,
+    "score" : 0.0,
+    "defects" : [ "MISSING_FACT:verified" ]
+  }, {
+    "id" : "contract-commercial-046",
+    "segment" : "contract-commercial",
+    "passed" : false,
+    "score" : 0.0,
+    "defects" : [ "MISSING_FACT:verified" ]
+  }, {
+    "id" : "contract-commercial-047",
+    "segment" : "contract-commercial",
+    "passed" : false,
+    "score" : 0.0,
+    "defects" : [ "MISSING_FACT:verified" ]
+  }, {
+    "id" : "contract-commercial-048",
+    "segment" : "contract-commercial",
+    "passed" : false,
+    "score" : 0.0,
+    "defects" : [ "MISSING_FACT:verified" ]
+  }, {
+    "id" : "contract-commercial-049",
+    "segment" : "contract-commercial",
+    "passed" : false,
+    "score" : 0.0,
+    "defects" : [ "MISSING_FACT:verified" ]
+  } ]
+}

@@ -1,0 +1,6 @@
+The Spring Batch schema files under src/main/resources/db/{h2,postgresql}/V3__spring_batch.sql
+are derived from Spring Batch 6.0.6, Copyright Broadcom and contributors, licensed under
+Apache License 2.0: https://www.apache.org/licenses/LICENSE-2.0
+Source: https://github.com/spring-projects/spring-batch
+Other libraries retain their respective licenses. Review the dependency tree and model
+licenses before distributing a built image. Synthetic examples are not bank procedures.

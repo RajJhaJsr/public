@@ -1,0 +1,11 @@
+[
+  {"id":"G01","query":"client callback verification","parent":"New-beneficiary wire review","required":"prohibits release"},
+  {"id":"G02","query":"threshold table","parent":"Wire review threshold reference","required":"USD 250,000"},
+  {"id":"G03","query":"required case evidence","parent":"Investigation evidence checklist","required":"both reviewers' decisions"},
+  {"id":"G04","query":"duplicate detection inputs","parent":"Duplicate ACH investigation","required":"idempotency key"},
+  {"id":"G05","query":"restart steps","parent":"ACH intake restart procedure","required":"Do not restart"},
+  {"id":"G06","query":"HBOS amount score","parent":"Historical feature definitions","required":"not a calibrated probability of fraud"},
+  {"id":"G07","query":"five-minute payment count","parent":"Streaming feature definitions","required":"excludes the current payment"},
+  {"id":"G08","query":"freshness metadata example","parent":"Streaming feature definitions","required":"paymentCount"},
+  {"id":"G09","query":"photosynthesis chlorophyll","parent":null,"required":null}
+]

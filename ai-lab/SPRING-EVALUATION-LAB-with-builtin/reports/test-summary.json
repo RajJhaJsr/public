@@ -1,0 +1,68 @@
+{
+  "build": "clean verify",
+  "springBoot": "4.0.9",
+  "springAi": "2.0.2",
+  "totalTests": 46,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "liveModelInferenceTested": false,
+  "classes": [
+    {
+      "testClass": "com.example.evaluation.BuiltInChecksTest",
+      "tests": 11,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "durationSeconds": 0.068
+    },
+    {
+      "testClass": "com.example.evaluation.ConcurrencyTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "durationSeconds": 0.034
+    },
+    {
+      "testClass": "com.example.evaluation.CustomRubricJudgeTest",
+      "tests": 15,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "durationSeconds": 0.132
+    },
+    {
+      "testClass": "com.example.evaluation.GoldenMetricsTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "durationSeconds": 0.006
+    },
+    {
+      "testClass": "com.example.evaluation.HttpApplicationTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "durationSeconds": 23.094
+    },
+    {
+      "testClass": "com.example.evaluation.OllamaContractTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "durationSeconds": 2.245
+    },
+    {
+      "testClass": "com.example.evaluation.PipelineTest",
+      "tests": 11,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "durationSeconds": 0.702
+    }
+  ]
+}

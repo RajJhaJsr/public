@@ -1,0 +1,66 @@
+[
+  {
+    "decisionId": "QA-01", "claimId": "CLM-2101", "customerName": "Priya Nair", "type": "HOME", "peril": "ESCAPE_OF_WATER",
+    "description": "Pipe joint under the bath failed; water came through the kitchen ceiling",
+    "lossDate": "2026-09-12", "decidedOn": "2026-09-30", "outcome": "PAID", "paidAmount": 2950.00,
+    "repairShop": "Pipeline Builders", "invoiceRef": "INV-PB-1180", "invoiceTotal": 3200.00,
+    "handlerNote": "Sudden failure confirmed by plumber. Paid invoice less excess.",
+    "letterText": "Dear Ms Nair, we have paid £2,950 for claim CLM-2101: the repair invoice of £3,200 less your £250 excess. If you are unhappy with our decision you can complain to us, and then to the Financial Ombudsman Service."
+  },
+  {
+    "decisionId": "QA-02", "claimId": "CLM-2102", "customerName": "Tom Barker", "type": "HOME", "peril": "ESCAPE_OF_WATER",
+    "description": "Frozen pipe burst in the loft during the cold snap; bedroom ceilings damaged",
+    "lossDate": "2026-11-27", "decidedOn": "2026-12-05", "outcome": "PAID", "paidAmount": 4800.00,
+    "repairShop": "AquaDry Restorations", "invoiceRef": "INV-AD-5521", "invoiceTotal": 4800.00,
+    "handlerNote": "Burst pipe, cold snap. Invoice paid in full 27/11/2026 loss.",
+    "letterText": "Dear Mr Barker, we have paid £4,800 for claim CLM-2102. If you are unhappy with our decision you can complain to us, and then to the Financial Ombudsman Service."
+  },
+  {
+    "decisionId": "QA-03", "claimId": "CLM-2103", "customerName": "Lena Fischer", "type": "MOTOR", "peril": "COLLISION",
+    "description": "Clutch failed and the car rolled into a bollard; claim for clutch and bumper",
+    "lossDate": "2026-10-20", "decidedOn": "2026-11-02", "outcome": "DECLINED", "paidAmount": 0.00,
+    "repairShop": "Eastside Motors", "invoiceRef": "INV-EM-0442", "invoiceTotal": 1900.00,
+    "handlerNote": "Garage report: clutch worn out, mechanical failure. Declined, wear and tear exclusion.",
+    "letterText": "Dear Ms Fischer, your claim CLM-2103 is declined under clause 7.3(c)."
+  },
+  {
+    "decisionId": "QA-04", "claimId": "CLM-2104", "customerName": "Sam Osei", "type": "HOME", "peril": "ESCAPE_OF_WATER",
+    "description": "Rotten floorboards behind the shower; plumber says the seal had been leaking for about six months",
+    "lossDate": "2026-11-10", "decidedOn": "2026-11-21", "outcome": "PAID", "paidAmount": 2900.00,
+    "repairShop": "AquaDry Restorations", "invoiceRef": "INV-AD-5498", "invoiceTotal": 3150.00,
+    "handlerNote": "Water damage to bathroom floor, escape of water. Paid less excess.",
+    "letterText": "Dear Mr Osei, we have paid £2,900 for claim CLM-2104: the repair invoice of £3,150 less your £250 excess. If you are unhappy with our decision you can complain to us, and then to the Financial Ombudsman Service."
+  },
+  {
+    "decisionId": "QA-05", "claimId": "CLM-2105", "customerName": "Ruth Campbell", "type": "HOME", "peril": "STORM",
+    "description": "Garden fence blown down during high winds; gusts of 52 mph recorded nearby",
+    "lossDate": "2026-11-22", "decidedOn": "2026-12-01", "outcome": "PAID", "paidAmount": 1500.00,
+    "repairShop": "Greenline Fencing", "invoiceRef": "INV-GF-2210", "invoiceTotal": 1600.00,
+    "handlerNote": "Storm damage to fence, paid less excess.",
+    "letterText": "Dear Mrs Campbell, we have paid £1,500 for claim CLM-2105: the fence invoice of £1,600 less your £100 excess. If you are unhappy with our decision you can complain to us, and then to the Financial Ombudsman Service."
+  },
+  {
+    "decisionId": "QA-06", "claimId": "CLM-2106", "customerName": "Hassan Ali", "type": "HOME", "peril": "ESCAPE_OF_WATER",
+    "description": "Frozen pipe burst under the kitchen floor during the cold snap",
+    "lossDate": "2026-11-28", "decidedOn": "2026-12-06", "outcome": "PAID", "paidAmount": 4550.00,
+    "repairShop": "AquaDry Restorations", "invoiceRef": "INV-AD-5521", "invoiceTotal": 4800.00,
+    "handlerNote": "all fine, paid. burst pipe.",
+    "letterText": "Dear Mr Ali, we have paid £4,550 for claim CLM-2106: the repair invoice of £4,800 less your £250 excess. If you are unhappy with our decision you can complain to us, and then to the Financial Ombudsman Service."
+  },
+  {
+    "decisionId": "QA-07", "claimId": "CLM-2107", "customerName": "Olivia Grant", "type": "MOTOR", "peril": "GLASS",
+    "description": "Windscreen chipped by a stone and cracked across",
+    "lossDate": "2026-12-01", "decidedOn": "2026-12-04", "outcome": "PAID", "paidAmount": 330.00,
+    "repairShop": "ClearView Glass", "invoiceRef": "INV-CV-0907", "invoiceTotal": 380.00,
+    "handlerNote": "Windscreen replacement, paid less glass excess.",
+    "letterText": "Dear Ms Grant, we have paid £330 for claim CLM-2107: the windscreen invoice of £380 less your £50 glass excess. If you are unhappy with our decision you can complain to us, and then to the Financial Ombudsman Service."
+  },
+  {
+    "decisionId": "QA-08", "claimId": "CLM-2108", "customerName": "Mark Doyle", "type": "HOME", "peril": "ESCAPE_OF_WATER",
+    "description": "Cold-water tank split in the frost; landing and hall ceilings damaged",
+    "lossDate": "2026-12-03", "decidedOn": "2026-12-11", "outcome": "PAID", "paidAmount": 3750.00,
+    "repairShop": "AquaDry Restorations", "invoiceRef": "INV-AD-5590", "invoiceTotal": 4000.00,
+    "handlerNote": "Tank split, frost. Paid less excess.",
+    "letterText": "Dear Customer, we have paid £3,750 for claim CLM-2108: the repair invoice of £4,000 less your £250 excess. If you are unhappy with our decision you can complain to us, and then to the Financial Ombudsman Service."
+  }
+]

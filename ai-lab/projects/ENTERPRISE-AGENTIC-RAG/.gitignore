@@ -1,0 +1,7 @@
+/target/
+/data/
+.env
+/models/
+__pycache__/
+*.pyc
+*.log

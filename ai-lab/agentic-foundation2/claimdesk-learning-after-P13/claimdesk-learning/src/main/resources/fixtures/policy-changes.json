@@ -1,0 +1,5 @@
+[
+  { "changeId": "PCH-501", "policyId": "POL-H-2006", "changedOn": "2026-03-15", "change": "STARTED",          "detail": "Buildings 300,000; contents 30,000; no accidental damage cover" },
+  { "changeId": "PCH-502", "policyId": "POL-H-2006", "changedOn": "2026-11-10", "change": "CONTENTS_RAISED",  "detail": "Contents limit 30,000 -> 60,000 and accidental damage added, by phone" },
+  { "changeId": "PCH-311", "policyId": "POL-H-2001", "changedOn": "2026-03-01", "change": "STARTED",          "detail": "Buildings 250,000; contents 40,000" }
+]

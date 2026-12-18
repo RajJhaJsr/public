@@ -1,0 +1,37 @@
+description: Compare two support prompts against the Spring AI stub
+
+prompts:
+  - label: Delivery only
+    raw: Answer using the delivery status.
+  - label: Delivery and refund
+    raw: Answer using the delivery status. Include refund status when asked.
+
+providers:
+  - id: http://127.0.0.1:8089/api/answer
+    label: Spring AI stub
+    config:
+      url: '{{env.TUTORIAL_BASE_URL}}/api/answer'
+      method: POST
+      headers:
+        Content-Type: application/json
+      body:
+        prompt: '{{prompt}}'
+        question: '{{question}}'
+      # Keep Spring's output and metadata.traceId in the test result.
+      transformResponse: json
+
+tests:
+  - description: Delivery question
+    vars:
+      question: Where is my order?
+    assert:
+      - type: contains
+        value: Your order is in transit.
+  - description: Delivery and refund question
+    vars:
+      question: Where is my order and what about my refund?
+    assert:
+      - type: contains
+        value: Your order is in transit.
+      - type: contains
+        value: No refund request is recorded.

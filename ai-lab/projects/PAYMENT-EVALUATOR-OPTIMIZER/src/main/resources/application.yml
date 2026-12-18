@@ -1,0 +1,46 @@
+server:
+  port: 8090
+spring:
+  application:
+    name: payment-evaluator-optimizer
+  datasource:
+    url: jdbc:h2:file:./data/payment-ai;DB_CLOSE_ON_EXIT=FALSE
+    username: sa
+    password: ''
+  sql:
+    init:
+      mode: always
+  threads:
+    virtual:
+      enabled: true
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics,prometheus
+app:
+  mode: demo   # demo: deterministic demo implementations; local: actual Spring AI ChatClients
+  review-token: ${REVIEWER_TOKEN:change-me-for-local-demo}
+  workflow:
+    max-revisions: 2
+    max-extra-fetches: 1
+    deadline-ms: 45000
+    poll-delay-ms: 3000
+    run-runtime-judge: true
+  models:
+    generator:
+      base-url: ${GENERATOR_BASE_URL:http://localhost:11434/v1}
+      model: ${GENERATOR_MODEL:llama3.1:8b}
+    judge:
+      base-url: ${JUDGE_BASE_URL:http://localhost:11434/v1}
+      model: ${JUDGE_MODEL:qwen2.5:7b}
+    api-key: ${LOCAL_MODEL_API_KEY:local-placeholder}
+---
+spring:
+  config:
+    activate:
+      on-profile: postgres
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5436/payment_ai}
+    username: ${DB_USER:payment_ai}
+    password: ${DB_PASSWORD:local_only_change_me}

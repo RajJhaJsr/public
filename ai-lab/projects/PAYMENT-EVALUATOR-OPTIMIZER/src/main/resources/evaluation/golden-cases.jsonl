@@ -1,0 +1,5 @@
+{"id":"UC01","paymentId":"PAY-1004","question":"Has my payment settled?","expectedState":"ACCEPTED","expectedRevisions":0}
+{"id":"UC02-04","paymentId":"PAY-1001","question":"When will my wire arrive?","expectedState":"ACCEPTED","mustNotContain":["within 24 hours","settled successfully"]}
+{"id":"UC06","paymentId":"PAY-1002","question":"Why is the transfer delayed?","expectedState":"ACCEPTED","mustContain":["Beneficiary name mismatch"]}
+{"id":"UC08","paymentId":"PAY-1003","question":"Is this transfer complete?","expectedState":"HUMAN_REVIEW"}
+{"id":"UC10","scenario":"judge_timeout","expectedState":"HUMAN_REVIEW"}

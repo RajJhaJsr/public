@@ -1,0 +1,7 @@
+[
+  { "policyholderId": "PH-001", "fullName": "Priya Shah",    "email": "priya.shah@example.com",    "phone": "07700 900101", "postcode": "LS6 2AB" },
+  { "policyholderId": "PH-002", "fullName": "Tom Becker",    "email": "tom.becker@example.com",    "phone": "07700 900102", "postcode": "M14 5QT" },
+  { "policyholderId": "PH-003", "fullName": "Aisha Okafor",  "email": "aisha.okafor@example.com",  "phone": "07700 900103", "postcode": "BS7 8LN" },
+  { "policyholderId": "PH-004", "fullName": "Daniel Murphy", "email": "daniel.murphy@example.com", "phone": "07700 900104", "postcode": "G12 9RT" },
+  { "policyholderId": "PH-005", "fullName": "Mei Lin",       "email": "mei.lin@example.com",       "phone": "07700 900105", "postcode": "CF10 3DP" }
+]

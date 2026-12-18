@@ -1,0 +1,17 @@
+{
+  "capturedAt": "2026-11-05T15:46:59.290Z",
+  "reason": "Re-scored the unchanged scripted fixtures after preserving model options in the tracing decorator, bounding generation, and requesting native rubric JSON schema.",
+  "previous": {
+    "id": "exp-dc07d3ce-18fa-4380-8abd-ff460d3f4f67",
+    "evaluatorFingerprint": "48817beec3b7ed04c72d9c6ea7cc7f6addc2b147de33ee66dfdd232a54450367",
+    "codeFingerprint": "498347306fd2bae20f1d507cb81229d1287777ed31b7af420b27d21e44b51f5d"
+  },
+  "current": {
+    "id": "exp-3fe37fe6-cb44-4867-a1b5-d9b4c3211aa9",
+    "evaluatorFingerprint": "988e5728ef54849a0f69ca8d2491e58649f5ab895ddc831f8940cbcc23753c5a",
+    "codeFingerprint": "1222fcabee28eedd74d802538a6f97d25775741d280a0a838f30caf948013dd1"
+  },
+  "datasetUnchanged": true,
+  "caseOutputsAndRequiredCheckStatusesUnchanged": true,
+  "expertOrLiveModelValidation": false
+}

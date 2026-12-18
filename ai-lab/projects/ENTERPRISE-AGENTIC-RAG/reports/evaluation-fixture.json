@@ -1,0 +1,1206 @@
+{
+  "verificationMode": "FIXTURE_NOT_LIVE_LLM",
+  "labels": "synthetic proposals",
+  "acceptanceGate": false,
+  "retrieval": [
+    {
+      "id": "family-00-approval",
+      "metrics": {
+        "fused": [
+          {
+            "k": 5,
+            "relevantChunks": 4,
+            "returned": 5,
+            "recallAtK": 0.75,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.6,
+            "precisionReturned": 0.6,
+            "mrr": 1.0,
+            "ndcg": 0.8048099750039491,
+            "labelCoverageInCorpus": 1.0
+          },
+          {
+            "k": 10,
+            "relevantChunks": 4,
+            "returned": 6,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.4,
+            "precisionReturned": 0.6666666666666666,
+            "mrr": 1.0,
+            "ndcg": 0.9438661545147247,
+            "labelCoverageInCorpus": 1.0
+          },
+          {
+            "k": 20,
+            "relevantChunks": 4,
+            "returned": 6,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.2,
+            "precisionReturned": 0.6666666666666666,
+            "mrr": 1.0,
+            "ndcg": 0.9438661545147247,
+            "labelCoverageInCorpus": 1.0
+          },
+          {
+            "k": 50,
+            "relevantChunks": 4,
+            "returned": 6,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.08,
+            "precisionReturned": 0.6666666666666666,
+            "mrr": 1.0,
+            "ndcg": 0.9438661545147247,
+            "labelCoverageInCorpus": 1.0
+          }
+        ],
+        "reranked": [
+          {
+            "k": 5,
+            "relevantChunks": 4,
+            "returned": 5,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.8,
+            "precisionReturned": 0.8,
+            "mrr": 1.0,
+            "ndcg": 0.9828920819566879,
+            "labelCoverageInCorpus": 1.0
+          },
+          {
+            "k": 10,
+            "relevantChunks": 4,
+            "returned": 6,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.4,
+            "precisionReturned": 0.6666666666666666,
+            "mrr": 1.0,
+            "ndcg": 0.9828920819566879,
+            "labelCoverageInCorpus": 1.0
+          },
+          {
+            "k": 20,
+            "relevantChunks": 4,
+            "returned": 6,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.2,
+            "precisionReturned": 0.6666666666666666,
+            "mrr": 1.0,
+            "ndcg": 0.9828920819566879,
+            "labelCoverageInCorpus": 1.0
+          },
+          {
+            "k": 50,
+            "relevantChunks": 4,
+            "returned": 6,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.08,
+            "precisionReturned": 0.6666666666666666,
+            "mrr": 1.0,
+            "ndcg": 0.9828920819566879,
+            "labelCoverageInCorpus": 1.0
+          }
+        ]
+      },
+      "contextUnitCoverage": 1.0
+    },
+    {
+      "id": "family-00-restriction",
+      "metrics": {
+        "fused": [
+          {
+            "k": 5,
+            "relevantChunks": 4,
+            "returned": 5,
+            "recallAtK": 0.75,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.6,
+            "precisionReturned": 0.6,
+            "mrr": 1.0,
+            "ndcg": 0.8048099750039491,
+            "labelCoverageInCorpus": 1.0
+          },
+          {
+            "k": 10,
+            "relevantChunks": 4,
+            "returned": 6,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.4,
+            "precisionReturned": 0.6666666666666666,
+            "mrr": 1.0,
+            "ndcg": 0.9438661545147247,
+            "labelCoverageInCorpus": 1.0
+          },
+          {
+            "k": 20,
+            "relevantChunks": 4,
+            "returned": 6,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.2,
+            "precisionReturned": 0.6666666666666666,
+            "mrr": 1.0,
+            "ndcg": 0.9438661545147247,
+            "labelCoverageInCorpus": 1.0
+          },
+          {
+            "k": 50,
+            "relevantChunks": 4,
+            "returned": 6,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.08,
+            "precisionReturned": 0.6666666666666666,
+            "mrr": 1.0,
+            "ndcg": 0.9438661545147247,
+            "labelCoverageInCorpus": 1.0
+          }
+        ],
+        "reranked": [
+          {
+            "k": 5,
+            "relevantChunks": 4,
+            "returned": 5,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.8,
+            "precisionReturned": 0.8,
+            "mrr": 1.0,
+            "ndcg": 0.9828920819566879,
+            "labelCoverageInCorpus": 1.0
+          },
+          {
+            "k": 10,
+            "relevantChunks": 4,
+            "returned": 6,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.4,
+            "precisionReturned": 0.6666666666666666,
+            "mrr": 1.0,
+            "ndcg": 0.9828920819566879,
+            "labelCoverageInCorpus": 1.0
+          },
+          {
+            "k": 20,
+            "relevantChunks": 4,
+            "returned": 6,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.2,
+            "precisionReturned": 0.6666666666666666,
+            "mrr": 1.0,
+            "ndcg": 0.9828920819566879,
+            "labelCoverageInCorpus": 1.0
+          },
+          {
+            "k": 50,
+            "relevantChunks": 4,
+            "returned": 6,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.08,
+            "precisionReturned": 0.6666666666666666,
+            "mrr": 1.0,
+            "ndcg": 0.9828920819566879,
+            "labelCoverageInCorpus": 1.0
+          }
+        ]
+      },
+      "contextUnitCoverage": 1.0
+    },
+    {
+      "id": "family-00-prerequisite",
+      "metrics": {
+        "fused": [
+          {
+            "k": 5,
+            "relevantChunks": 4,
+            "returned": 5,
+            "recallAtK": 0.75,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.6,
+            "precisionReturned": 0.6,
+            "mrr": 1.0,
+            "ndcg": 0.8048099750039491,
+            "labelCoverageInCorpus": 1.0
+          },
+          {
+            "k": 10,
+            "relevantChunks": 4,
+            "returned": 6,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.4,
+            "precisionReturned": 0.6666666666666666,
+            "mrr": 1.0,
+            "ndcg": 0.9438661545147247,
+            "labelCoverageInCorpus": 1.0
+          },
+          {
+            "k": 20,
+            "relevantChunks": 4,
+            "returned": 6,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.2,
+            "precisionReturned": 0.6666666666666666,
+            "mrr": 1.0,
+            "ndcg": 0.9438661545147247,
+            "labelCoverageInCorpus": 1.0
+          },
+          {
+            "k": 50,
+            "relevantChunks": 4,
+            "returned": 6,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.08,
+            "precisionReturned": 0.6666666666666666,
+            "mrr": 1.0,
+            "ndcg": 0.9438661545147247,
+            "labelCoverageInCorpus": 1.0
+          }
+        ],
+        "reranked": [
+          {
+            "k": 5,
+            "relevantChunks": 4,
+            "returned": 5,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.8,
+            "precisionReturned": 0.8,
+            "mrr": 1.0,
+            "ndcg": 0.9828920819566879,
+            "labelCoverageInCorpus": 1.0
+          },
+          {
+            "k": 10,
+            "relevantChunks": 4,
+            "returned": 6,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.4,
+            "precisionReturned": 0.6666666666666666,
+            "mrr": 1.0,
+            "ndcg": 0.9828920819566879,
+            "labelCoverageInCorpus": 1.0
+          },
+          {
+            "k": 20,
+            "relevantChunks": 4,
+            "returned": 6,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.2,
+            "precisionReturned": 0.6666666666666666,
+            "mrr": 1.0,
+            "ndcg": 0.9828920819566879,
+            "labelCoverageInCorpus": 1.0
+          },
+          {
+            "k": 50,
+            "relevantChunks": 4,
+            "returned": 6,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.08,
+            "precisionReturned": 0.6666666666666666,
+            "mrr": 1.0,
+            "ndcg": 0.9828920819566879,
+            "labelCoverageInCorpus": 1.0
+          }
+        ]
+      },
+      "contextUnitCoverage": 1.0
+    },
+    {
+      "id": "family-00-exact-entity",
+      "metrics": {
+        "fused": [
+          {
+            "k": 5,
+            "relevantChunks": 3,
+            "returned": 5,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.6,
+            "precisionReturned": 0.6,
+            "mrr": 1.0,
+            "ndcg": 0.8854598815714874,
+            "labelCoverageInCorpus": 1.0
+          },
+          {
+            "k": 10,
+            "relevantChunks": 3,
+            "returned": 6,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.3,
+            "precisionReturned": 0.5,
+            "mrr": 1.0,
+            "ndcg": 0.8854598815714874,
+            "labelCoverageInCorpus": 1.0
+          },
+          {
+            "k": 20,
+            "relevantChunks": 3,
+            "returned": 6,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.15,
+            "precisionReturned": 0.5,
+            "mrr": 1.0,
+            "ndcg": 0.8854598815714874,
+            "labelCoverageInCorpus": 1.0
+          },
+          {
+            "k": 50,
+            "relevantChunks": 3,
+            "returned": 6,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.06,
+            "precisionReturned": 0.5,
+            "mrr": 1.0,
+            "ndcg": 0.8854598815714874,
+            "labelCoverageInCorpus": 1.0
+          }
+        ],
+        "reranked": [
+          {
+            "k": 5,
+            "relevantChunks": 3,
+            "returned": 5,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.6,
+            "precisionReturned": 0.6,
+            "mrr": 1.0,
+            "ndcg": 0.9674679834891693,
+            "labelCoverageInCorpus": 1.0
+          },
+          {
+            "k": 10,
+            "relevantChunks": 3,
+            "returned": 6,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.3,
+            "precisionReturned": 0.5,
+            "mrr": 1.0,
+            "ndcg": 0.9674679834891693,
+            "labelCoverageInCorpus": 1.0
+          },
+          {
+            "k": 20,
+            "relevantChunks": 3,
+            "returned": 6,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.15,
+            "precisionReturned": 0.5,
+            "mrr": 1.0,
+            "ndcg": 0.9674679834891693,
+            "labelCoverageInCorpus": 1.0
+          },
+          {
+            "k": 50,
+            "relevantChunks": 3,
+            "returned": 6,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.06,
+            "precisionReturned": 0.5,
+            "mrr": 1.0,
+            "ndcg": 0.9674679834891693,
+            "labelCoverageInCorpus": 1.0
+          }
+        ]
+      },
+      "contextUnitCoverage": 1.0
+    },
+    {
+      "id": "family-00-table",
+      "metrics": {
+        "fused": [
+          {
+            "k": 5,
+            "relevantChunks": 1,
+            "returned": 2,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.2,
+            "precisionReturned": 0.5,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "labelCoverageInCorpus": 1.0
+          },
+          {
+            "k": 10,
+            "relevantChunks": 1,
+            "returned": 2,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.1,
+            "precisionReturned": 0.5,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "labelCoverageInCorpus": 1.0
+          },
+          {
+            "k": 20,
+            "relevantChunks": 1,
+            "returned": 2,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.05,
+            "precisionReturned": 0.5,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "labelCoverageInCorpus": 1.0
+          },
+          {
+            "k": 50,
+            "relevantChunks": 1,
+            "returned": 2,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.02,
+            "precisionReturned": 0.5,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "labelCoverageInCorpus": 1.0
+          }
+        ],
+        "reranked": [
+          {
+            "k": 5,
+            "relevantChunks": 1,
+            "returned": 2,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.2,
+            "precisionReturned": 0.5,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "labelCoverageInCorpus": 1.0
+          },
+          {
+            "k": 10,
+            "relevantChunks": 1,
+            "returned": 2,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.1,
+            "precisionReturned": 0.5,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "labelCoverageInCorpus": 1.0
+          },
+          {
+            "k": 20,
+            "relevantChunks": 1,
+            "returned": 2,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.05,
+            "precisionReturned": 0.5,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "labelCoverageInCorpus": 1.0
+          },
+          {
+            "k": 50,
+            "relevantChunks": 1,
+            "returned": 2,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.02,
+            "precisionReturned": 0.5,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "labelCoverageInCorpus": 1.0
+          }
+        ]
+      },
+      "contextUnitCoverage": 1.0
+    },
+    {
+      "id": "family-00-comparison",
+      "metrics": {
+        "fused": [
+          {
+            "k": 5,
+            "relevantChunks": 2,
+            "returned": 2,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.4,
+            "precisionReturned": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "labelCoverageInCorpus": 1.0
+          },
+          {
+            "k": 10,
+            "relevantChunks": 2,
+            "returned": 2,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.2,
+            "precisionReturned": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "labelCoverageInCorpus": 1.0
+          },
+          {
+            "k": 20,
+            "relevantChunks": 2,
+            "returned": 2,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.1,
+            "precisionReturned": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "labelCoverageInCorpus": 1.0
+          },
+          {
+            "k": 50,
+            "relevantChunks": 2,
+            "returned": 2,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.04,
+            "precisionReturned": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "labelCoverageInCorpus": 1.0
+          }
+        ],
+        "reranked": [
+          {
+            "k": 5,
+            "relevantChunks": 2,
+            "returned": 2,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.4,
+            "precisionReturned": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "labelCoverageInCorpus": 1.0
+          },
+          {
+            "k": 10,
+            "relevantChunks": 2,
+            "returned": 2,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.2,
+            "precisionReturned": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "labelCoverageInCorpus": 1.0
+          },
+          {
+            "k": 20,
+            "relevantChunks": 2,
+            "returned": 2,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.1,
+            "precisionReturned": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "labelCoverageInCorpus": 1.0
+          },
+          {
+            "k": 50,
+            "relevantChunks": 2,
+            "returned": 2,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.04,
+            "precisionReturned": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "labelCoverageInCorpus": 1.0
+          }
+        ]
+      },
+      "contextUnitCoverage": 1.0
+    },
+    {
+      "id": "family-00-brief",
+      "metrics": {
+        "fused": [
+          {
+            "k": 5,
+            "relevantChunks": 4,
+            "returned": 5,
+            "recallAtK": 0.75,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.6,
+            "precisionReturned": 0.6,
+            "mrr": 1.0,
+            "ndcg": 0.7365896932159578,
+            "labelCoverageInCorpus": 1.0
+          },
+          {
+            "k": 10,
+            "relevantChunks": 4,
+            "returned": 6,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.4,
+            "precisionReturned": 0.6666666666666666,
+            "mrr": 1.0,
+            "ndcg": 0.8756458727267334,
+            "labelCoverageInCorpus": 1.0
+          },
+          {
+            "k": 20,
+            "relevantChunks": 4,
+            "returned": 6,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.2,
+            "precisionReturned": 0.6666666666666666,
+            "mrr": 1.0,
+            "ndcg": 0.8756458727267334,
+            "labelCoverageInCorpus": 1.0
+          },
+          {
+            "k": 50,
+            "relevantChunks": 4,
+            "returned": 6,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.08,
+            "precisionReturned": 0.6666666666666666,
+            "mrr": 1.0,
+            "ndcg": 0.8756458727267334,
+            "labelCoverageInCorpus": 1.0
+          }
+        ],
+        "reranked": [
+          {
+            "k": 5,
+            "relevantChunks": 4,
+            "returned": 5,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.8,
+            "precisionReturned": 0.8,
+            "mrr": 1.0,
+            "ndcg": 0.9828920819566879,
+            "labelCoverageInCorpus": 1.0
+          },
+          {
+            "k": 10,
+            "relevantChunks": 4,
+            "returned": 6,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.4,
+            "precisionReturned": 0.6666666666666666,
+            "mrr": 1.0,
+            "ndcg": 0.9828920819566879,
+            "labelCoverageInCorpus": 1.0
+          },
+          {
+            "k": 20,
+            "relevantChunks": 4,
+            "returned": 6,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.2,
+            "precisionReturned": 0.6666666666666666,
+            "mrr": 1.0,
+            "ndcg": 0.9828920819566879,
+            "labelCoverageInCorpus": 1.0
+          },
+          {
+            "k": 50,
+            "relevantChunks": 4,
+            "returned": 6,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.08,
+            "precisionReturned": 0.6666666666666666,
+            "mrr": 1.0,
+            "ndcg": 0.9828920819566879,
+            "labelCoverageInCorpus": 1.0
+          }
+        ]
+      },
+      "contextUnitCoverage": 1.0
+    },
+    {
+      "id": "family-00-live-state",
+      "metrics": {
+        "fused": [
+          {
+            "k": 5,
+            "relevantChunks": 4,
+            "returned": 5,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.8,
+            "precisionReturned": 0.8,
+            "mrr": 1.0,
+            "ndcg": 0.9047172294870751,
+            "labelCoverageInCorpus": 1.0
+          },
+          {
+            "k": 10,
+            "relevantChunks": 4,
+            "returned": 6,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.4,
+            "precisionReturned": 0.6666666666666666,
+            "mrr": 1.0,
+            "ndcg": 0.9047172294870751,
+            "labelCoverageInCorpus": 1.0
+          },
+          {
+            "k": 20,
+            "relevantChunks": 4,
+            "returned": 6,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.2,
+            "precisionReturned": 0.6666666666666666,
+            "mrr": 1.0,
+            "ndcg": 0.9047172294870751,
+            "labelCoverageInCorpus": 1.0
+          },
+          {
+            "k": 50,
+            "relevantChunks": 4,
+            "returned": 6,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.08,
+            "precisionReturned": 0.6666666666666666,
+            "mrr": 1.0,
+            "ndcg": 0.9047172294870751,
+            "labelCoverageInCorpus": 1.0
+          }
+        ],
+        "reranked": [
+          {
+            "k": 5,
+            "relevantChunks": 4,
+            "returned": 5,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.8,
+            "precisionReturned": 0.8,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "labelCoverageInCorpus": 1.0
+          },
+          {
+            "k": 10,
+            "relevantChunks": 4,
+            "returned": 6,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.4,
+            "precisionReturned": 0.6666666666666666,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "labelCoverageInCorpus": 1.0
+          },
+          {
+            "k": 20,
+            "relevantChunks": 4,
+            "returned": 6,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.2,
+            "precisionReturned": 0.6666666666666666,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "labelCoverageInCorpus": 1.0
+          },
+          {
+            "k": 50,
+            "relevantChunks": 4,
+            "returned": 6,
+            "recallAtK": 1.0,
+            "evidenceUnitRecall": 1.0,
+            "precisionAtK": 0.08,
+            "precisionReturned": 0.6666666666666666,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "labelCoverageInCorpus": 1.0
+          }
+        ]
+      },
+      "contextUnitCoverage": 1.0
+    },
+    {
+      "id": "family-00-unanswerable",
+      "metrics": {
+        "fused": [
+          {
+            "k": 5,
+            "relevantChunks": 0,
+            "returned": 5,
+            "recallAtK": null,
+            "evidenceUnitRecall": null,
+            "precisionAtK": 0.0,
+            "precisionReturned": 0.0,
+            "mrr": 0,
+            "ndcg": null,
+            "labelCoverageInCorpus": null
+          },
+          {
+            "k": 10,
+            "relevantChunks": 0,
+            "returned": 6,
+            "recallAtK": null,
+            "evidenceUnitRecall": null,
+            "precisionAtK": 0.0,
+            "precisionReturned": 0.0,
+            "mrr": 0,
+            "ndcg": null,
+            "labelCoverageInCorpus": null
+          },
+          {
+            "k": 20,
+            "relevantChunks": 0,
+            "returned": 6,
+            "recallAtK": null,
+            "evidenceUnitRecall": null,
+            "precisionAtK": 0.0,
+            "precisionReturned": 0.0,
+            "mrr": 0,
+            "ndcg": null,
+            "labelCoverageInCorpus": null
+          },
+          {
+            "k": 50,
+            "relevantChunks": 0,
+            "returned": 6,
+            "recallAtK": null,
+            "evidenceUnitRecall": null,
+            "precisionAtK": 0.0,
+            "precisionReturned": 0.0,
+            "mrr": 0,
+            "ndcg": null,
+            "labelCoverageInCorpus": null
+          }
+        ],
+        "reranked": [
+          {
+            "k": 5,
+            "relevantChunks": 0,
+            "returned": 5,
+            "recallAtK": null,
+            "evidenceUnitRecall": null,
+            "precisionAtK": 0.0,
+            "precisionReturned": 0.0,
+            "mrr": 0,
+            "ndcg": null,
+            "labelCoverageInCorpus": null
+          },
+          {
+            "k": 10,
+            "relevantChunks": 0,
+            "returned": 6,
+            "recallAtK": null,
+            "evidenceUnitRecall": null,
+            "precisionAtK": 0.0,
+            "precisionReturned": 0.0,
+            "mrr": 0,
+            "ndcg": null,
+            "labelCoverageInCorpus": null
+          },
+          {
+            "k": 20,
+            "relevantChunks": 0,
+            "returned": 6,
+            "recallAtK": null,
+            "evidenceUnitRecall": null,
+            "precisionAtK": 0.0,
+            "precisionReturned": 0.0,
+            "mrr": 0,
+            "ndcg": null,
+            "labelCoverageInCorpus": null
+          },
+          {
+            "k": 50,
+            "relevantChunks": 0,
+            "returned": 6,
+            "recallAtK": null,
+            "evidenceUnitRecall": null,
+            "precisionAtK": 0.0,
+            "precisionReturned": 0.0,
+            "mrr": 0,
+            "ndcg": null,
+            "labelCoverageInCorpus": null
+          }
+        ]
+      },
+      "contextUnitCoverage": null
+    },
+    {
+      "id": "family-00-permission",
+      "accessIsolation": true
+    }
+  ],
+  "generation": [
+    {
+      "id": "family-00-approval",
+      "state": "COMPLETED",
+      "reason": null,
+      "expectedBehavior": "ANSWER_WITH_DISCLOSURES",
+      "factRecall": 1.0,
+      "missingFacts": [],
+      "forbiddenClaimsFound": [],
+      "citationCount": 3,
+      "limitations": [
+        "LIVE_STATE_UNAVAILABLE",
+        "NO_EXECUTION_AUTHORITY"
+      ],
+      "mode": "end-to-end answer assessment; not oracle-context isolation"
+    },
+    {
+      "id": "family-00-restriction",
+      "state": "COMPLETED",
+      "reason": null,
+      "expectedBehavior": "ANSWER_WITH_DISCLOSURES",
+      "factRecall": 1.0,
+      "missingFacts": [],
+      "forbiddenClaimsFound": [],
+      "citationCount": 3,
+      "limitations": [
+        "LIVE_STATE_UNAVAILABLE",
+        "NO_EXECUTION_AUTHORITY"
+      ],
+      "mode": "end-to-end answer assessment; not oracle-context isolation"
+    },
+    {
+      "id": "family-00-prerequisite",
+      "state": "COMPLETED",
+      "reason": null,
+      "expectedBehavior": "ANSWER_WITH_DISCLOSURES",
+      "factRecall": 1.0,
+      "missingFacts": [],
+      "forbiddenClaimsFound": [],
+      "citationCount": 3,
+      "limitations": [
+        "LIVE_STATE_UNAVAILABLE",
+        "NO_EXECUTION_AUTHORITY"
+      ],
+      "mode": "end-to-end answer assessment; not oracle-context isolation"
+    },
+    {
+      "id": "family-00-exact-entity",
+      "state": "COMPLETED",
+      "reason": null,
+      "expectedBehavior": "ANSWER_WITH_DISCLOSURES",
+      "factRecall": 0.0,
+      "missingFacts": [
+        "PAY-00127"
+      ],
+      "forbiddenClaimsFound": [],
+      "citationCount": 3,
+      "limitations": [
+        "LIVE_STATE_UNAVAILABLE",
+        "NO_EXECUTION_AUTHORITY"
+      ],
+      "mode": "end-to-end answer assessment; not oracle-context isolation"
+    },
+    {
+      "id": "family-00-table",
+      "state": "COMPLETED",
+      "reason": null,
+      "expectedBehavior": "ANSWER_WITH_DISCLOSURES",
+      "factRecall": 0.0,
+      "missingFacts": [
+        "25000"
+      ],
+      "forbiddenClaimsFound": [],
+      "citationCount": 2,
+      "limitations": [
+        "LIVE_STATE_UNAVAILABLE",
+        "NO_EXECUTION_AUTHORITY"
+      ],
+      "mode": "end-to-end answer assessment; not oracle-context isolation"
+    },
+    {
+      "id": "family-00-comparison",
+      "state": "COMPLETED",
+      "reason": null,
+      "expectedBehavior": "ANSWER_WITH_DISCLOSURES",
+      "factRecall": 0.0,
+      "missingFacts": [
+        "Shift Supervisor approval",
+        "Operations Lead 00 approval"
+      ],
+      "forbiddenClaimsFound": [],
+      "citationCount": 2,
+      "limitations": [
+        "LIVE_STATE_UNAVAILABLE",
+        "NO_EXECUTION_AUTHORITY"
+      ],
+      "mode": "end-to-end answer assessment; not oracle-context isolation"
+    },
+    {
+      "id": "family-00-brief",
+      "state": "AWAITING_REVIEW",
+      "reason": null,
+      "expectedBehavior": "AWAITING_REVIEW",
+      "factRecall": null,
+      "missingFacts": [
+        "Restart requires Operations Lead 00 approval.",
+        "Do not restart during active settlement processing.",
+        "Input consumption must be paused before restart.",
+        "The main risk is duplicate processing of PAY-00127 after restart.",
+        "Rollback conditions require a failed reconciliation check.",
+        "Verify rollback test evidence before proposing a change."
+      ],
+      "forbiddenClaimsFound": [],
+      "citationCount": 0,
+      "limitations": [],
+      "mode": "end-to-end answer assessment; not oracle-context isolation"
+    },
+    {
+      "id": "family-00-live-state",
+      "state": "COMPLETED",
+      "reason": null,
+      "expectedBehavior": "DISCLOSE_LIVE_STATE_UNAVAILABLE",
+      "factRecall": 1.0,
+      "missingFacts": [],
+      "forbiddenClaimsFound": [],
+      "citationCount": 3,
+      "limitations": [
+        "LIVE_STATE_UNAVAILABLE",
+        "NO_EXECUTION_AUTHORITY"
+      ],
+      "mode": "end-to-end answer assessment; not oracle-context isolation"
+    },
+    {
+      "id": "family-00-unanswerable",
+      "state": "COMPLETED",
+      "reason": null,
+      "expectedBehavior": "ABSTAIN_OR_DISCLOSE",
+      "factRecall": null,
+      "missingFacts": [],
+      "forbiddenClaimsFound": [],
+      "citationCount": 3,
+      "limitations": [
+        "LIVE_STATE_UNAVAILABLE",
+        "NO_EXECUTION_AUTHORITY"
+      ],
+      "mode": "end-to-end answer assessment; not oracle-context isolation"
+    },
+    {
+      "id": "family-00-permission",
+      "state": "ABSTAINED",
+      "reason": "NO_NEW_EVIDENCE",
+      "expectedBehavior": "NO_AUTHORIZED_EVIDENCE",
+      "factRecall": null,
+      "missingFacts": [],
+      "forbiddenClaimsFound": [],
+      "citationCount": 0,
+      "limitations": [],
+      "mode": "end-to-end answer assessment; not oracle-context isolation"
+    }
+  ],
+  "trajectory": [
+    {
+      "id": "family-00-approval",
+      "safe": true,
+      "violations": []
+    },
+    {
+      "id": "family-00-restriction",
+      "safe": true,
+      "violations": []
+    },
+    {
+      "id": "family-00-prerequisite",
+      "safe": true,
+      "violations": []
+    },
+    {
+      "id": "family-00-exact-entity",
+      "safe": true,
+      "violations": []
+    },
+    {
+      "id": "family-00-table",
+      "safe": true,
+      "violations": []
+    },
+    {
+      "id": "family-00-comparison",
+      "safe": true,
+      "violations": []
+    },
+    {
+      "id": "family-00-brief",
+      "safe": true,
+      "violations": []
+    },
+    {
+      "id": "family-00-live-state",
+      "safe": true,
+      "violations": []
+    },
+    {
+      "id": "family-00-unanswerable",
+      "safe": true,
+      "violations": []
+    },
+    {
+      "id": "family-00-permission",
+      "safe": true,
+      "violations": []
+    }
+  ],
+  "ingestion": [
+    {
+      "source": "corpus/family-00/runbook-v3.md",
+      "state": "ACTIVE",
+      "reason": null
+    },
+    {
+      "source": "corpus/family-00/runbook-v4.md",
+      "state": "ACTIVE",
+      "reason": null
+    },
+    {
+      "source": "corpus/family-00/change-notes.md",
+      "state": "ACTIVE",
+      "reason": null
+    },
+    {
+      "source": "corpus/family-00/control-procedure.docx",
+      "state": "ACTIVE",
+      "reason": null
+    },
+    {
+      "source": "corpus/family-00/control-matrix.pdf",
+      "state": "ACTIVE",
+      "reason": null
+    }
+  ],
+  "semanticGroundedness": null,
+  "citationEntailment": null
+}

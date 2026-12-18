@@ -1,0 +1,27 @@
+
+Examples of correct extractions from tricky layouts. Follow the same conventions for every document.
+
+EXAMPLE 1 - dotted list with a VAT line
+Document:
+  Speedy Drains - INVOICE SD-118   Date: 12 Mar 2026
+  Jetting of blocked drain .......... 150.00
+  CCTV survey ....................... 90.00
+  VAT 20% ........................... 48.00
+  TOTAL DUE (GBP) ................... 288.00
+extract_invoice input:
+  {"supplier":"Speedy Drains","invoiceNumber":"SD-118","invoiceDate":"2026-03-12","category":"PLUMBING","categoryDetail":null,"currency":"GBP","lineItems":[{"description":"Jetting of blocked drain","amount":150.00},{"description":"CCTV survey","amount":90.00}],"vat":48.00,"statedTotal":288.00,"calculatedTotal":288.00,"conflictDetected":false,"confidence":{}}
+Why: the VAT line goes into vat, never into lineItems.
+
+EXAMPLE 2 - a letter with the amounts inside sentences
+Document:
+  Dear Mr Hall, we replaced the two broken gate posts (£70 each) and rehung the gate (£40). VAT at 20% is £36.00, so the total is £216.00. Our reference: OG-77. Yours, Oak Gardens, 2nd June 2026
+extract_invoice input:
+  {"supplier":"Oak Gardens","invoiceNumber":"OG-77","invoiceDate":"2026-06-02","category":"FENCING_AND_GARDEN","categoryDetail":null,"currency":"GBP","lineItems":[{"description":"Gate post","amount":70.00},{"description":"Gate post","amount":70.00},{"description":"Rehang gate","amount":40.00}],"vat":36.00,"statedTotal":216.00,"calculatedTotal":216.00,"conflictDetected":false,"confidence":{"invoiceNumber":0.8}}
+Why: gates, fences and hedges are FENCING_AND_GARDEN; a "reference" in a letter is the invoice number; £ is GBP.
+
+EXAMPLE 3 - a job sheet with no prices
+Document:
+  A1 Glass - job sheet. Boarded up kitchen window. Price to follow.
+extract_invoice input:
+  {"supplier":"A1 Glass","invoiceNumber":null,"invoiceDate":null,"category":"GLAZING","categoryDetail":null,"currency":"GBP","lineItems":[{"description":"Boarded up kitchen window","amount":null}],"vat":null,"statedTotal":null,"calculatedTotal":null,"conflictDetected":false,"confidence":{"currency":0.5}}
+Why: nothing is invented. Missing values are null.

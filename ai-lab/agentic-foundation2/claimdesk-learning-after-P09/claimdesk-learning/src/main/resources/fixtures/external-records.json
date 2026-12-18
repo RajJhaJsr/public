@@ -1,0 +1,18 @@
+[
+  {
+    "system": "GARAGE", "claimId": "CLM-1002",
+    "record": { "jobRef": "G-7781", "garage": "Northside Bodyshop", "statusCode": 4,
+                "bookedIn": "12/10/2026", "partsOrderedOn": "15/10/2026", "completedAt": 1792510200,
+                "invoiceTotal": "2150.00" }
+  },
+  {
+    "system": "POLICE", "claimId": "CLM-1002",
+    "record": { "crimeRef": "WY-26-118204", "force": "West Yorkshire Police",
+                "reportedAt": "2026-10-14T17:42:00Z", "outcomeCode": 4, "updatedAt": 1792510200 }
+  },
+  {
+    "system": "POLICE", "claimId": "CLM-1005",
+    "record": { "crimeRef": "PS-26-552019", "force": "Police Scotland",
+                "reportedAt": "2026-11-05T07:10:00Z", "outcomeCode": 3, "updatedAt": 1793956500 }
+  }
+]

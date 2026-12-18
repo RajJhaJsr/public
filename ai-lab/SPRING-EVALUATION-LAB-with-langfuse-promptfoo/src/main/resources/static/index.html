@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Evaluation Lab · Langfuse + Promptfoo</title><link rel="stylesheet" href="/lab.css"><script src="/lab.js" defer></script></head>
+<body><header><span class="eyebrow">SPRING AI / LEARNING LAB</span><h1>From a good reply<br>to evidence you can trust.</h1>
+<p>Freeze your test cases. Change one variable. Follow the trace. Review what got worse.</p><p id="status" class="badge">Connecting…</p></header>
+<main>
+<nav aria-label="Learning steps"><a href="#experiments">01 Experiments</a><a href="#traces">02 Traces &amp; review</a><a href="#datasets">03 Datasets</a><a href="#analytics">04 Analytics</a></nav>
+<p><a href="http://localhost:3000" target="_blank" rel="noopener">Open the native local Langfuse dashboard ↗</a> · Setup and exercises: <code>docs/LOCAL-LANGFUSE.md</code></p>
+<p id="notice" role="status" aria-live="polite"></p>
+<section id="experiments"><div class="section-title"><span>01</span><div><h2>Compare experiments</h2><p>Keep the dataset and judge fixed. Compare prompts, models, or executable code variants.</p></div></div>
+<form id="run-form" class="grid">
+<label>Run name<input id="run-name" required maxlength="100" value="my-experiment"></label>
+<label>Dataset version<select id="dataset-version"></select></label>
+<label>System prompt<input id="prompt-ref" list="prompt-refs" value="local:v1" required pattern="local:v[12]|langfuse:([1-9][0-9]*|production)"><datalist id="prompt-refs"><option value="local:v1"><option value="local:v2"><option value="langfuse:production"></datalist></label>
+<label>Generator model<input id="model" placeholder="Server default (live mode only)"></label>
+<label>Code implementation<select id="agent-version"><option>reply-v1</option><option>reply-v2</option><option>omit-refund-v0</option></select></label>
+<button type="submit">Run experiment</button></form>
+<p class="hint">In scripted mode, changing a prompt or model replays the same fixtures. <code>omit-refund-v0</code> removes a refund sentence and produces an intentional regression.</p>
+<p class="hint">For managed prompts, enter the numeric version returned by Langfuse, for example <code>langfuse:1</code>. The <code>langfuse:production</code> label can be used for sample requests; offline experiments require a numeric pin.</p>
+<form id="compare-form" class="grid"><label>Baseline<select id="baseline" required></select></label><label>Candidate<select id="candidate" required></select></label><button type="submit">Compare cases</button></form>
+<div id="comparison" class="scroll"><p class="muted">Run two experiments, then inspect their replies and per-check changes side by side.</p></div>
+</section>
+<section id="traces"><div class="section-title"><span>02</span><div><h2>Trace → evaluate → review</h2><p>A simulated production request returns after generation. A bounded worker evaluates sampled replies afterward.</p></div></div>
+<div class="actions"><button id="traffic" type="button">Send a sample request</button><button id="refresh" class="secondary" type="button">Refresh results</button></div>
+<div id="trace-list" class="scroll"></div><div id="trace-detail"></div>
+<form id="review-form" hidden><h3>Record a human annotation</h3><input id="review-trace" type="hidden">
+<div class="grid"><label>Reviewer<input id="reviewer" required value="learner"></label><label>Is this reply acceptable?<select id="acceptable"><option value="true">Yes</option><option value="false">No</option></select></label></div>
+<label>Reason<textarea id="rationale" required placeholder="Check the order facts and policy; explain the decision."></textarea></label>
+<label>Corrected reference reply (required to promote a rejected reply)<textarea id="corrected" maxlength="8000"></textarea></label>
+<button type="submit">Save annotation</button></form>
+<form id="promote-form" hidden><h3>Make a new dataset version</h3><p>Review and sanitize both the task and reference reply before promotion. Existing versions remain unchanged.</p>
+<div class="grid"><label>Base version<select id="promote-base"></select></label><label>New version<input id="new-version" required pattern="[a-zA-Z0-9_-]{1,80}" placeholder="v3"></label><label>Case ID<input id="case-id" required pattern="[a-zA-Z0-9_-]{1,80}" placeholder="reviewed-case-1"></label></div>
+<label>Sanitized task JSON<textarea id="sanitized-task" rows="8" required></textarea></label><button type="submit">Create immutable snapshot</button></form>
+</section>
+<section id="datasets"><div class="section-title"><span>03</span><div><h2>Golden datasets, with provenance</h2><p>These synthetic seed labels are author drafts. Human review is part of building gold, and is recorded per case.</p></div></div><div id="dataset-list"></div></section>
+<section id="analytics"><div class="section-title"><span>04</span><div><h2>Quality has an operating cost</h2><p>Inspect response latency, generator and judge usage, and evaluation coverage.</p></div></div><div id="analytics-content"></div></section>
+<footer>Follow the support-reply walkthrough in <code>docs/BEGINNER-GUIDE.md</code>. This lab drafts replies for fictional orders.</footer>
+</main></body></html>

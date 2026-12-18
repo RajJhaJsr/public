@@ -1,0 +1,22 @@
+spring:
+  ai:
+    model:
+      chat: ollama
+      embedding: ollama
+    ollama:
+      base-url: ${OLLAMA_BASE_URL:http://localhost:11434}
+      chat:
+        model: ${OLLAMA_CHAT_MODEL:llama3.2:3b}
+        temperature: 0
+        num-ctx: 16384
+      embedding:
+        model: ${OLLAMA_EMBED_MODEL:nomic-embed-text}
+        truncate: false
+  http:
+    client:
+      connect-timeout: 5s
+      read-timeout: 120s
+lab:
+  # Nomic retrieval prefixes: review them when changing the embedding model.
+  embedding-document-prefix: "search_document: "
+  embedding-query-prefix: "search_query: "

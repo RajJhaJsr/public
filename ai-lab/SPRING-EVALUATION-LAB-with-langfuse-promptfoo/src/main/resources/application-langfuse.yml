@@ -1,0 +1,24 @@
+# Local Docker learning profile. Generate the ignored credential file with
+# lab langfuse init, then use --spring.profiles.active=langfuse in Java/IntelliJ.
+spring:
+  config:
+    import: file:./.local/langfuse-spring.properties
+lab:
+  mode: ${LAB_MODE:ollama}
+  generator:
+    base-url: ${GENERATOR_BASE_URL:http://127.0.0.1:11434}
+    model: ${GENERATOR_MODEL:qwen2.5:1.5b}
+  judge:
+    base-url: ${JUDGE_BASE_URL:http://127.0.0.1:11434}
+    model: ${JUDGE_MODEL:qwen2.5:1.5b}
+  # Includes time queued behind the native Langfuse judge on the same CPU model.
+  read-timeout-seconds: 240
+  max-concurrent-runs: 1
+ops:
+  data-dir: ${LAB_DATA_DIR:./.local/lab-live-data}
+  langfuse:
+    enabled: true
+    base-url: ${LANGFUSE_BASE_URL:http://localhost:3000}
+    public-key: ${LANGFUSE_PUBLIC_KEY:${local.langfuse.public-key}}
+    secret-key: ${LANGFUSE_SECRET_KEY:${local.langfuse.secret-key}}
+    capture-content: true

@@ -1,0 +1,7 @@
+target/
+data/
+*.log
+.env
+.idea/
+*.iml
+.evaluation-runs/

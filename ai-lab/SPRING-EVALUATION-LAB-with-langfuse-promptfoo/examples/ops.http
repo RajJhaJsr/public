@@ -1,0 +1,53 @@
+@base = http://127.0.0.1:8080/api/ops
+
+### Inspect the configured mode and integration status
+GET {{base}}/status
+
+### Frozen golden generation dataset
+GET {{base}}/datasets/v1
+
+### Baseline offline experiment
+POST {{base}}/experiments
+Content-Type: application/json
+
+{"name":"baseline","datasetVersion":"v1","variant":{"promptRef":"local:v1","agentVersion":"reply-v1"}}
+
+### Deliberately broken implementation
+POST {{base}}/experiments
+Content-Type: application/json
+
+{"name":"refund-regression","datasetVersion":"v1","variant":{"promptRef":"local:v1","agentVersion":"omit-refund-v0"}}
+
+### Production-style request: generation returns before the online judge finishes
+POST {{base}}/traffic
+Content-Type: application/json
+
+{
+  "variant":{"promptRef":"local:v1","agentVersion":"omit-refund-v0"},
+  "task":{
+    "question":"Where is my order, has my refund been approved, and what can I do next?",
+    "topics":["DELIVERY","REFUND"],
+    "order":{"orderId":"ORD-1001","status":"IN_TRANSIT","estimatedDelivery":"2026-11-03","refundStatus":"NOT_REQUESTED","asOf":"2026-11-01"}
+  }
+}
+
+### Paste real IDs returned above
+GET {{base}}/compare?baseline=exp-BASELINE-ID&candidate=exp-CANDIDATE-ID
+
+### Online evaluation coverage and usage
+GET {{base}}/analytics?environment=production
+
+### Unannotated traces
+GET {{base}}/reviews
+
+### Record a human review (replace TRACE-ID)
+POST {{base}}/traces/TRACE-ID/annotations
+Content-Type: application/json
+
+{"reviewer":"learner","acceptable":false,"rationale":"Refund status is missing.","correctedReply":"As of 2026-11-01, order ORD-1001 is in transit. Estimated delivery is 2026-11-03; it is not guaranteed. No refund request is recorded. For help or a refund review, use /support/orders."}
+
+### Promote a reviewed trace; v3 must not already exist
+POST {{base}}/traces/TRACE-ID/promote
+Content-Type: application/json
+
+{"baseVersion":"v1","newVersion":"v3","itemId":"reviewed-refund-case","sanitizedTask":{"question":"Where is my order, has my refund been approved, and what can I do next?","topics":["DELIVERY","REFUND"],"order":{"orderId":"ORD-1001","status":"IN_TRANSIT","estimatedDelivery":"2026-11-03","refundStatus":"NOT_REQUESTED","asOf":"2026-11-01"}}}

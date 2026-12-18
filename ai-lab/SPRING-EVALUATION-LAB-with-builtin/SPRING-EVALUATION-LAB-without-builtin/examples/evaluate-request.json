@@ -1,0 +1,17 @@
+{
+  "task": {
+    "question": "Where is my order, has my refund been approved, and what can I do next?",
+    "topics": [
+      "DELIVERY",
+      "REFUND"
+    ],
+    "order": {
+      "orderId": "ORD-1001",
+      "status": "IN_TRANSIT",
+      "estimatedDelivery": "2026-11-03",
+      "refundStatus": "NOT_REQUESTED",
+      "asOf": "2026-11-01"
+    }
+  },
+  "draft": "As of 2026-11-01, order ORD-1001 is in transit. Estimated delivery is 2026-11-03; it is not guaranteed. No refund request is recorded. For help or a refund review, use /support/orders."
+}

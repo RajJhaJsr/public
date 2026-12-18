@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: spring-langfuse-promptfoo-tutorial
+  config:
+    import: "optional:file:${user.home}/.spring-langfuse-promptfoo-tutorial/langfuse.properties"
+server:
+  address: 127.0.0.1
+  port: ${TUTORIAL_PORT:8089}
+tutorial:
+  langfuse:
+    base-url: ${LANGFUSE_BASE_URL:http://localhost:${LANGFUSE_PORT:3001}}
+    public-key: ${LANGFUSE_PUBLIC_KEY:}
+    secret-key: ${LANGFUSE_SECRET_KEY:}

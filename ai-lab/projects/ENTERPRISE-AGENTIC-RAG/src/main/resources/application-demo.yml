@@ -1,0 +1,19 @@
+server:
+  address: 127.0.0.1
+spring:
+  datasource:
+    url: ${DEMO_DB_URL:jdbc:h2:file:./data/copilot;DB_CLOSE_ON_EXIT=FALSE;WRITE_DELAY=0;LOCK_TIMEOUT=5000}
+    username: sa
+    password: ''
+  flyway:
+    locations: classpath:db/migration,classpath:db/h2
+    user: sa
+    password: ''
+copilot:
+  mode: fixture
+  docling-url: ''
+  separate-reviewer: true
+management:
+  tracing:
+    sampling:
+      probability: 0.0

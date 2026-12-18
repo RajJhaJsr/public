@@ -1,0 +1,6 @@
+[
+  { "payoutId": "PAY-6420", "claimId": "CLM-0788", "policyholderId": "PH-008", "amount": 2400.00,  "payee": "O. Price, account ending 1187",                    "status": "PAID",      "date": "2024-01-10" },
+  { "payoutId": "PAY-7001", "claimId": "CLM-0912", "policyholderId": "PH-008", "amount": 3100.00,  "payee": "O. Price, account ending 1187",                    "status": "PAID",      "date": "2025-02-14" },
+  { "payoutId": "PAY-7310", "claimId": "CLM-1010", "policyholderId": "PH-008", "amount": 18400.00, "payee": "O. Price, account ending 4471 (added 2026-12-01)", "status": "REQUESTED", "date": "2026-12-02" },
+  { "payoutId": "PAY-6990", "claimId": "CLM-1002", "policyholderId": "PH-001", "amount": 2150.00,  "payee": "Northgate Motors",                                "status": "PAID",      "date": "2026-11-20" }
+]

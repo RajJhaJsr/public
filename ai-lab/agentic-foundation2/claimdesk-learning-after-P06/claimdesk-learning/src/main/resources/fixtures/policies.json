@@ -1,0 +1,12 @@
+[
+  { "policyId": "POL-H-2001", "policyholderId": "PH-001", "product": "HOME",  "productVersion": "HOME-2025-v2",  "effectiveFrom": "2026-03-01", "effectiveTo": "2027-02-28", "coverLimit": 250000.00, "deductible": 250.00 },
+  { "policyId": "POL-M-3001", "policyholderId": "PH-001", "product": "MOTOR", "productVersion": "MOTOR-2025-v1", "effectiveFrom": "2026-06-10", "effectiveTo": "2027-06-09", "coverLimit": 30000.00,  "deductible": 0.00 },
+  { "policyId": "POL-M-3002", "policyholderId": "PH-002", "product": "MOTOR", "productVersion": "MOTOR-2025-v1", "effectiveFrom": "2026-01-15", "effectiveTo": "2027-01-14", "coverLimit": 18000.00,  "deductible": 100.00 },
+  { "policyId": "POL-H-2002", "policyholderId": "PH-003", "product": "HOME",  "productVersion": "HOME-2025-v2",  "effectiveFrom": "2026-08-01", "effectiveTo": "2027-07-31", "coverLimit": 300000.00, "deductible": 350.00 },
+  { "policyId": "POL-M-3003", "policyholderId": "PH-004", "product": "MOTOR", "productVersion": "MOTOR-2025-v1", "effectiveFrom": "2026-02-20", "effectiveTo": "2027-02-19", "coverLimit": 22000.00,  "deductible": 250.00 },
+  { "policyId": "POL-H-2003", "policyholderId": "PH-005", "product": "HOME",  "productVersion": "HOME-2024-v1",  "effectiveFrom": "2025-12-01", "effectiveTo": "2026-11-30", "coverLimit": 200000.00, "deductible": 0.00 },
+  { "policyId": "POL-H-2005", "policyholderId": "PH-005", "product": "HOME",  "productVersion": "HOME-2025-v2",  "effectiveFrom": "2026-12-01", "effectiveTo": "2027-11-30", "coverLimit": 200000.00, "deductible": 0.00 },
+  { "policyId": "POL-M-3004", "policyholderId": "PH-006", "product": "MOTOR", "productVersion": "MOTOR-2025-v1", "effectiveFrom": "2026-05-01", "effectiveTo": "2027-04-30", "coverLimit": 15000.00,  "deductible": 100.00 },
+  { "policyId": "POL-H-2004", "policyholderId": "PH-007", "product": "HOME",  "productVersion": "HOME-2025-v2",  "effectiveFrom": "2026-04-01", "effectiveTo": "2027-03-31", "coverLimit": 250000.00, "deductible": 250.00 },
+  { "policyId": "POL-M-3005", "policyholderId": "PH-007", "product": "MOTOR", "productVersion": "MOTOR-2025-v1", "effectiveFrom": "2026-07-01", "effectiveTo": "2027-06-30", "coverLimit": 25000.00,  "deductible": 250.00 }
+]

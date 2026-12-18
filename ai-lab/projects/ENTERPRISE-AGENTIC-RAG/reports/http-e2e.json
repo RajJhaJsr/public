@@ -1,0 +1,64 @@
+{
+  "mode": "FIXTURE_NOT_LIVE_LLM",
+  "realComponents": [
+    "Spring Boot HTTP",
+    "Spring Security",
+    "Spring Batch",
+    "H2 JDBC persistence",
+    "corrective workflow",
+    "review and release"
+  ],
+  "notExercised": [
+    "PostgreSQL extensions",
+    "DMR",
+    "Docling service",
+    "cross-encoder",
+    "real-model semantic quality"
+  ],
+  "checks": [
+    {
+      "test": "HTTP ingestion through Spring Batch, v3/v4",
+      "passed": true
+    },
+    {
+      "test": "Restricted user cannot retrieve titles or content",
+      "passed": true
+    },
+    {
+      "test": "Q&A, idempotency, protected drafts and citation resolution",
+      "passed": true
+    },
+    {
+      "test": "Two-version comparison through planner and evidence workflow",
+      "passed": true
+    },
+    {
+      "test": "Hard-kill restart preserves review state and root budgets",
+      "passed": true
+    },
+    {
+      "test": "Mandatory review, authorized distinct reviewer, release",
+      "passed": true
+    },
+    {
+      "test": "Cross-site mutation boundary",
+      "passed": true
+    },
+    {
+      "test": "Offline H2 backup/restore preserves released answer bindings",
+      "passed": true
+    },
+    {
+      "test": "Bounded concurrent retrieval workload, 20 requests / 4 clients",
+      "passed": true,
+      "p50Ms": 128.09,
+      "p95Ms": 219.63,
+      "model": "fixture only, not a production SLO"
+    },
+    {
+      "test": "Independent ranked retrieval, answer baseline and trajectory evaluation CLI",
+      "passed": true
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,1630 @@
+{
+  "mode": "DEMO_SCRIPTED",
+  "liveModelEvaluated": false,
+  "assertionsPassed": 60,
+  "checks": [
+    "ORD-1001/DELIVERY_AND_REFUND: accepted asynchronously",
+    "ORD-1001: COMPLETED",
+    "ORD-1001: no autonomous business action",
+    "ORD-1001/DELIVERY: validated plan -> scoped context -> delegation -> result",
+    "ORD-1001/REFUND: validated plan -> scoped context -> delegation -> result",
+    "ORD-1001: reconcile after all results, then verify completeness",
+    "ORD-1001: no private snapshot fields leaked",
+    "ORD-1002/DELIVERY_AND_REFUND: accepted asynchronously",
+    "ORD-1002: PARTIAL",
+    "ORD-1002: no autonomous business action",
+    "ORD-1002/DELIVERY: validated plan -> scoped context -> delegation -> result",
+    "ORD-1002/REFUND: validated plan -> scoped context -> delegation -> result",
+    "ORD-1002: reconcile after all results, then verify completeness",
+    "ORD-1002: no private snapshot fields leaked",
+    "ORD-1003/DELIVERY_AND_REFUND: accepted asynchronously",
+    "ORD-1003: PARTIAL",
+    "ORD-1003: no autonomous business action",
+    "ORD-1003/DELIVERY: validated plan -> scoped context -> delegation -> result",
+    "ORD-1003/REFUND: validated plan -> scoped context -> delegation -> result",
+    "ORD-1003: reconcile after all results, then verify completeness",
+    "ORD-1003: no private snapshot fields leaked",
+    "ORD-1004/DELIVERY_AND_REFUND: accepted asynchronously",
+    "ORD-1004: NEEDS_REVIEW",
+    "ORD-1004: no autonomous business action",
+    "ORD-1004/DELIVERY: validated plan -> scoped context -> delegation -> result",
+    "ORD-1004/REFUND: validated plan -> scoped context -> delegation -> result",
+    "ORD-1004: reconcile after all results, then verify completeness",
+    "ORD-1004: no private snapshot fields leaked",
+    "ORD-1005/DELIVERY_AND_REFUND: accepted asynchronously",
+    "ORD-1005: NEEDS_INPUT",
+    "ORD-1005: no autonomous business action",
+    "ORD-1005/DELIVERY: validated plan -> scoped context -> delegation -> result",
+    "ORD-1005/REFUND: validated plan -> scoped context -> delegation -> result",
+    "ORD-1005: reconcile after all results, then verify completeness",
+    "ORD-1005: no private snapshot fields leaked",
+    "ORD-1006/DELIVERY_AND_REFUND: accepted asynchronously",
+    "ORD-1006: FAILED",
+    "ORD-1006: no autonomous business action",
+    "ORD-1006/DELIVERY: validated plan -> scoped context -> delegation -> result",
+    "ORD-1006/REFUND: validated plan -> scoped context -> delegation -> result",
+    "ORD-1006: reconcile after all results, then verify completeness",
+    "ORD-1006: no private snapshot fields leaked",
+    "Happy path proposes review only",
+    "Slow delivery leaves refund finding usable",
+    "Failed refund leaves delivery finding usable",
+    "Conflicting snapshots require resolution",
+    "ORD-1001/DELIVERY_ONLY: accepted asynchronously",
+    "Delivery-only scope omits refund agent",
+    "ORD-1001/DELIVERY_AND_REFUND: accepted asynchronously",
+    "ORD-1001/DELIVERY_AND_REFUND: accepted asynchronously",
+    "Identical request id returns original run",
+    "Idempotency-key content conflict returns 409",
+    "ORD-1002/DELIVERY_AND_REFUND: accepted asynchronously",
+    "Cancellation accepted",
+    "Canceled coordinator cannot become completed",
+    "Remote A2A cancellation acknowledged",
+    "ORD-1001/DELIVERY_AND_REFUND: accepted asynchronously",
+    "Stopped refund process preserves delivery result",
+    "Network outage classified separately",
+    "Bad input rejected before scheduling"
+  ],
+  "scenarios": {
+    "ORD-1001": {
+      "runId": "a488666e-3043-4907-870f-ff8c0ee1e151",
+      "orderId": "ORD-1001",
+      "state": "COMPLETED",
+      "mode": "DEMO_SCRIPTED",
+      "plan": {
+        "delegates": [
+          "DELIVERY",
+          "REFUND"
+        ],
+        "reason": "Delivery and policy checks are independent; run required checks in parallel."
+      },
+      "results": [
+        {
+          "skill": "REFUND",
+          "outcome": "SUCCESS",
+          "taskId": "a632121f-8855-4447-998b-d73d8e262c75",
+          "contextId": "495ad512-345c-415c-bbf6-97ae67e26a43",
+          "finding": {
+            "skill": "REFUND",
+            "orderId": "ORD-1001",
+            "snapshotVersion": 7,
+            "facts": {
+              "deliveryState": "IN_TRANSIT",
+              "paidMinor": "12900",
+              "currency": "USD",
+              "refundEligible": "true"
+            },
+            "evidence": [
+              {
+                "id": "policy:refund-v1",
+                "source": "refund-policy-service",
+                "version": "refund-v1"
+              },
+              {
+                "id": "order:ORD-1001",
+                "source": "order-snapshot",
+                "version": "7"
+              }
+            ],
+            "draftExplanation": "Provisional policy eligibility: true. Delivery must be reconciled before proposing next steps.",
+            "reasoningMode": "DEMO_SCRIPTED"
+          },
+          "detail": "Validated finding"
+        },
+        {
+          "skill": "DELIVERY",
+          "outcome": "SUCCESS",
+          "taskId": "33185722-442f-4ce1-8413-8d8bcffaaa8b",
+          "contextId": "7684564a-07ae-4ecf-b3ab-f61b7bbd2963",
+          "finding": {
+            "skill": "DELIVERY",
+            "orderId": "ORD-1001",
+            "snapshotVersion": 7,
+            "facts": {
+              "reason": "Weather delay at sorting hub",
+              "eta": "2026-10-25",
+              "deliveryState": "IN_TRANSIT"
+            },
+            "evidence": [
+              {
+                "id": "shipment:TRK-1",
+                "source": "shipment-service",
+                "version": "7"
+              }
+            ],
+            "draftExplanation": "Shipment status: IN_TRANSIT. Reason: Weather delay at sorting hub.",
+            "reasoningMode": "DEMO_SCRIPTED"
+          },
+          "detail": "Validated finding"
+        }
+      ],
+      "decision": {
+        "state": "COMPLETED",
+        "missingSkills": [],
+        "conflicts": [],
+        "recommendation": "REFUND_REVIEW_RECOMMENDED",
+        "humanReviewRequired": true
+      },
+      "trajectory": [
+        {
+          "sequence": 1,
+          "time": "2026-10-30T04:08:11.195793928Z",
+          "event": "ACCEPTED",
+          "skill": null,
+          "detail": "Read-only investigation accepted"
+        },
+        {
+          "sequence": 2,
+          "time": "2026-10-30T04:08:11.196676896Z",
+          "event": "PLAN",
+          "skill": null,
+          "detail": "Build the required specialist plan"
+        },
+        {
+          "sequence": 3,
+          "time": "2026-10-30T04:08:11.196842879Z",
+          "event": "PLAN_VALIDATED",
+          "skill": null,
+          "detail": "Allowed specialists and required coverage checked"
+        },
+        {
+          "sequence": 4,
+          "time": "2026-10-30T04:08:11.213918039Z",
+          "event": "CONTEXT_PROJECTED",
+          "skill": "DELIVERY",
+          "detail": "orderId,snapshotVersion,trackingId,promisedDate,asOfDate"
+        },
+        {
+          "sequence": 5,
+          "time": "2026-10-30T04:08:11.215113914Z",
+          "event": "DELEGATE",
+          "skill": "DELIVERY",
+          "detail": "Start independent task"
+        },
+        {
+          "sequence": 6,
+          "time": "2026-10-30T04:08:11.215682149Z",
+          "event": "DISCOVER",
+          "skill": "DELIVERY",
+          "detail": "Fetch the configured agent card"
+        },
+        {
+          "sequence": 7,
+          "time": "2026-10-30T04:08:11.217393619Z",
+          "event": "CONTEXT_PROJECTED",
+          "skill": "REFUND",
+          "detail": "orderId,snapshotVersion,paidMinor,currency,daysLate,deliveryState,policyVersion"
+        },
+        {
+          "sequence": 8,
+          "time": "2026-10-30T04:08:11.217768219Z",
+          "event": "DELEGATE",
+          "skill": "REFUND",
+          "detail": "Start independent task"
+        },
+        {
+          "sequence": 9,
+          "time": "2026-10-30T04:08:11.217861170Z",
+          "event": "DISCOVER",
+          "skill": "REFUND",
+          "detail": "Fetch the configured agent card"
+        },
+        {
+          "sequence": 10,
+          "time": "2026-10-30T04:08:11.383998322Z",
+          "event": "SEND",
+          "skill": "DELIVERY",
+          "detail": "Dispatch the projected WorkOrder"
+        },
+        {
+          "sequence": 11,
+          "time": "2026-10-30T04:08:11.384519937Z",
+          "event": "SEND",
+          "skill": "REFUND",
+          "detail": "Dispatch the projected WorkOrder"
+        },
+        {
+          "sequence": 12,
+          "time": "2026-10-30T04:08:11.536057577Z",
+          "event": "TASK_ACCEPTED",
+          "skill": "REFUND",
+          "detail": "a632121f-8855-4447-998b-d73d8e262c75"
+        },
+        {
+          "sequence": 13,
+          "time": "2026-10-30T04:08:11.536115400Z",
+          "event": "TASK_ACCEPTED",
+          "skill": "DELIVERY",
+          "detail": "33185722-442f-4ce1-8413-8d8bcffaaa8b"
+        },
+        {
+          "sequence": 14,
+          "time": "2026-10-30T04:08:11.611543123Z",
+          "event": "VALIDATED",
+          "skill": "REFUND",
+          "detail": "Identity, schema and evidence references checked"
+        },
+        {
+          "sequence": 15,
+          "time": "2026-10-30T04:08:11.611694564Z",
+          "event": "RESULT",
+          "skill": "REFUND",
+          "detail": "SUCCESS"
+        },
+        {
+          "sequence": 16,
+          "time": "2026-10-30T04:08:11.679490853Z",
+          "event": "VALIDATED",
+          "skill": "DELIVERY",
+          "detail": "Identity, schema and evidence references checked"
+        },
+        {
+          "sequence": 17,
+          "time": "2026-10-30T04:08:11.679597285Z",
+          "event": "RESULT",
+          "skill": "DELIVERY",
+          "detail": "SUCCESS"
+        },
+        {
+          "sequence": 18,
+          "time": "2026-10-30T04:08:11.679624396Z",
+          "event": "RECONCILE",
+          "skill": null,
+          "detail": "Compare shared facts and source versions"
+        },
+        {
+          "sequence": 19,
+          "time": "2026-10-30T04:08:11.680304241Z",
+          "event": "COMPLETENESS_CHECKED",
+          "skill": null,
+          "detail": "Missing required checks: 0"
+        },
+        {
+          "sequence": 20,
+          "time": "2026-10-30T04:08:11.680322338Z",
+          "event": "FINISHED",
+          "skill": null,
+          "detail": "COMPLETED"
+        }
+      ]
+    },
+    "ORD-1002": {
+      "runId": "a3a690ad-82ad-43f9-8527-27338b1717a9",
+      "orderId": "ORD-1002",
+      "state": "PARTIAL",
+      "mode": "DEMO_SCRIPTED",
+      "plan": {
+        "delegates": [
+          "DELIVERY",
+          "REFUND"
+        ],
+        "reason": "Delivery and policy checks are independent; run required checks in parallel."
+      },
+      "results": [
+        {
+          "skill": "REFUND",
+          "outcome": "SUCCESS",
+          "taskId": "99ec177c-30c4-466d-9e47-b01603dc93c6",
+          "contextId": "a2a17ac1-f013-4ccf-99e1-07658f43bcae",
+          "finding": {
+            "skill": "REFUND",
+            "orderId": "ORD-1002",
+            "snapshotVersion": 7,
+            "facts": {
+              "deliveryState": "IN_TRANSIT",
+              "paidMinor": "12900",
+              "currency": "USD",
+              "refundEligible": "true"
+            },
+            "evidence": [
+              {
+                "id": "policy:refund-v1",
+                "source": "refund-policy-service",
+                "version": "refund-v1"
+              },
+              {
+                "id": "order:ORD-1002",
+                "source": "order-snapshot",
+                "version": "7"
+              }
+            ],
+            "draftExplanation": "Provisional policy eligibility: true. Delivery must be reconciled before proposing next steps.",
+            "reasoningMode": "DEMO_SCRIPTED"
+          },
+          "detail": "Validated finding"
+        },
+        {
+          "skill": "DELIVERY",
+          "outcome": "TIMEOUT",
+          "taskId": "44e76482-5a75-4842-985b-b3d820e888ca",
+          "contextId": "1b8c1980-5af8-4deb-a97e-bce147b8bc5d",
+          "finding": null,
+          "detail": "Deadline expired; cancellation is best effort"
+        }
+      ],
+      "decision": {
+        "state": "PARTIAL",
+        "missingSkills": [
+          "DELIVERY"
+        ],
+        "conflicts": [],
+        "recommendation": "KEEP_AVAILABLE_FINDINGS_AND_REQUEST_MISSING_CHECKS",
+        "humanReviewRequired": true
+      },
+      "trajectory": [
+        {
+          "sequence": 1,
+          "time": "2026-10-30T04:08:11.724986278Z",
+          "event": "ACCEPTED",
+          "skill": null,
+          "detail": "Read-only investigation accepted"
+        },
+        {
+          "sequence": 2,
+          "time": "2026-10-30T04:08:11.725326871Z",
+          "event": "PLAN",
+          "skill": null,
+          "detail": "Build the required specialist plan"
+        },
+        {
+          "sequence": 3,
+          "time": "2026-10-30T04:08:11.725380102Z",
+          "event": "PLAN_VALIDATED",
+          "skill": null,
+          "detail": "Allowed specialists and required coverage checked"
+        },
+        {
+          "sequence": 4,
+          "time": "2026-10-30T04:08:11.725518613Z",
+          "event": "CONTEXT_PROJECTED",
+          "skill": "DELIVERY",
+          "detail": "orderId,snapshotVersion,trackingId,promisedDate,asOfDate"
+        },
+        {
+          "sequence": 5,
+          "time": "2026-10-30T04:08:11.725802906Z",
+          "event": "DELEGATE",
+          "skill": "DELIVERY",
+          "detail": "Start independent task"
+        },
+        {
+          "sequence": 6,
+          "time": "2026-10-30T04:08:11.725839882Z",
+          "event": "CONTEXT_PROJECTED",
+          "skill": "REFUND",
+          "detail": "orderId,snapshotVersion,paidMinor,currency,daysLate,deliveryState,policyVersion"
+        },
+        {
+          "sequence": 7,
+          "time": "2026-10-30T04:08:11.725947025Z",
+          "event": "DISCOVER",
+          "skill": "DELIVERY",
+          "detail": "Fetch the configured agent card"
+        },
+        {
+          "sequence": 8,
+          "time": "2026-10-30T04:08:11.726193275Z",
+          "event": "DELEGATE",
+          "skill": "REFUND",
+          "detail": "Start independent task"
+        },
+        {
+          "sequence": 9,
+          "time": "2026-10-30T04:08:11.726280488Z",
+          "event": "DISCOVER",
+          "skill": "REFUND",
+          "detail": "Fetch the configured agent card"
+        },
+        {
+          "sequence": 10,
+          "time": "2026-10-30T04:08:11.730733290Z",
+          "event": "SEND",
+          "skill": "DELIVERY",
+          "detail": "Dispatch the projected WorkOrder"
+        },
+        {
+          "sequence": 11,
+          "time": "2026-10-30T04:08:11.731848903Z",
+          "event": "SEND",
+          "skill": "REFUND",
+          "detail": "Dispatch the projected WorkOrder"
+        },
+        {
+          "sequence": 12,
+          "time": "2026-10-30T04:08:11.737154539Z",
+          "event": "TASK_ACCEPTED",
+          "skill": "DELIVERY",
+          "detail": "44e76482-5a75-4842-985b-b3d820e888ca"
+        },
+        {
+          "sequence": 13,
+          "time": "2026-10-30T04:08:11.741668389Z",
+          "event": "TASK_ACCEPTED",
+          "skill": "REFUND",
+          "detail": "99ec177c-30c4-466d-9e47-b01603dc93c6"
+        },
+        {
+          "sequence": 14,
+          "time": "2026-10-30T04:08:11.797902319Z",
+          "event": "VALIDATED",
+          "skill": "REFUND",
+          "detail": "Identity, schema and evidence references checked"
+        },
+        {
+          "sequence": 15,
+          "time": "2026-10-30T04:08:11.798062954Z",
+          "event": "RESULT",
+          "skill": "REFUND",
+          "detail": "SUCCESS"
+        },
+        {
+          "sequence": 16,
+          "time": "2026-10-30T04:08:14.239168376Z",
+          "event": "CANCEL_UNCONFIRMED",
+          "skill": "DELIVERY",
+          "detail": "44e76482-5a75-4842-985b-b3d820e888ca"
+        },
+        {
+          "sequence": 17,
+          "time": "2026-10-30T04:08:14.239303542Z",
+          "event": "RESULT",
+          "skill": "DELIVERY",
+          "detail": "TIMEOUT"
+        },
+        {
+          "sequence": 18,
+          "time": "2026-10-30T04:08:14.239321700Z",
+          "event": "RECONCILE",
+          "skill": null,
+          "detail": "Compare shared facts and source versions"
+        },
+        {
+          "sequence": 19,
+          "time": "2026-10-30T04:08:14.239707368Z",
+          "event": "COMPLETENESS_CHECKED",
+          "skill": null,
+          "detail": "Missing required checks: 1"
+        },
+        {
+          "sequence": 20,
+          "time": "2026-10-30T04:08:14.239720057Z",
+          "event": "FINISHED",
+          "skill": null,
+          "detail": "PARTIAL"
+        }
+      ]
+    },
+    "ORD-1003": {
+      "runId": "c326a5e4-96e4-4705-a4c7-adae12149714",
+      "orderId": "ORD-1003",
+      "state": "PARTIAL",
+      "mode": "DEMO_SCRIPTED",
+      "plan": {
+        "delegates": [
+          "DELIVERY",
+          "REFUND"
+        ],
+        "reason": "Delivery and policy checks are independent; run required checks in parallel."
+      },
+      "results": [
+        {
+          "skill": "REFUND",
+          "outcome": "FAILED",
+          "taskId": "9323cabe-0f6a-4cf6-9ff6-7488aca05447",
+          "contextId": "b31ffa81-657c-4b29-a8d7-c8e04bba6c7d",
+          "finding": null,
+          "detail": "Remote task did not complete"
+        },
+        {
+          "skill": "DELIVERY",
+          "outcome": "SUCCESS",
+          "taskId": "48b793a2-360b-4391-8e0d-05a60cd3ac88",
+          "contextId": "89943142-edfc-403f-ae2c-0ad657222934",
+          "finding": {
+            "skill": "DELIVERY",
+            "orderId": "ORD-1003",
+            "snapshotVersion": 7,
+            "facts": {
+              "reason": "Weather delay at sorting hub",
+              "eta": "2026-10-25",
+              "deliveryState": "IN_TRANSIT"
+            },
+            "evidence": [
+              {
+                "id": "shipment:TRK-3",
+                "source": "shipment-service",
+                "version": "7"
+              }
+            ],
+            "draftExplanation": "Shipment status: IN_TRANSIT. Reason: Weather delay at sorting hub.",
+            "reasoningMode": "DEMO_SCRIPTED"
+          },
+          "detail": "Validated finding"
+        }
+      ],
+      "decision": {
+        "state": "PARTIAL",
+        "missingSkills": [
+          "REFUND"
+        ],
+        "conflicts": [],
+        "recommendation": "KEEP_AVAILABLE_FINDINGS_AND_REQUEST_MISSING_CHECKS",
+        "humanReviewRequired": true
+      },
+      "trajectory": [
+        {
+          "sequence": 1,
+          "time": "2026-10-30T04:08:14.250311377Z",
+          "event": "ACCEPTED",
+          "skill": null,
+          "detail": "Read-only investigation accepted"
+        },
+        {
+          "sequence": 2,
+          "time": "2026-10-30T04:08:14.250779161Z",
+          "event": "PLAN",
+          "skill": null,
+          "detail": "Build the required specialist plan"
+        },
+        {
+          "sequence": 3,
+          "time": "2026-10-30T04:08:14.250815416Z",
+          "event": "PLAN_VALIDATED",
+          "skill": null,
+          "detail": "Allowed specialists and required coverage checked"
+        },
+        {
+          "sequence": 4,
+          "time": "2026-10-30T04:08:14.250970473Z",
+          "event": "CONTEXT_PROJECTED",
+          "skill": "DELIVERY",
+          "detail": "orderId,snapshotVersion,trackingId,promisedDate,asOfDate"
+        },
+        {
+          "sequence": 5,
+          "time": "2026-10-30T04:08:14.251274551Z",
+          "event": "DELEGATE",
+          "skill": "DELIVERY",
+          "detail": "Start independent task"
+        },
+        {
+          "sequence": 6,
+          "time": "2026-10-30T04:08:14.251296630Z",
+          "event": "CONTEXT_PROJECTED",
+          "skill": "REFUND",
+          "detail": "orderId,snapshotVersion,paidMinor,currency,daysLate,deliveryState,policyVersion"
+        },
+        {
+          "sequence": 7,
+          "time": "2026-10-30T04:08:14.251363276Z",
+          "event": "DISCOVER",
+          "skill": "DELIVERY",
+          "detail": "Fetch the configured agent card"
+        },
+        {
+          "sequence": 8,
+          "time": "2026-10-30T04:08:14.251572255Z",
+          "event": "DELEGATE",
+          "skill": "REFUND",
+          "detail": "Start independent task"
+        },
+        {
+          "sequence": 9,
+          "time": "2026-10-30T04:08:14.251647160Z",
+          "event": "DISCOVER",
+          "skill": "REFUND",
+          "detail": "Fetch the configured agent card"
+        },
+        {
+          "sequence": 10,
+          "time": "2026-10-30T04:08:14.255010147Z",
+          "event": "SEND",
+          "skill": "DELIVERY",
+          "detail": "Dispatch the projected WorkOrder"
+        },
+        {
+          "sequence": 11,
+          "time": "2026-10-30T04:08:14.255552174Z",
+          "event": "SEND",
+          "skill": "REFUND",
+          "detail": "Dispatch the projected WorkOrder"
+        },
+        {
+          "sequence": 12,
+          "time": "2026-10-30T04:08:14.260538918Z",
+          "event": "TASK_ACCEPTED",
+          "skill": "DELIVERY",
+          "detail": "48b793a2-360b-4391-8e0d-05a60cd3ac88"
+        },
+        {
+          "sequence": 13,
+          "time": "2026-10-30T04:08:14.262458015Z",
+          "event": "TASK_ACCEPTED",
+          "skill": "REFUND",
+          "detail": "9323cabe-0f6a-4cf6-9ff6-7488aca05447"
+        },
+        {
+          "sequence": 14,
+          "time": "2026-10-30T04:08:14.318884269Z",
+          "event": "RESULT",
+          "skill": "REFUND",
+          "detail": "FAILED"
+        },
+        {
+          "sequence": 15,
+          "time": "2026-10-30T04:08:14.427448476Z",
+          "event": "VALIDATED",
+          "skill": "DELIVERY",
+          "detail": "Identity, schema and evidence references checked"
+        },
+        {
+          "sequence": 16,
+          "time": "2026-10-30T04:08:14.427563487Z",
+          "event": "RESULT",
+          "skill": "DELIVERY",
+          "detail": "SUCCESS"
+        },
+        {
+          "sequence": 17,
+          "time": "2026-10-30T04:08:14.427582105Z",
+          "event": "RECONCILE",
+          "skill": null,
+          "detail": "Compare shared facts and source versions"
+        },
+        {
+          "sequence": 18,
+          "time": "2026-10-30T04:08:14.427641646Z",
+          "event": "COMPLETENESS_CHECKED",
+          "skill": null,
+          "detail": "Missing required checks: 1"
+        },
+        {
+          "sequence": 19,
+          "time": "2026-10-30T04:08:14.427649378Z",
+          "event": "FINISHED",
+          "skill": null,
+          "detail": "PARTIAL"
+        }
+      ]
+    },
+    "ORD-1004": {
+      "runId": "0b6bbe36-9799-4bf2-8aa0-64add31e3cec",
+      "orderId": "ORD-1004",
+      "state": "NEEDS_REVIEW",
+      "mode": "DEMO_SCRIPTED",
+      "plan": {
+        "delegates": [
+          "DELIVERY",
+          "REFUND"
+        ],
+        "reason": "Delivery and policy checks are independent; run required checks in parallel."
+      },
+      "results": [
+        {
+          "skill": "REFUND",
+          "outcome": "SUCCESS",
+          "taskId": "d3dc23ed-40e1-4b58-9e35-3abd9b659e5c",
+          "contextId": "6fa5e604-9e24-4d01-b8c6-c10aeffb5f73",
+          "finding": {
+            "skill": "REFUND",
+            "orderId": "ORD-1004",
+            "snapshotVersion": 7,
+            "facts": {
+              "deliveryState": "IN_TRANSIT",
+              "paidMinor": "12900",
+              "currency": "USD",
+              "refundEligible": "true"
+            },
+            "evidence": [
+              {
+                "id": "policy:refund-v1",
+                "source": "refund-policy-service",
+                "version": "refund-v1"
+              },
+              {
+                "id": "order:ORD-1004",
+                "source": "order-snapshot",
+                "version": "7"
+              }
+            ],
+            "draftExplanation": "Provisional policy eligibility: true. Delivery must be reconciled before proposing next steps.",
+            "reasoningMode": "DEMO_SCRIPTED"
+          },
+          "detail": "Validated finding"
+        },
+        {
+          "skill": "DELIVERY",
+          "outcome": "SUCCESS",
+          "taskId": "c63e5d85-39f5-4f54-a948-33ff198164e0",
+          "contextId": "45facf09-7bb7-4d5a-b691-2563a7c73f29",
+          "finding": {
+            "skill": "DELIVERY",
+            "orderId": "ORD-1004",
+            "snapshotVersion": 7,
+            "facts": {
+              "reason": "Delivered to reception",
+              "eta": "2026-10-25",
+              "deliveryState": "DELIVERED"
+            },
+            "evidence": [
+              {
+                "id": "shipment:TRK-4",
+                "source": "shipment-service",
+                "version": "8"
+              }
+            ],
+            "draftExplanation": "Shipment status: DELIVERED. Reason: Delivered to reception.",
+            "reasoningMode": "DEMO_SCRIPTED"
+          },
+          "detail": "Validated finding"
+        }
+      ],
+      "decision": {
+        "state": "NEEDS_REVIEW",
+        "missingSkills": [],
+        "conflicts": [
+          "Delivery source reports DELIVERED; the refund check used IN_TRANSIT. Refresh the order snapshot and recheck policy."
+        ],
+        "recommendation": "RESOLVE_CONFLICT_BEFORE_RECOMMENDING_REFUND",
+        "humanReviewRequired": true
+      },
+      "trajectory": [
+        {
+          "sequence": 1,
+          "time": "2026-10-30T04:08:14.456144062Z",
+          "event": "ACCEPTED",
+          "skill": null,
+          "detail": "Read-only investigation accepted"
+        },
+        {
+          "sequence": 2,
+          "time": "2026-10-30T04:08:14.456542545Z",
+          "event": "PLAN",
+          "skill": null,
+          "detail": "Build the required specialist plan"
+        },
+        {
+          "sequence": 3,
+          "time": "2026-10-30T04:08:14.456582916Z",
+          "event": "PLAN_VALIDATED",
+          "skill": null,
+          "detail": "Allowed specialists and required coverage checked"
+        },
+        {
+          "sequence": 4,
+          "time": "2026-10-30T04:08:14.456717401Z",
+          "event": "CONTEXT_PROJECTED",
+          "skill": "DELIVERY",
+          "detail": "orderId,snapshotVersion,trackingId,promisedDate,asOfDate"
+        },
+        {
+          "sequence": 5,
+          "time": "2026-10-30T04:08:14.456997588Z",
+          "event": "DELEGATE",
+          "skill": "DELIVERY",
+          "detail": "Start independent task"
+        },
+        {
+          "sequence": 6,
+          "time": "2026-10-30T04:08:14.457135469Z",
+          "event": "CONTEXT_PROJECTED",
+          "skill": "REFUND",
+          "detail": "orderId,snapshotVersion,paidMinor,currency,daysLate,deliveryState,policyVersion"
+        },
+        {
+          "sequence": 7,
+          "time": "2026-10-30T04:08:14.457149750Z",
+          "event": "DISCOVER",
+          "skill": "DELIVERY",
+          "detail": "Fetch the configured agent card"
+        },
+        {
+          "sequence": 8,
+          "time": "2026-10-30T04:08:14.457370312Z",
+          "event": "DELEGATE",
+          "skill": "REFUND",
+          "detail": "Start independent task"
+        },
+        {
+          "sequence": 9,
+          "time": "2026-10-30T04:08:14.457474240Z",
+          "event": "DISCOVER",
+          "skill": "REFUND",
+          "detail": "Fetch the configured agent card"
+        },
+        {
+          "sequence": 10,
+          "time": "2026-10-30T04:08:14.461785234Z",
+          "event": "SEND",
+          "skill": "DELIVERY",
+          "detail": "Dispatch the projected WorkOrder"
+        },
+        {
+          "sequence": 11,
+          "time": "2026-10-30T04:08:14.464629110Z",
+          "event": "SEND",
+          "skill": "REFUND",
+          "detail": "Dispatch the projected WorkOrder"
+        },
+        {
+          "sequence": 12,
+          "time": "2026-10-30T04:08:14.472565402Z",
+          "event": "TASK_ACCEPTED",
+          "skill": "DELIVERY",
+          "detail": "c63e5d85-39f5-4f54-a948-33ff198164e0"
+        },
+        {
+          "sequence": 13,
+          "time": "2026-10-30T04:08:14.472735702Z",
+          "event": "TASK_ACCEPTED",
+          "skill": "REFUND",
+          "detail": "d3dc23ed-40e1-4b58-9e35-3abd9b659e5c"
+        },
+        {
+          "sequence": 14,
+          "time": "2026-10-30T04:08:14.529675855Z",
+          "event": "VALIDATED",
+          "skill": "REFUND",
+          "detail": "Identity, schema and evidence references checked"
+        },
+        {
+          "sequence": 15,
+          "time": "2026-10-30T04:08:14.529789914Z",
+          "event": "RESULT",
+          "skill": "REFUND",
+          "detail": "SUCCESS"
+        },
+        {
+          "sequence": 16,
+          "time": "2026-10-30T04:08:14.640303970Z",
+          "event": "VALIDATED",
+          "skill": "DELIVERY",
+          "detail": "Identity, schema and evidence references checked"
+        },
+        {
+          "sequence": 17,
+          "time": "2026-10-30T04:08:14.640412160Z",
+          "event": "RESULT",
+          "skill": "DELIVERY",
+          "detail": "SUCCESS"
+        },
+        {
+          "sequence": 18,
+          "time": "2026-10-30T04:08:14.640441565Z",
+          "event": "RECONCILE",
+          "skill": null,
+          "detail": "Compare shared facts and source versions"
+        },
+        {
+          "sequence": 19,
+          "time": "2026-10-30T04:08:14.640707020Z",
+          "event": "COMPLETENESS_CHECKED",
+          "skill": null,
+          "detail": "Missing required checks: 0"
+        },
+        {
+          "sequence": 20,
+          "time": "2026-10-30T04:08:14.640717285Z",
+          "event": "FINISHED",
+          "skill": null,
+          "detail": "NEEDS_REVIEW"
+        }
+      ]
+    },
+    "ORD-1005": {
+      "runId": "683dc021-ed55-4954-8571-590dab13c71f",
+      "orderId": "ORD-1005",
+      "state": "NEEDS_INPUT",
+      "mode": "DEMO_SCRIPTED",
+      "plan": {
+        "delegates": [
+          "DELIVERY",
+          "REFUND"
+        ],
+        "reason": "Delivery and policy checks are independent; run required checks in parallel."
+      },
+      "results": [
+        {
+          "skill": "DELIVERY",
+          "outcome": "INPUT_REQUIRED",
+          "taskId": "90c754c3-a6f6-4710-bac9-5fb71b7417b0",
+          "contextId": "a0de5a01-e67e-4f7b-9c86-7b0f6b322b18",
+          "finding": null,
+          "detail": "Specialist needs more input; inspect its task status"
+        },
+        {
+          "skill": "REFUND",
+          "outcome": "SUCCESS",
+          "taskId": "aede67cd-f80e-4fd7-aab1-6b3ed9fa0fe9",
+          "contextId": "e7d3190e-9463-487f-ab29-e3e05675ed0c",
+          "finding": {
+            "skill": "REFUND",
+            "orderId": "ORD-1005",
+            "snapshotVersion": 7,
+            "facts": {
+              "deliveryState": "IN_TRANSIT",
+              "paidMinor": "12900",
+              "currency": "USD",
+              "refundEligible": "true"
+            },
+            "evidence": [
+              {
+                "id": "policy:refund-v1",
+                "source": "refund-policy-service",
+                "version": "refund-v1"
+              },
+              {
+                "id": "order:ORD-1005",
+                "source": "order-snapshot",
+                "version": "7"
+              }
+            ],
+            "draftExplanation": "Provisional policy eligibility: true. Delivery must be reconciled before proposing next steps.",
+            "reasoningMode": "DEMO_SCRIPTED"
+          },
+          "detail": "Validated finding"
+        }
+      ],
+      "decision": {
+        "state": "NEEDS_INPUT",
+        "missingSkills": [
+          "DELIVERY"
+        ],
+        "conflicts": [],
+        "recommendation": "KEEP_AVAILABLE_FINDINGS_AND_REQUEST_MISSING_CHECKS",
+        "humanReviewRequired": true
+      },
+      "trajectory": [
+        {
+          "sequence": 1,
+          "time": "2026-10-30T04:08:14.661655137Z",
+          "event": "ACCEPTED",
+          "skill": null,
+          "detail": "Read-only investigation accepted"
+        },
+        {
+          "sequence": 2,
+          "time": "2026-10-30T04:08:14.661816508Z",
+          "event": "PLAN",
+          "skill": null,
+          "detail": "Build the required specialist plan"
+        },
+        {
+          "sequence": 3,
+          "time": "2026-10-30T04:08:14.661849358Z",
+          "event": "PLAN_VALIDATED",
+          "skill": null,
+          "detail": "Allowed specialists and required coverage checked"
+        },
+        {
+          "sequence": 4,
+          "time": "2026-10-30T04:08:14.662021029Z",
+          "event": "CONTEXT_PROJECTED",
+          "skill": "DELIVERY",
+          "detail": "orderId,snapshotVersion,trackingId,promisedDate,asOfDate"
+        },
+        {
+          "sequence": 5,
+          "time": "2026-10-30T04:08:14.662084512Z",
+          "event": "DELEGATE",
+          "skill": "DELIVERY",
+          "detail": "Start independent task"
+        },
+        {
+          "sequence": 6,
+          "time": "2026-10-30T04:08:14.662114302Z",
+          "event": "CONTEXT_PROJECTED",
+          "skill": "REFUND",
+          "detail": "orderId,snapshotVersion,paidMinor,currency,daysLate,deliveryState,policyVersion"
+        },
+        {
+          "sequence": 7,
+          "time": "2026-10-30T04:08:14.662163953Z",
+          "event": "DISCOVER",
+          "skill": "DELIVERY",
+          "detail": "Fetch the configured agent card"
+        },
+        {
+          "sequence": 8,
+          "time": "2026-10-30T04:08:14.662248527Z",
+          "event": "DELEGATE",
+          "skill": "REFUND",
+          "detail": "Start independent task"
+        },
+        {
+          "sequence": 9,
+          "time": "2026-10-30T04:08:14.662383903Z",
+          "event": "DISCOVER",
+          "skill": "REFUND",
+          "detail": "Fetch the configured agent card"
+        },
+        {
+          "sequence": 10,
+          "time": "2026-10-30T04:08:14.665964372Z",
+          "event": "SEND",
+          "skill": "DELIVERY",
+          "detail": "Dispatch the projected WorkOrder"
+        },
+        {
+          "sequence": 11,
+          "time": "2026-10-30T04:08:14.667667209Z",
+          "event": "SEND",
+          "skill": "REFUND",
+          "detail": "Dispatch the projected WorkOrder"
+        },
+        {
+          "sequence": 12,
+          "time": "2026-10-30T04:08:14.674936359Z",
+          "event": "TASK_ACCEPTED",
+          "skill": "DELIVERY",
+          "detail": "90c754c3-a6f6-4710-bac9-5fb71b7417b0"
+        },
+        {
+          "sequence": 13,
+          "time": "2026-10-30T04:08:14.674966009Z",
+          "event": "TASK_ACCEPTED",
+          "skill": "REFUND",
+          "detail": "aede67cd-f80e-4fd7-aab1-6b3ed9fa0fe9"
+        },
+        {
+          "sequence": 14,
+          "time": "2026-10-30T04:08:14.731233731Z",
+          "event": "RESULT",
+          "skill": "DELIVERY",
+          "detail": "INPUT_REQUIRED"
+        },
+        {
+          "sequence": 15,
+          "time": "2026-10-30T04:08:14.732306327Z",
+          "event": "VALIDATED",
+          "skill": "REFUND",
+          "detail": "Identity, schema and evidence references checked"
+        },
+        {
+          "sequence": 16,
+          "time": "2026-10-30T04:08:14.732350274Z",
+          "event": "RESULT",
+          "skill": "REFUND",
+          "detail": "SUCCESS"
+        },
+        {
+          "sequence": 17,
+          "time": "2026-10-30T04:08:14.732360740Z",
+          "event": "RECONCILE",
+          "skill": null,
+          "detail": "Compare shared facts and source versions"
+        },
+        {
+          "sequence": 18,
+          "time": "2026-10-30T04:08:14.732419429Z",
+          "event": "COMPLETENESS_CHECKED",
+          "skill": null,
+          "detail": "Missing required checks: 1"
+        },
+        {
+          "sequence": 19,
+          "time": "2026-10-30T04:08:14.732447712Z",
+          "event": "FINISHED",
+          "skill": null,
+          "detail": "NEEDS_INPUT"
+        }
+      ]
+    },
+    "ORD-1006": {
+      "runId": "42ea8c80-8aea-40ef-b5b9-f45592a988d8",
+      "orderId": "ORD-1006",
+      "state": "FAILED",
+      "mode": "DEMO_SCRIPTED",
+      "plan": {
+        "delegates": [
+          "DELIVERY",
+          "REFUND"
+        ],
+        "reason": "Delivery and policy checks are independent; run required checks in parallel."
+      },
+      "results": [
+        {
+          "skill": "REFUND",
+          "outcome": "FAILED",
+          "taskId": "4f8e392e-da37-4fcf-a286-8c1f9511cbcc",
+          "contextId": "9470e996-0169-4ed6-8c26-490fa8c662eb",
+          "finding": null,
+          "detail": "Remote task did not complete"
+        },
+        {
+          "skill": "DELIVERY",
+          "outcome": "FAILED",
+          "taskId": "23e8c335-38af-4dbc-bd85-b0791c879e96",
+          "contextId": "1ca25912-7ce9-4ac7-a96a-b13be1eb8023",
+          "finding": null,
+          "detail": "Remote task did not complete"
+        }
+      ],
+      "decision": {
+        "state": "FAILED",
+        "missingSkills": [
+          "DELIVERY",
+          "REFUND"
+        ],
+        "conflicts": [],
+        "recommendation": "KEEP_AVAILABLE_FINDINGS_AND_REQUEST_MISSING_CHECKS",
+        "humanReviewRequired": true
+      },
+      "trajectory": [
+        {
+          "sequence": 1,
+          "time": "2026-10-30T04:08:14.770124619Z",
+          "event": "ACCEPTED",
+          "skill": null,
+          "detail": "Read-only investigation accepted"
+        },
+        {
+          "sequence": 2,
+          "time": "2026-10-30T04:08:14.770250495Z",
+          "event": "PLAN",
+          "skill": null,
+          "detail": "Build the required specialist plan"
+        },
+        {
+          "sequence": 3,
+          "time": "2026-10-30T04:08:14.770282925Z",
+          "event": "PLAN_VALIDATED",
+          "skill": null,
+          "detail": "Allowed specialists and required coverage checked"
+        },
+        {
+          "sequence": 4,
+          "time": "2026-10-30T04:08:14.770405722Z",
+          "event": "CONTEXT_PROJECTED",
+          "skill": "DELIVERY",
+          "detail": "orderId,snapshotVersion,trackingId,promisedDate,asOfDate"
+        },
+        {
+          "sequence": 5,
+          "time": "2026-10-30T04:08:14.770514318Z",
+          "event": "CONTEXT_PROJECTED",
+          "skill": "REFUND",
+          "detail": "orderId,snapshotVersion,paidMinor,currency,daysLate,deliveryState,policyVersion"
+        },
+        {
+          "sequence": 6,
+          "time": "2026-10-30T04:08:14.770569242Z",
+          "event": "DELEGATE",
+          "skill": "DELIVERY",
+          "detail": "Start independent task"
+        },
+        {
+          "sequence": 7,
+          "time": "2026-10-30T04:08:14.770627255Z",
+          "event": "DELEGATE",
+          "skill": "REFUND",
+          "detail": "Start independent task"
+        },
+        {
+          "sequence": 8,
+          "time": "2026-10-30T04:08:14.770726622Z",
+          "event": "DISCOVER",
+          "skill": "DELIVERY",
+          "detail": "Fetch the configured agent card"
+        },
+        {
+          "sequence": 9,
+          "time": "2026-10-30T04:08:14.770774079Z",
+          "event": "DISCOVER",
+          "skill": "REFUND",
+          "detail": "Fetch the configured agent card"
+        },
+        {
+          "sequence": 10,
+          "time": "2026-10-30T04:08:14.775227265Z",
+          "event": "SEND",
+          "skill": "DELIVERY",
+          "detail": "Dispatch the projected WorkOrder"
+        },
+        {
+          "sequence": 11,
+          "time": "2026-10-30T04:08:14.776330201Z",
+          "event": "SEND",
+          "skill": "REFUND",
+          "detail": "Dispatch the projected WorkOrder"
+        },
+        {
+          "sequence": 12,
+          "time": "2026-10-30T04:08:14.782530191Z",
+          "event": "TASK_ACCEPTED",
+          "skill": "DELIVERY",
+          "detail": "23e8c335-38af-4dbc-bd85-b0791c879e96"
+        },
+        {
+          "sequence": 13,
+          "time": "2026-10-30T04:08:14.786784423Z",
+          "event": "TASK_ACCEPTED",
+          "skill": "REFUND",
+          "detail": "4f8e392e-da37-4fcf-a286-8c1f9511cbcc"
+        },
+        {
+          "sequence": 14,
+          "time": "2026-10-30T04:08:14.843344296Z",
+          "event": "RESULT",
+          "skill": "REFUND",
+          "detail": "FAILED"
+        },
+        {
+          "sequence": 15,
+          "time": "2026-10-30T04:08:14.952237886Z",
+          "event": "RESULT",
+          "skill": "DELIVERY",
+          "detail": "FAILED"
+        },
+        {
+          "sequence": 16,
+          "time": "2026-10-30T04:08:14.952277146Z",
+          "event": "RECONCILE",
+          "skill": null,
+          "detail": "Compare shared facts and source versions"
+        },
+        {
+          "sequence": 17,
+          "time": "2026-10-30T04:08:14.952400053Z",
+          "event": "COMPLETENESS_CHECKED",
+          "skill": null,
+          "detail": "Missing required checks: 2"
+        },
+        {
+          "sequence": 18,
+          "time": "2026-10-30T04:08:14.952408816Z",
+          "event": "FINISHED",
+          "skill": null,
+          "detail": "FAILED"
+        }
+      ]
+    },
+    "cancellation": {
+      "runId": "0aa8e7d0-2c54-4f69-a197-4934d0d1bffe",
+      "orderId": "ORD-1002",
+      "state": "CANCELED",
+      "mode": "DEMO_SCRIPTED",
+      "plan": {
+        "delegates": [
+          "DELIVERY",
+          "REFUND"
+        ],
+        "reason": "Delivery and policy checks are independent; run required checks in parallel."
+      },
+      "results": [
+        {
+          "skill": "DELIVERY",
+          "outcome": "CANCELED",
+          "taskId": "0b67ff92-9233-4fe2-8373-9dbea00d393e",
+          "contextId": "09d5b390-ff8f-4cb6-963c-3ac4a0b61952",
+          "finding": null,
+          "detail": "Delegation canceled"
+        },
+        {
+          "skill": "REFUND",
+          "outcome": "CANCELED",
+          "taskId": "c2a9bf06-6168-4b87-a0bd-bff735653079",
+          "contextId": "727dacf1-101c-400e-9a1c-059981509bd7",
+          "finding": null,
+          "detail": "Delegation canceled"
+        }
+      ],
+      "decision": {
+        "state": "CANCELED",
+        "missingSkills": [
+          "DELIVERY",
+          "REFUND"
+        ],
+        "conflicts": [],
+        "recommendation": "INVESTIGATION_CANCELED",
+        "humanReviewRequired": true
+      },
+      "trajectory": [
+        {
+          "sequence": 1,
+          "time": "2026-10-30T04:08:15.209021272Z",
+          "event": "ACCEPTED",
+          "skill": null,
+          "detail": "Read-only investigation accepted"
+        },
+        {
+          "sequence": 2,
+          "time": "2026-10-30T04:08:15.210459125Z",
+          "event": "PLAN",
+          "skill": null,
+          "detail": "Build the required specialist plan"
+        },
+        {
+          "sequence": 3,
+          "time": "2026-10-30T04:08:15.210505906Z",
+          "event": "PLAN_VALIDATED",
+          "skill": null,
+          "detail": "Allowed specialists and required coverage checked"
+        },
+        {
+          "sequence": 4,
+          "time": "2026-10-30T04:08:15.210628693Z",
+          "event": "CONTEXT_PROJECTED",
+          "skill": "DELIVERY",
+          "detail": "orderId,snapshotVersion,trackingId,promisedDate,asOfDate"
+        },
+        {
+          "sequence": 5,
+          "time": "2026-10-30T04:08:15.210739712Z",
+          "event": "DELEGATE",
+          "skill": "DELIVERY",
+          "detail": "Start independent task"
+        },
+        {
+          "sequence": 6,
+          "time": "2026-10-30T04:08:15.210832824Z",
+          "event": "DISCOVER",
+          "skill": "DELIVERY",
+          "detail": "Fetch the configured agent card"
+        },
+        {
+          "sequence": 7,
+          "time": "2026-10-30T04:08:15.211312216Z",
+          "event": "CONTEXT_PROJECTED",
+          "skill": "REFUND",
+          "detail": "orderId,snapshotVersion,paidMinor,currency,daysLate,deliveryState,policyVersion"
+        },
+        {
+          "sequence": 8,
+          "time": "2026-10-30T04:08:15.211532141Z",
+          "event": "DELEGATE",
+          "skill": "REFUND",
+          "detail": "Start independent task"
+        },
+        {
+          "sequence": 9,
+          "time": "2026-10-30T04:08:15.211598382Z",
+          "event": "DISCOVER",
+          "skill": "REFUND",
+          "detail": "Fetch the configured agent card"
+        },
+        {
+          "sequence": 10,
+          "time": "2026-10-30T04:08:15.215002853Z",
+          "event": "SEND",
+          "skill": "DELIVERY",
+          "detail": "Dispatch the projected WorkOrder"
+        },
+        {
+          "sequence": 11,
+          "time": "2026-10-30T04:08:15.215384105Z",
+          "event": "SEND",
+          "skill": "REFUND",
+          "detail": "Dispatch the projected WorkOrder"
+        },
+        {
+          "sequence": 12,
+          "time": "2026-10-30T04:08:15.221262748Z",
+          "event": "TASK_ACCEPTED",
+          "skill": "DELIVERY",
+          "detail": "0b67ff92-9233-4fe2-8373-9dbea00d393e"
+        },
+        {
+          "sequence": 13,
+          "time": "2026-10-30T04:08:15.222979877Z",
+          "event": "TASK_ACCEPTED",
+          "skill": "REFUND",
+          "detail": "c2a9bf06-6168-4b87-a0bd-bff735653079"
+        },
+        {
+          "sequence": 14,
+          "time": "2026-10-30T04:08:15.248546001Z",
+          "event": "CANCEL_REQUESTED",
+          "skill": null,
+          "detail": "Stop active delegations; remote cancellation is best effort"
+        },
+        {
+          "sequence": 15,
+          "time": "2026-10-30T04:08:15.276183262Z",
+          "event": "CANCEL_ACKNOWLEDGED",
+          "skill": "DELIVERY",
+          "detail": "0b67ff92-9233-4fe2-8373-9dbea00d393e"
+        },
+        {
+          "sequence": 16,
+          "time": "2026-10-30T04:08:15.276317808Z",
+          "event": "RESULT",
+          "skill": "DELIVERY",
+          "detail": "CANCELED"
+        },
+        {
+          "sequence": 17,
+          "time": "2026-10-30T04:08:15.281486719Z",
+          "event": "CANCEL_UNCONFIRMED",
+          "skill": "REFUND",
+          "detail": "c2a9bf06-6168-4b87-a0bd-bff735653079"
+        },
+        {
+          "sequence": 18,
+          "time": "2026-10-30T04:08:15.281600944Z",
+          "event": "RESULT",
+          "skill": "REFUND",
+          "detail": "CANCELED"
+        }
+      ]
+    },
+    "refund-process-down": {
+      "runId": "748d1421-636a-4482-bf3a-b04900f65ad7",
+      "orderId": "ORD-1001",
+      "state": "PARTIAL",
+      "mode": "DEMO_SCRIPTED",
+      "plan": {
+        "delegates": [
+          "DELIVERY",
+          "REFUND"
+        ],
+        "reason": "Delivery and policy checks are independent; run required checks in parallel."
+      },
+      "results": [
+        {
+          "skill": "REFUND",
+          "outcome": "UNAVAILABLE",
+          "taskId": null,
+          "contextId": null,
+          "finding": null,
+          "detail": "Network failure; task may still exist until its deadline"
+        },
+        {
+          "skill": "DELIVERY",
+          "outcome": "SUCCESS",
+          "taskId": "266e6f7c-f4a6-4eda-b12a-dbb77a44a71b",
+          "contextId": "069820b0-1962-4c22-a424-d1d5fd91310a",
+          "finding": {
+            "skill": "DELIVERY",
+            "orderId": "ORD-1001",
+            "snapshotVersion": 7,
+            "facts": {
+              "reason": "Weather delay at sorting hub",
+              "eta": "2026-10-25",
+              "deliveryState": "IN_TRANSIT"
+            },
+            "evidence": [
+              {
+                "id": "shipment:TRK-1",
+                "source": "shipment-service",
+                "version": "7"
+              }
+            ],
+            "draftExplanation": "Shipment status: IN_TRANSIT. Reason: Weather delay at sorting hub.",
+            "reasoningMode": "DEMO_SCRIPTED"
+          },
+          "detail": "Validated finding"
+        }
+      ],
+      "decision": {
+        "state": "PARTIAL",
+        "missingSkills": [
+          "REFUND"
+        ],
+        "conflicts": [],
+        "recommendation": "KEEP_AVAILABLE_FINDINGS_AND_REQUEST_MISSING_CHECKS",
+        "humanReviewRequired": true
+      },
+      "trajectory": [
+        {
+          "sequence": 1,
+          "time": "2026-10-30T04:08:15.973620214Z",
+          "event": "ACCEPTED",
+          "skill": null,
+          "detail": "Read-only investigation accepted"
+        },
+        {
+          "sequence": 2,
+          "time": "2026-10-30T04:08:15.973765565Z",
+          "event": "PLAN",
+          "skill": null,
+          "detail": "Build the required specialist plan"
+        },
+        {
+          "sequence": 3,
+          "time": "2026-10-30T04:08:15.973798655Z",
+          "event": "PLAN_VALIDATED",
+          "skill": null,
+          "detail": "Allowed specialists and required coverage checked"
+        },
+        {
+          "sequence": 4,
+          "time": "2026-10-30T04:08:15.973896974Z",
+          "event": "CONTEXT_PROJECTED",
+          "skill": "DELIVERY",
+          "detail": "orderId,snapshotVersion,trackingId,promisedDate,asOfDate"
+        },
+        {
+          "sequence": 5,
+          "time": "2026-10-30T04:08:15.973967070Z",
+          "event": "CONTEXT_PROJECTED",
+          "skill": "REFUND",
+          "detail": "orderId,snapshotVersion,paidMinor,currency,daysLate,deliveryState,policyVersion"
+        },
+        {
+          "sequence": 6,
+          "time": "2026-10-30T04:08:15.974023385Z",
+          "event": "DELEGATE",
+          "skill": "DELIVERY",
+          "detail": "Start independent task"
+        },
+        {
+          "sequence": 7,
+          "time": "2026-10-30T04:08:15.974060912Z",
+          "event": "DELEGATE",
+          "skill": "REFUND",
+          "detail": "Start independent task"
+        },
+        {
+          "sequence": 8,
+          "time": "2026-10-30T04:08:15.974098439Z",
+          "event": "DISCOVER",
+          "skill": "DELIVERY",
+          "detail": "Fetch the configured agent card"
+        },
+        {
+          "sequence": 9,
+          "time": "2026-10-30T04:08:15.974127793Z",
+          "event": "DISCOVER",
+          "skill": "REFUND",
+          "detail": "Fetch the configured agent card"
+        },
+        {
+          "sequence": 10,
+          "time": "2026-10-30T04:08:15.977775377Z",
+          "event": "RESULT",
+          "skill": "REFUND",
+          "detail": "UNAVAILABLE"
+        },
+        {
+          "sequence": 11,
+          "time": "2026-10-30T04:08:15.979329380Z",
+          "event": "SEND",
+          "skill": "DELIVERY",
+          "detail": "Dispatch the projected WorkOrder"
+        },
+        {
+          "sequence": 12,
+          "time": "2026-10-30T04:08:15.984334350Z",
+          "event": "TASK_ACCEPTED",
+          "skill": "DELIVERY",
+          "detail": "266e6f7c-f4a6-4eda-b12a-dbb77a44a71b"
+        },
+        {
+          "sequence": 13,
+          "time": "2026-10-30T04:08:16.149760659Z",
+          "event": "VALIDATED",
+          "skill": "DELIVERY",
+          "detail": "Identity, schema and evidence references checked"
+        },
+        {
+          "sequence": 14,
+          "time": "2026-10-30T04:08:16.150243781Z",
+          "event": "RESULT",
+          "skill": "DELIVERY",
+          "detail": "SUCCESS"
+        },
+        {
+          "sequence": 15,
+          "time": "2026-10-30T04:08:16.150258863Z",
+          "event": "RECONCILE",
+          "skill": null,
+          "detail": "Compare shared facts and source versions"
+        },
+        {
+          "sequence": 16,
+          "time": "2026-10-30T04:08:16.150323972Z",
+          "event": "COMPLETENESS_CHECKED",
+          "skill": null,
+          "detail": "Missing required checks: 1"
+        },
+        {
+          "sequence": 17,
+          "time": "2026-10-30T04:08:16.150331594Z",
+          "event": "FINISHED",
+          "skill": null,
+          "detail": "PARTIAL"
+        }
+      ]
+    }
+  }
+}

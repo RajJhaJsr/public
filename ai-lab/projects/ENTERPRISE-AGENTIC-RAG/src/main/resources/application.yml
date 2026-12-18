@@ -1,0 +1,60 @@
+server:
+  port: 8080
+  shutdown: graceful
+  error:
+    include-message: never
+    include-stacktrace: never
+spring:
+  application:
+    name: enterprise-knowledge-copilot
+  lifecycle:
+    timeout-per-shutdown-phase: 40s
+  datasource:
+    url: ${COPILOT_DB_URL:jdbc:postgresql://localhost:5432/copilot}
+    username: ${COPILOT_DB_USER:copilot_app}
+    password: ${COPILOT_DB_PASSWORD:}
+    hikari:
+      maximum-pool-size: 12
+      connection-timeout: 3000
+  flyway:
+    locations: classpath:db/migration,classpath:db/postgresql
+    user: ${COPILOT_MIGRATION_USER:copilot_owner}
+    password: ${COPILOT_MIGRATION_PASSWORD:}
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 14MB
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,prometheus
+  endpoint:
+    health:
+      show-details: never
+  tracing:
+    sampling:
+      probability: 1.0
+copilot:
+  mode: live
+  dmr-url: ${DMR_URL:http://localhost:12434/engines/v1}
+  generator: ${GENERATOR_MODEL:ai/qwen3}
+  judge: ${JUDGE_MODEL:ai/gemma3}
+  embedding: ${EMBEDDING_MODEL:ai/qwen3-embedding}
+  utilities-url: ${UTILITIES_URL:http://localhost:8092}
+  docling-url: ${DOCLING_URL:http://localhost:8091}
+  generator-digest: ${GENERATOR_DIGEST:UNPINNED}
+  judge-digest: ${JUDGE_DIGEST:UNPINNED}
+  embedding-digest: ${EMBEDDING_DIGEST:UNPINNED}
+  writer-url: ${COPILOT_DB_URL:jdbc:postgresql://localhost:5432/copilot}
+  writer-user: ${COPILOT_INGEST_USER:copilot_ingest}
+  writer-password: ${COPILOT_INGEST_PASSWORD:}
+  issuer: ${OIDC_ISSUER:http://localhost:8180/realms/copilot}
+  audience: enterprise-copilot
+  calibrated-auto-release: false
+  separate-reviewer: true
+  ann: false
+logging:
+  level:
+    org.springframework.ai: WARN
+    org.apache.tika: WARN

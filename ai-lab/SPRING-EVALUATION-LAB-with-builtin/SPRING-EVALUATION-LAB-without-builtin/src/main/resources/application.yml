@@ -1,0 +1,27 @@
+server:
+  # Learning app without authentication: bind locally, not to all network interfaces.
+  address: 127.0.0.1
+  port: 8080
+  error:
+    include-message: never
+spring:
+  application:
+    name: spring-ai-evaluation-lab
+  threads:
+    virtual:
+      enabled: false
+lab:
+  # demo = scripted fixtures, NOT real inference. ollama = real local model calls.
+  mode: ${LAB_MODE:demo}
+  generator:
+    base-url: ${GENERATOR_BASE_URL:http://localhost:11434}
+    model: ${GENERATOR_MODEL:llama3.2:3b}
+  judge:
+    base-url: ${JUDGE_BASE_URL:http://localhost:11434}
+    model: ${JUDGE_MODEL:qwen2.5:7b}
+  read-timeout-seconds: 60
+  max-concurrent-runs: 2
+logging:
+  level:
+    root: INFO
+    org.springframework.ai: WARN

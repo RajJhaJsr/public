@@ -1,0 +1,35 @@
+### First-draft hallucination is corrected
+POST http://localhost:8090/api/v1/responses
+X-Demo-Principal: cust-a
+Idempotency-Key: insomnia-corrective-001
+Content-Type: application/json
+
+{"paymentId":"PAY-1001","question":"When will my wire arrive?","async":false}
+
+### Missing reason -> authorized additional fetch
+POST http://localhost:8090/api/v1/responses
+X-Demo-Principal: cust-a
+Idempotency-Key: insomnia-corrective-002
+Content-Type: application/json
+
+{"paymentId":"PAY-1002","question":"Why delayed?","async":false}
+
+### Conflict -> human review
+POST http://localhost:8090/api/v1/responses
+X-Demo-Principal: cust-a
+Idempotency-Key: insomnia-corrective-003
+Content-Type: application/json
+
+{"paymentId":"PAY-1003","question":"Has it settled?","async":false}
+
+### Accepted without improvement
+POST http://localhost:8090/api/v1/responses
+X-Demo-Principal: cust-a
+Idempotency-Key: insomnia-corrective-004
+Content-Type: application/json
+
+{"paymentId":"PAY-1004","question":"Status?","async":false}
+
+### Golden regression suite (reviewer permission)
+POST http://localhost:8090/api/v1/evaluations/golden
+X-Reviewer-Token: change-me-for-local-demo

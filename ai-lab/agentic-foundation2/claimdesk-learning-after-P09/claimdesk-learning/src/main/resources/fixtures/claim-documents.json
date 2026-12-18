@@ -1,0 +1,12 @@
+[
+  { "documentId": "DOC-5001", "claimId": "CLM-1001", "type": "CLAIM_FORM",     "title": "Home claim form",                            "receivedOn": "2026-11-29" },
+  { "documentId": "DOC-5002", "claimId": "CLM-1001", "type": "PHOTOS",         "title": "Photos of the flooded kitchen (6)",          "receivedOn": "2026-11-29" },
+  { "documentId": "DOC-5003", "claimId": "CLM-1001", "type": "REPAIR_INVOICE", "title": "Emergency plumber invoice, FlowFix Plumbing", "receivedOn": "2026-12-01" },
+  { "documentId": "DOC-5004", "claimId": "CLM-1001", "type": "ADJUSTER_NOTE",  "title": "Assessor visit booked for 17 Dec 2026",      "receivedOn": "2026-12-10" },
+  { "documentId": "DOC-5005", "claimId": "CLM-1002", "type": "CLAIM_FORM",     "title": "Motor claim form",                           "receivedOn": "2026-10-14" },
+  { "documentId": "DOC-5006", "claimId": "CLM-1002", "type": "POLICE_REPORT",  "title": "Police collision report",                    "receivedOn": "2026-10-16" },
+  { "documentId": "DOC-5007", "claimId": "CLM-1002", "type": "REPAIR_INVOICE", "title": "Body shop invoice, Northgate Motors",        "receivedOn": "2026-11-15" },
+  { "documentId": "DOC-5008", "claimId": "CLM-1003", "type": "CLAIM_FORM",     "title": "Motor claim form",                           "receivedOn": "2026-12-03" },
+  { "documentId": "DOC-5009", "claimId": "CLM-1004", "type": "CLAIM_FORM",     "title": "Home claim form",                            "receivedOn": "2026-11-24" },
+  { "documentId": "DOC-5010", "claimId": "CLM-1004", "type": "PHOTOS",         "title": "Photos of the fence and roof (4)",           "receivedOn": "2026-11-24" }
+]

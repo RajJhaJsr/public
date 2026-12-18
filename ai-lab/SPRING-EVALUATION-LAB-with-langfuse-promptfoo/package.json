@@ -1,0 +1,20 @@
+{
+  "name": "spring-evaluation-lab",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Optional external Promptfoo CLI; project tooling and tests are Java",
+  "engines": {
+    "node": ">=22.22.0"
+  },
+  "scripts": {
+    "setup:promptfoo": "npm install --global promptfoo@0.125.1",
+    "eval:demo": "java -jar target/spring-evaluation-lab-1.0.0-tools.jar promptfoo demo",
+    "eval:regression": "java -jar target/spring-evaluation-lab-1.0.0-tools.jar promptfoo regression",
+    "eval:models": "java -jar target/spring-evaluation-lab-1.0.0-tools.jar promptfoo models",
+    "eval:judge": "java -jar target/spring-evaluation-lab-1.0.0-tools.jar promptfoo judge",
+    "eval:view": "promptfoo view"
+  },
+  "devDependencies": {
+    "promptfoo": "0.125.1"
+  }
+}

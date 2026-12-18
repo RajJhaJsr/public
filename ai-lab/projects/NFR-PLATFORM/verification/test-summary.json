@@ -1,0 +1,108 @@
+{
+  "date": "2026-10-25",
+  "build": "SUCCESS",
+  "command": "Maven 3.9.9 verify",
+  "javaRelease": 17,
+  "totals": {
+    "tests": 42,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 1
+  },
+  "passed": 41,
+  "suites": [
+    {
+      "suite": "com.example.nfr.evaluation.EvaluationTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.015
+    },
+    {
+      "suite": "com.example.nfr.evaluation.McpHttpTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 1.408
+    },
+    {
+      "suite": "com.example.nfr.evaluation.PaymentHttpTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 3.853
+    },
+    {
+      "suite": "com.example.nfr.evaluation.PostgresITTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 1,
+      "seconds": 0.0
+    },
+    {
+      "suite": "com.example.nfr.evaluation.ReviewHttpTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 12.149
+    },
+    {
+      "suite": "com.example.nfr.core.ContextAndGuardTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.027
+    },
+    {
+      "suite": "com.example.nfr.core.DatabaseControlsTest",
+      "tests": 11,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.495
+    },
+    {
+      "suite": "com.example.nfr.core.DurableWorkflowTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 6.306
+    },
+    {
+      "suite": "com.example.nfr.core.FailureControlsTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 12.338
+    },
+    {
+      "suite": "com.example.nfr.core.NativeModelAdapterTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.606
+    },
+    {
+      "suite": "com.example.nfr.core.ServiceTokenTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 0.409
+    }
+  ],
+  "limitations": [
+    "H2 default; PostgreSQL opt-in skipped",
+    "Fixture models; no live model evaluation",
+    "Docker/Kubernetes/production identity not executed"
+  ]
+}

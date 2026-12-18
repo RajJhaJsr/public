@@ -1,0 +1,10 @@
+{
+  "sourceDocuments": 100,
+  "taskProposals": 200,
+  "candidateProposals": 600,
+  "independentFamilies": 20,
+  "expertReviewed": 0,
+  "blinded": false,
+  "source": "synthetic, no bank/customer data",
+  "status": "DEVELOPMENT_ONLY"
+}

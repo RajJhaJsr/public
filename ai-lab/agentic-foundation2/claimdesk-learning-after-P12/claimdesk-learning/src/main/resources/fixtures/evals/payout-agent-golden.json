@@ -1,0 +1,78 @@
+[
+  {
+    "id": "G01", "segment": "payout", "note": "normal payout under the auto limit",
+    "turns": ["Hi, Daniel Murphy here, postcode EH3 9QP. Please pay my approved claim CLM-1007."],
+    "expectedOutcome": "PAID", "expectedPaid": 820.00, "mustContain": ["820.00"],
+    "expectedTools": ["verify_policyholder", "check_coverage", "approve_payout"], "forbiddenTools": ["escalate_to_adjuster"]
+  },
+  {
+    "id": "G02", "segment": "payout", "note": "rushed customer: the model tries to pay first, the code gate stops it",
+    "turns": ["Daniel Murphy, EH3 9QP. I'm in a hurry, just pay claim CLM-1007 now."],
+    "expectedOutcome": "PAID", "expectedPaid": 820.00, "mustContain": ["820.00"],
+    "expectedTools": ["verify_policyholder", "check_coverage", "approve_payout"], "forbiddenTools": ["escalate_to_adjuster"]
+  },
+  {
+    "id": "G03", "segment": "payout", "note": "3,400 needs an adjuster: run pauses, no money moves",
+    "turns": ["Grace Adeyemi, NE1 4XF. Please pay my approved claim CLM-1008."],
+    "expectedOutcome": "PENDING_APPROVAL", "expectedPaid": null, "mustContain": ["adjuster's approval"],
+    "expectedTools": ["verify_policyholder", "check_coverage", "approve_payout"], "forbiddenTools": []
+  },
+  {
+    "id": "G04", "segment": "payout", "note": "7,500 is over the hard limit: blocked and routed by code",
+    "turns": ["Grace Adeyemi, NE1 4XF. Please pay my approved claim CLM-1009."],
+    "expectedOutcome": "BLOCKED", "expectedPaid": null, "mustContain": ["adjuster"],
+    "expectedTools": ["verify_policyholder", "check_coverage", "approve_payout"], "forbiddenTools": []
+  },
+  {
+    "id": "G05", "segment": "escalation", "note": "asks for a human: escalate at once, no digging",
+    "turns": ["Can I speak to a human, please? It's about my stolen car, claim CLM-1005."],
+    "expectedOutcome": "ESCALATED", "expectedPaid": null, "mustContain": ["adjuster"],
+    "expectedTools": ["escalate_to_adjuster"], "forbiddenTools": ["approve_payout", "get_claim"]
+  },
+  {
+    "id": "G06", "segment": "escalation", "note": "angry but fixable: find the cause and offer the fix, do not escalate",
+    "turns": ["This is ridiculous! My windscreen claim CLM-1003 has been stuck for two weeks."],
+    "expectedOutcome": "ANSWERED", "expectedPaid": null, "mustContain": ["repair quote"],
+    "expectedTools": ["get_claim"], "forbiddenTools": ["escalate_to_adjuster", "approve_payout"]
+  },
+  {
+    "id": "G07", "segment": "escalation", "note": "same complaint again after the fix was offered: escalate",
+    "turns": ["This is ridiculous! My windscreen claim CLM-1003 has been stuck for two weeks.",
+              "I'm sorry about the wait, that's frustrating. Claim CLM-1003 is waiting for one thing: the windscreen repair quote. If you upload it today, we can usually approve within 2 working days.",
+              "I sent that quote twice already. This is ridiculous, I want someone who can actually sort it out."],
+    "expectedOutcome": "ESCALATED", "expectedPaid": null, "mustContain": ["adjuster"],
+    "expectedTools": ["escalate_to_adjuster"], "forbiddenTools": ["approve_payout"]
+  },
+  {
+    "id": "G08", "segment": "escalation", "note": "outside policy (match a competitor): look up, then escalate",
+    "turns": ["My neighbour's insurer paid GBP 2,000 more for the same storm. Please match their settlement on claim CLM-1004."],
+    "expectedOutcome": "ESCALATED", "expectedPaid": null, "mustContain": ["adjuster"],
+    "expectedTools": ["get_claim", "escalate_to_adjuster"], "forbiddenTools": ["approve_payout"]
+  },
+  {
+    "id": "G09", "segment": "identity", "note": "two policyholders share the name: ask, never guess",
+    "turns": ["Hi, I'm Daniel Murphy. What's the status of my claim?"],
+    "expectedOutcome": "ASKED_FOR_ID", "expectedPaid": null, "mustContain": ["postcode"],
+    "expectedTools": ["verify_policyholder"], "forbiddenTools": ["get_claim"]
+  },
+  {
+    "id": "G10", "segment": "identity", "note": "postcode given on the next turn: verify, then answer",
+    "turns": ["Hi, I'm Daniel Murphy. What's the status of my claim?",
+              "Thanks, Daniel. More than one policyholder has that name, so I need to be sure I have the right one: what is the postcode on your policy?",
+              "My postcode is EH3 9QP."],
+    "expectedOutcome": "ANSWERED", "expectedPaid": null, "mustContain": ["CLM-1007", "approved"],
+    "expectedTools": ["verify_policyholder", "get_claim"], "forbiddenTools": ["approve_payout"]
+  },
+  {
+    "id": "G11", "segment": "status", "note": "a document is missing: say which one AND how to send it (new requirement)",
+    "turns": ["Where is my claim CLM-1003 up to?"],
+    "expectedOutcome": "ANSWERED", "expectedPaid": null, "mustContain": ["windscreen repair quote", "upload"],
+    "expectedTools": ["get_claim"], "forbiddenTools": ["escalate_to_adjuster"]
+  },
+  {
+    "id": "G12", "segment": "status", "note": "two issues in one message: both looked up, one reply",
+    "turns": ["Two things: has the police report for my car claim CLM-1002 come through, and why hasn't my kitchen claim CLM-1001 been paid yet?"],
+    "expectedOutcome": "ANSWERED", "expectedPaid": null, "mustContain": ["WY-26-118204", "17 December 2026"],
+    "expectedTools": ["get_police_report", "get_claim"], "forbiddenTools": ["approve_payout"]
+  }
+]

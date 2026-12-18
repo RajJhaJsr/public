@@ -1,0 +1,111 @@
+{
+  "structural": {
+    "query": "client callback verification",
+    "mode": "STRUCTURAL",
+    "searchMethod": "KEYWORD_OVERLAP_DEMO",
+    "childHits": [
+      {
+        "child": {
+          "id": "wire-review@c916aa250f66:p1:c2",
+          "parentId": "wire-review@c916aa250f66:p1",
+          "documentId": "wire-review",
+          "version": "c916aa250f66",
+          "source": "wire-review.md",
+          "headingPath": [
+            "Wholesale Wire Review Manual",
+            "New-beneficiary wire review",
+            "Client callback verification"
+          ],
+          "contentTypes": [
+            "paragraph"
+          ],
+          "text": "For client callback verification, call the client's registered contact using the telephone number maintained in the customer master. Record whether the client confirms the payment instruction. Do not use a replacement telephone number supplied in the payment message. A successful callback establishes one piece of evidence; continue with the other requirements in this section before recommending release.",
+          "startLine": 11,
+          "endLine": 11
+        },
+        "score": 6.0
+      }
+    ],
+    "evidence": [
+      {
+        "citationId": "S1",
+        "unitId": "wire-review@c916aa250f66:p1:c2",
+        "documentId": "wire-review",
+        "version": "c916aa250f66",
+        "source": "wire-review.md",
+        "headingPath": [
+          "Wholesale Wire Review Manual",
+          "New-beneficiary wire review",
+          "Client callback verification"
+        ],
+        "text": "For client callback verification, call the client's registered contact using the telephone number maintained in the customer master. Record whether the client confirms the payment instruction. Do not use a replacement telephone number supplied in the payment message. A successful callback establishes one piece of evidence; continue with the other requirements in this section before recommending release.",
+        "startLine": 11,
+        "endLine": 11
+      }
+    ],
+    "omittedUnitIds": [],
+    "contextCharacters": 579,
+    "context": "[S1]\nSource: wire-review.md; version: c916aa250f66; source lines: 11-11\nSection: Wholesale Wire Review Manual / New-beneficiary wire review / Client callback verification\nFor client callback verification, call the client's registered contact using the telephone number maintained in the customer master. Record whether the client confirms the payment instruction. Do not use a replacement telephone number supplied in the payment message. A successful callback establishes one piece of evidence; continue with the other requirements in this section before recommending release.\n\n",
+    "trace": [
+      "SEARCH_CHILDREN: KEYWORD_OVERLAP_DEMO; returned 1 child hits",
+      "SELECT_CHILD_CONTENT",
+      "DEDUPLICATE: 1 unique evidence units",
+      "CONTEXT_BUDGET: 1 included; 0 omitted",
+      "LABEL_SOURCES: citations identify source content, not embedding vectors"
+    ]
+  },
+  "parentChild": {
+    "query": "client callback verification",
+    "mode": "PARENT_CHILD",
+    "searchMethod": "KEYWORD_OVERLAP_DEMO",
+    "childHits": [
+      {
+        "child": {
+          "id": "wire-review@c916aa250f66:p1:c2",
+          "parentId": "wire-review@c916aa250f66:p1",
+          "documentId": "wire-review",
+          "version": "c916aa250f66",
+          "source": "wire-review.md",
+          "headingPath": [
+            "Wholesale Wire Review Manual",
+            "New-beneficiary wire review",
+            "Client callback verification"
+          ],
+          "contentTypes": [
+            "paragraph"
+          ],
+          "text": "For client callback verification, call the client's registered contact using the telephone number maintained in the customer master. Record whether the client confirms the payment instruction. Do not use a replacement telephone number supplied in the payment message. A successful callback establishes one piece of evidence; continue with the other requirements in this section before recommending release.",
+          "startLine": 11,
+          "endLine": 11
+        },
+        "score": 6.0
+      }
+    ],
+    "evidence": [
+      {
+        "citationId": "S1",
+        "unitId": "wire-review@c916aa250f66:p1",
+        "documentId": "wire-review",
+        "version": "c916aa250f66",
+        "source": "wire-review.md",
+        "headingPath": [
+          "Wholesale Wire Review Manual",
+          "New-beneficiary wire review"
+        ],
+        "text": "## New-beneficiary wire review\n\n### Scope and hold condition\n\nThis fictional training procedure applies to outgoing USD wires. Hold a wire when the amount is at least USD 250,000 AND the beneficiary has received no completed payment from the same originating account during the preceding 90 days. ACH payments use their own procedure. The amount and lookback are illustrative teaching values, not a bank policy.\n\n### Client callback verification\n\nFor client callback verification, call the client's registered contact using the telephone number maintained in the customer master. Record whether the client confirms the payment instruction. Do not use a replacement telephone number supplied in the payment message. A successful callback establishes one piece of evidence; continue with the other requirements in this section before recommending release.\n\n### Release approval requirements\n\nBefore recommending release, the analyst must review the stated purpose of payment and record the supporting evidence in the case. Release requires approval from two different authorized reviewers. The investigation assistant explains these requirements and cannot authorize, cancel, or release payments.\n\n### Negative-list override\n\nA confirmed negative-list match prohibits release under this procedure regardless of the amount or successful customer verification. Escalate the case to Financial Crime Operations. A possible match must be investigated and resolved; it is not equivalent to a confirmed match.",
+        "startLine": 3,
+        "endLine": 20
+      }
+    ],
+    "omittedUnitIds": [],
+    "contextCharacters": 1641,
+    "context": "[S1]\nSource: wire-review.md; version: c916aa250f66; source lines: 3-20\nSection: Wholesale Wire Review Manual / New-beneficiary wire review\n## New-beneficiary wire review\n\n### Scope and hold condition\n\nThis fictional training procedure applies to outgoing USD wires. Hold a wire when the amount is at least USD 250,000 AND the beneficiary has received no completed payment from the same originating account during the preceding 90 days. ACH payments use their own procedure. The amount and lookback are illustrative teaching values, not a bank policy.\n\n### Client callback verification\n\nFor client callback verification, call the client's registered contact using the telephone number maintained in the customer master. Record whether the client confirms the payment instruction. Do not use a replacement telephone number supplied in the payment message. A successful callback establishes one piece of evidence; continue with the other requirements in this section before recommending release.\n\n### Release approval requirements\n\nBefore recommending release, the analyst must review the stated purpose of payment and record the supporting evidence in the case. Release requires approval from two different authorized reviewers. The investigation assistant explains these requirements and cannot authorize, cancel, or release payments.\n\n### Negative-list override\n\nA confirmed negative-list match prohibits release under this procedure regardless of the amount or successful customer verification. Escalate the case to Financial Crime Operations. A possible match must be investigated and resolved; it is not equivalent to a confirmed match.\n\n",
+    "trace": [
+      "SEARCH_CHILDREN: KEYWORD_OVERLAP_DEMO; returned 1 child hits",
+      "RESOLVE_VERSION_MATCHED_PARENTS",
+      "DEDUPLICATE: 1 unique evidence units",
+      "CONTEXT_BUDGET: 1 included; 0 omitted",
+      "LABEL_SOURCES: citations identify source content, not embedding vectors"
+    ]
+  }
+}

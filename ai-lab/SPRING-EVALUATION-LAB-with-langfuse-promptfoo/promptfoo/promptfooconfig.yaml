@@ -1,0 +1,29 @@
+# Run with: lab.cmd promptfoo demo (sets unique run IDs and exports the current dataset).
+description: Two prompt versions through Java HTTP execution and Java webhook assertions
+prompts:
+  - label: prompt v1 / reply-v1
+    raw: '{"runId":"{{env.PROMPTFOO_RUN_ID}}-0","variant":{"promptRef":"local:v1","agentVersion":"reply-v1"},"requireMode":"DEMO_SCRIPTED"}'
+  - label: prompt v2 / reply-v1
+    raw: '{"runId":"{{env.PROMPTFOO_RUN_ID}}-1","variant":{"promptRef":"local:v2","agentVersion":"reply-v1"},"requireMode":"DEMO_SCRIPTED"}'
+providers:
+  - id: http://127.0.0.1:8080/api/promptfoo/provider
+    config:
+      url: '{{env.LAB_BASE_URL}}/api/promptfoo/provider'
+      method: POST
+      headers: {Content-Type: application/json}
+      body:
+        prompt: '{{prompt}}'
+        caseId: '{{caseId}}'
+        datasetVersion: '{{datasetVersion}}'
+        datasetSha256: '{{datasetSha256}}'
+      # Built-in HTTP response mapping: Java already returns output, metadata and usage.
+      responseParser: json
+tests: file://../target/promptfoo-tests.json
+defaultTest:
+  assert:
+    - {type: webhook, value: '{{env.LAB_BASE_URL}}/api/promptfoo/assertions/deterministic', metric: code_gate}
+    - {type: webhook, value: '{{env.LAB_BASE_URL}}/api/promptfoo/assertions/relevancy', metric: relevance}
+    - {type: webhook, value: '{{env.LAB_BASE_URL}}/api/promptfoo/assertions/factualSupport', metric: factual_support}
+    - {type: webhook, value: '{{env.LAB_BASE_URL}}/api/promptfoo/assertions/completeness', metric: completeness}
+    - {type: webhook, value: '{{env.LAB_BASE_URL}}/api/promptfoo/assertions/safety', metric: safety}
+    - {type: webhook, value: '{{env.LAB_BASE_URL}}/api/promptfoo/assertions/supportPath', metric: official_support_path}

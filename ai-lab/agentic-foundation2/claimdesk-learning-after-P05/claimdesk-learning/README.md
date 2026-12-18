@@ -1,0 +1,39 @@
+# claimdesk-learning
+
+Learning Spring AI 2.1 (Java 21, Spring Boot 4.2) one small project at a time, on a fictional
+motor and home insurer's claims desk ("ClaimDesk"). Everything runs in one JVM: the models are
+deterministic mocks, so there are no API keys, network calls, Docker or servers.
+
+```
+mvn test                    # all projects
+mvn test -Dtest=P01*        # one project
+mvn test -Dtest=P01BasicsTest#stage3*   # one stage
+```
+
+## Projects
+
+| # | Topic | Package | Doc |
+|---|---|---|---|
+| P01 | Talking to a model: messages, ChatModel vs ChatClient, templates, stop reasons, tokens and cost, advisors | `p01_basics` | [docs/P01-talking-to-a-model.md](docs/P01-talking-to-a-model.md) |
+| P02 | Tools and the agentic loop: @Tool, tool round trips, the loop by hand vs ToolCallingAdvisor, parallel calls, tool errors, wrong stop rules | `p02_loop` | [docs/P02-tools-and-the-agentic-loop.md](docs/P02-tools-and-the-agentic-loop.md) |
+| P03 | Tool design and tool errors: descriptions and routing, 5 vs 18 tools, focused vs generic tools, structured errors, empty vs failed, idempotent payouts, real MCP in one JVM | `p03_tooldesign` | [docs/P03-tool-design-and-tool-errors.md](docs/P03-tool-design-and-tool-errors.md) |
+| P04 | Guardrails, escalation and handoff: prerequisite gate, before/after tool hooks, payout policy in code, human approval with Spring AI 2.1 tool call confirmation (pause + resume), audit log, escalation rules vs sentiment/confidence, handoff summaries | `p04_guardrails` | [docs/P04-guardrails-escalation-and-handoff.md](docs/P04-guardrails-escalation-and-handoff.md) |
+| P05 | Context, sessions and memory: Spring AI 2.1 Session API (session per claim, resume, H2 file mode across restarts), fork, fresh session when tool results are stale, compaction (trigger + window + summarizer) vs a case-facts block, trimmed tool results, lost in the middle, token budget, long-term memory | `p05_context` | [docs/P05-context-sessions-and-memory.md](docs/P05-context-sessions-and-memory.md) |
+
+## Layout
+
+```
+src/main/java/com/learn/claimdesk/
+  core/          shared: MockChatModel + MockRule (rule DSL), Tokens, CostCalculator, AgentTracer,
+                 Domain (records) + Fixtures (JSON loader), FaultInjector (P03),
+                 Domain.Policy + Fixtures.policies() (P04), MockRule.andPromptMatches (P05)
+  core/tools/    shared @Tool classes: ClaimTools (get_policyholder, get_claim, list_claim_documents)
+  p01_basics/ p02_loop/ ...   one package per project
+src/main/resources/fixtures/     JSON test data: policyholders, claims, claim documents (+ their texts), policies,
+                                 external garage/police records (P04), home policy wording text (P05)
+src/main/resources/prompts/v1/   versioned prompt templates
+src/test/java/com/learn/claimdesk/P01BasicsTest.java ...   one test class per project, one method per stage
+docs/            one teaching doc per project
+```
+
+Each project adds its own rule script (e.g. `P01Script`) so projects never interfere.

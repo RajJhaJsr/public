@@ -1,0 +1,7 @@
+**/target/
+.env
+data/
+*.log
+.idea/
+*.iml
+verification/local-*

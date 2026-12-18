@@ -1,0 +1,31 @@
+# Docling Serve: IBM's document conversion service (PDF/DOCX/PPTX/HTML/images -> Markdown/JSON).
+#
+#   docker compose up -d                       start it (first pull is ~4 GB)
+#   docker compose logs -f docling             watch it boot (it loads its layout/table models at start)
+#   curl http://localhost:5001/health          {"status":"ok"} when ready
+#   http://localhost:5001/docs                 Swagger UI for the REST API
+#   http://localhost:5001/ui                   Docling's own demo UI (enabled below)
+#   docker compose down                        stop it
+#
+# Image: the official CPU build (torch from the PyTorch CPU index, no CUDA libraries, about half the
+# size of the default image). Pinned to a release tag so the REST API cannot change under you.
+# GPU users: quay.io/docling-project/docling-serve-cu13:<version> plus an NVIDIA device reservation.
+services:
+  docling:
+    image: quay.io/docling-project/docling-serve-cpu:v1.43.0
+    container_name: claimdesk-docling
+    ports:
+      - "5001:5001"
+    environment:
+      DOCLING_SERVE_ENABLE_UI: "true"
+      # Synchronous /v1/convert/* calls wait at most this many seconds for the conversion
+      # (default 120). A large scanned PDF on a laptop CPU can need more.
+      DOCLING_SERVE_MAX_SYNC_WAIT: "300"
+    healthcheck:
+      # The image ships Python but not curl.
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:5001/health')"]
+      interval: 10s
+      timeout: 5s
+      retries: 30
+      start_period: 30s
+    restart: unless-stopped

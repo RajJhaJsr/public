@@ -1,0 +1,902 @@
+[
+  {
+    "family": "family-00",
+    "path": "corpus/family-00/runbook-v3.md",
+    "sourceId": "family-00-runbook",
+    "version": "v3",
+    "title": "ACH-INTAKE Runbook",
+    "serviceId": "ACH-INTAKE",
+    "sha256": "720712ab8d6b3e82247e42474ca77273aeb27a63c30f44890ff49c24f366a3ad"
+  },
+  {
+    "family": "family-00",
+    "path": "corpus/family-00/runbook-v4.md",
+    "sourceId": "family-00-runbook",
+    "version": "v4",
+    "title": "ACH-INTAKE Runbook",
+    "serviceId": "ACH-INTAKE",
+    "sha256": "a33a34ae8c5f7141b4df67e3703d150b991b90fbee8b7c0f3a91941963080bdf"
+  },
+  {
+    "family": "family-00",
+    "path": "corpus/family-00/change-notes.md",
+    "sourceId": "family-00-changes",
+    "version": "v4",
+    "title": "ACH-INTAKE change notes",
+    "serviceId": "ACH-INTAKE",
+    "sha256": "f15862ee74b600cd338cbbf9f66baff99f61113dbd718f13ce908677c4967311"
+  },
+  {
+    "family": "family-00",
+    "path": "corpus/family-00/control-procedure.docx",
+    "sourceId": "family-00-procedure",
+    "version": "v4",
+    "title": "ACH-INTAKE Procedure",
+    "serviceId": "ACH-INTAKE",
+    "sha256": "94a75c93652ccf8c53c5ca57d2b155e7b4942c356f3669b708630e07fe41d13f"
+  },
+  {
+    "family": "family-00",
+    "path": "corpus/family-00/control-matrix.pdf",
+    "sourceId": "family-00-matrix",
+    "version": "v4",
+    "title": "ACH-INTAKE Control Matrix",
+    "serviceId": "ACH-INTAKE",
+    "sha256": "fb75a98f28315a75b36db356fe431068047e683fca0dce101be5153111777a6c"
+  },
+  {
+    "family": "family-01",
+    "path": "corpus/family-01/runbook-v3.md",
+    "sourceId": "family-01-runbook",
+    "version": "v3",
+    "title": "PAYMENT-SERVICE-01 Runbook",
+    "serviceId": "PAYMENT-SERVICE-01",
+    "sha256": "c1dc079c593c2d8ecdf9f6b66a3983c054a054de1f02eb0d82ca84c6a7387678"
+  },
+  {
+    "family": "family-01",
+    "path": "corpus/family-01/runbook-v4.md",
+    "sourceId": "family-01-runbook",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-01 Runbook",
+    "serviceId": "PAYMENT-SERVICE-01",
+    "sha256": "a6a3fd6585c31923525190f8b014265295658acfb7753971dbb6035e6b42b3b0"
+  },
+  {
+    "family": "family-01",
+    "path": "corpus/family-01/change-notes.md",
+    "sourceId": "family-01-changes",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-01 change notes",
+    "serviceId": "PAYMENT-SERVICE-01",
+    "sha256": "fc94e2484570c6ee8de8e188b26714f15cd835fc221a87f507c8d656dce8cbb3"
+  },
+  {
+    "family": "family-01",
+    "path": "corpus/family-01/control-procedure.docx",
+    "sourceId": "family-01-procedure",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-01 Procedure",
+    "serviceId": "PAYMENT-SERVICE-01",
+    "sha256": "5153327a51999d0449befdf448bf92328985ab09a88c9913aa9213804947e590"
+  },
+  {
+    "family": "family-01",
+    "path": "corpus/family-01/control-matrix.pdf",
+    "sourceId": "family-01-matrix",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-01 Control Matrix",
+    "serviceId": "PAYMENT-SERVICE-01",
+    "sha256": "bce60f9e7553b1b7945044807b187e10e573f45054a5586c44a48e7fe0ad235d"
+  },
+  {
+    "family": "family-02",
+    "path": "corpus/family-02/runbook-v3.md",
+    "sourceId": "family-02-runbook",
+    "version": "v3",
+    "title": "PAYMENT-SERVICE-02 Runbook",
+    "serviceId": "PAYMENT-SERVICE-02",
+    "sha256": "c1704c9f123322dc25fc82b2ec3eff0e21e962d67d95c4d9e18db66d3ecac6af"
+  },
+  {
+    "family": "family-02",
+    "path": "corpus/family-02/runbook-v4.md",
+    "sourceId": "family-02-runbook",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-02 Runbook",
+    "serviceId": "PAYMENT-SERVICE-02",
+    "sha256": "6254c79819d8e0e67936a5d60d6688834aa3d4a0e75c85d5f5b8b8c92f15c7af"
+  },
+  {
+    "family": "family-02",
+    "path": "corpus/family-02/change-notes.md",
+    "sourceId": "family-02-changes",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-02 change notes",
+    "serviceId": "PAYMENT-SERVICE-02",
+    "sha256": "160fd57154090e4ae57c6e8221c8d538d661423d316069eb64d72ab51dd2e9ca"
+  },
+  {
+    "family": "family-02",
+    "path": "corpus/family-02/control-procedure.docx",
+    "sourceId": "family-02-procedure",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-02 Procedure",
+    "serviceId": "PAYMENT-SERVICE-02",
+    "sha256": "964ee2c924fe7c4f90664ddcf60bc0e61717eec6421baeeb9ec5694f9e69d03f"
+  },
+  {
+    "family": "family-02",
+    "path": "corpus/family-02/control-matrix.pdf",
+    "sourceId": "family-02-matrix",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-02 Control Matrix",
+    "serviceId": "PAYMENT-SERVICE-02",
+    "sha256": "cbc1aa9ca33156672f430c1b6d7b61780c53671779e33cc02592915716e2c16a"
+  },
+  {
+    "family": "family-03",
+    "path": "corpus/family-03/runbook-v3.md",
+    "sourceId": "family-03-runbook",
+    "version": "v3",
+    "title": "PAYMENT-SERVICE-03 Runbook",
+    "serviceId": "PAYMENT-SERVICE-03",
+    "sha256": "48497228048d2ed050a57d6e598882643c3b536adbfef078665c0f591e4cde63"
+  },
+  {
+    "family": "family-03",
+    "path": "corpus/family-03/runbook-v4.md",
+    "sourceId": "family-03-runbook",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-03 Runbook",
+    "serviceId": "PAYMENT-SERVICE-03",
+    "sha256": "fedc5695d09b0100e73378e2a93fe6186ce14bc516a8a812aaecafd9fbab0748"
+  },
+  {
+    "family": "family-03",
+    "path": "corpus/family-03/change-notes.md",
+    "sourceId": "family-03-changes",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-03 change notes",
+    "serviceId": "PAYMENT-SERVICE-03",
+    "sha256": "19e22002e3aa03084cea0c3fbf4b6da36c93e13bf9cae7ac22180b3abff39da8"
+  },
+  {
+    "family": "family-03",
+    "path": "corpus/family-03/control-procedure.docx",
+    "sourceId": "family-03-procedure",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-03 Procedure",
+    "serviceId": "PAYMENT-SERVICE-03",
+    "sha256": "b876220a39770e1f4e6e9ce4acaf421bf3430455c806e9eb0b2d49fcede0edab"
+  },
+  {
+    "family": "family-03",
+    "path": "corpus/family-03/control-matrix.pdf",
+    "sourceId": "family-03-matrix",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-03 Control Matrix",
+    "serviceId": "PAYMENT-SERVICE-03",
+    "sha256": "39c15447e794dc92d923237fe11b1eea818239bb2723c9ea3d05312b909884e0"
+  },
+  {
+    "family": "family-04",
+    "path": "corpus/family-04/runbook-v3.md",
+    "sourceId": "family-04-runbook",
+    "version": "v3",
+    "title": "PAYMENT-SERVICE-04 Runbook",
+    "serviceId": "PAYMENT-SERVICE-04",
+    "sha256": "7fc60e38a1ecc9c4bbd4eb51a5f639bf45d2467ee2d92c2a9b15ca80f8c0b120"
+  },
+  {
+    "family": "family-04",
+    "path": "corpus/family-04/runbook-v4.md",
+    "sourceId": "family-04-runbook",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-04 Runbook",
+    "serviceId": "PAYMENT-SERVICE-04",
+    "sha256": "568e9134919ecf47d43119d702a3c80540a0384f1e59af1dd077cdc31bed4e10"
+  },
+  {
+    "family": "family-04",
+    "path": "corpus/family-04/change-notes.md",
+    "sourceId": "family-04-changes",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-04 change notes",
+    "serviceId": "PAYMENT-SERVICE-04",
+    "sha256": "9829eab5a52347a028b2705adbe6397cdb672b154bc26b89f8c3387d136fcf16"
+  },
+  {
+    "family": "family-04",
+    "path": "corpus/family-04/control-procedure.docx",
+    "sourceId": "family-04-procedure",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-04 Procedure",
+    "serviceId": "PAYMENT-SERVICE-04",
+    "sha256": "2f8876b63becfbe6d1b98051fdff966e7b42ece0eef795c2c3d03f8ce50908e0"
+  },
+  {
+    "family": "family-04",
+    "path": "corpus/family-04/control-matrix.pdf",
+    "sourceId": "family-04-matrix",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-04 Control Matrix",
+    "serviceId": "PAYMENT-SERVICE-04",
+    "sha256": "a3e4221694c73a7f106d328aabff206c342ec582e6900532f53fdb835172fc49"
+  },
+  {
+    "family": "family-05",
+    "path": "corpus/family-05/runbook-v3.md",
+    "sourceId": "family-05-runbook",
+    "version": "v3",
+    "title": "PAYMENT-SERVICE-05 Runbook",
+    "serviceId": "PAYMENT-SERVICE-05",
+    "sha256": "58636de577ae9595943b2d3f26bb828097b6045eeeaf106aa70e59620a88ed71"
+  },
+  {
+    "family": "family-05",
+    "path": "corpus/family-05/runbook-v4.md",
+    "sourceId": "family-05-runbook",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-05 Runbook",
+    "serviceId": "PAYMENT-SERVICE-05",
+    "sha256": "aa60af7a938331e3042f0d703000cec6b4a62ee8aad9513af30afece14df1b71"
+  },
+  {
+    "family": "family-05",
+    "path": "corpus/family-05/change-notes.md",
+    "sourceId": "family-05-changes",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-05 change notes",
+    "serviceId": "PAYMENT-SERVICE-05",
+    "sha256": "d604973087712849fd53ecc611e070ef418e2e7121376af24e04b863909c6319"
+  },
+  {
+    "family": "family-05",
+    "path": "corpus/family-05/control-procedure.docx",
+    "sourceId": "family-05-procedure",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-05 Procedure",
+    "serviceId": "PAYMENT-SERVICE-05",
+    "sha256": "c523739107f84e132b297df813e1f3780fb3c5e392e8aa987cd9599c16c28744"
+  },
+  {
+    "family": "family-05",
+    "path": "corpus/family-05/control-matrix.pdf",
+    "sourceId": "family-05-matrix",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-05 Control Matrix",
+    "serviceId": "PAYMENT-SERVICE-05",
+    "sha256": "1d7973a12bf18af94a1f4bdf80937f95bf4809cdcd0dc7b8baaffa907135525e"
+  },
+  {
+    "family": "family-06",
+    "path": "corpus/family-06/runbook-v3.md",
+    "sourceId": "family-06-runbook",
+    "version": "v3",
+    "title": "PAYMENT-SERVICE-06 Runbook",
+    "serviceId": "PAYMENT-SERVICE-06",
+    "sha256": "f7a8f4e43790693aeffa5848b21a06b1531623882c623dc9c7ce61fc3901ec16"
+  },
+  {
+    "family": "family-06",
+    "path": "corpus/family-06/runbook-v4.md",
+    "sourceId": "family-06-runbook",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-06 Runbook",
+    "serviceId": "PAYMENT-SERVICE-06",
+    "sha256": "f7735bb86cf03d3a38ca6f81abba657f12ea65185b202dac04c1517accd4a7a0"
+  },
+  {
+    "family": "family-06",
+    "path": "corpus/family-06/change-notes.md",
+    "sourceId": "family-06-changes",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-06 change notes",
+    "serviceId": "PAYMENT-SERVICE-06",
+    "sha256": "5c51d495766dc6ac590a48bebd014a551bd6bd8b88d72636cc2f6019d2a8ee69"
+  },
+  {
+    "family": "family-06",
+    "path": "corpus/family-06/control-procedure.docx",
+    "sourceId": "family-06-procedure",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-06 Procedure",
+    "serviceId": "PAYMENT-SERVICE-06",
+    "sha256": "a546b73bf2faab2effba27777541f0a4a107f4b8599e3c90d5a65e9928cf988e"
+  },
+  {
+    "family": "family-06",
+    "path": "corpus/family-06/control-matrix.pdf",
+    "sourceId": "family-06-matrix",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-06 Control Matrix",
+    "serviceId": "PAYMENT-SERVICE-06",
+    "sha256": "a57ab77266d88af36e7f57dd23283ea0eee82b5d276f77e673fe53b56d22f86a"
+  },
+  {
+    "family": "family-07",
+    "path": "corpus/family-07/runbook-v3.md",
+    "sourceId": "family-07-runbook",
+    "version": "v3",
+    "title": "PAYMENT-SERVICE-07 Runbook",
+    "serviceId": "PAYMENT-SERVICE-07",
+    "sha256": "69fa0a07c9acbed5b8320fd64002c4fc408e63ca854fdb09bd3dd0cf2b0be431"
+  },
+  {
+    "family": "family-07",
+    "path": "corpus/family-07/runbook-v4.md",
+    "sourceId": "family-07-runbook",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-07 Runbook",
+    "serviceId": "PAYMENT-SERVICE-07",
+    "sha256": "0cbb7486febe79372883a9f259da30a07597491b8b1c92a82a9e37bd2544c029"
+  },
+  {
+    "family": "family-07",
+    "path": "corpus/family-07/change-notes.md",
+    "sourceId": "family-07-changes",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-07 change notes",
+    "serviceId": "PAYMENT-SERVICE-07",
+    "sha256": "3270fc1d90e21231e2cde47aada96dfd72ef8948537d49a3fec1c69f92900f3d"
+  },
+  {
+    "family": "family-07",
+    "path": "corpus/family-07/control-procedure.docx",
+    "sourceId": "family-07-procedure",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-07 Procedure",
+    "serviceId": "PAYMENT-SERVICE-07",
+    "sha256": "73ccd8fdbabad7f3060919476e79f4fb4cac1e6cce4ba1d3892048bed4ddab12"
+  },
+  {
+    "family": "family-07",
+    "path": "corpus/family-07/control-matrix.pdf",
+    "sourceId": "family-07-matrix",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-07 Control Matrix",
+    "serviceId": "PAYMENT-SERVICE-07",
+    "sha256": "85556a38ded0e7bb3cc7f0dae33ec6d45c9e12984e6e34cb32aac7864803acae"
+  },
+  {
+    "family": "family-08",
+    "path": "corpus/family-08/runbook-v3.md",
+    "sourceId": "family-08-runbook",
+    "version": "v3",
+    "title": "PAYMENT-SERVICE-08 Runbook",
+    "serviceId": "PAYMENT-SERVICE-08",
+    "sha256": "0b8b6e1118c087496ed7ee2f1163fc0e4ebb359e3d6978fff1d3969fd012e1d1"
+  },
+  {
+    "family": "family-08",
+    "path": "corpus/family-08/runbook-v4.md",
+    "sourceId": "family-08-runbook",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-08 Runbook",
+    "serviceId": "PAYMENT-SERVICE-08",
+    "sha256": "a54d9fe83baab33f09b8c72497be3d7e9abff1dbf1296a310c05bcfba26d8643"
+  },
+  {
+    "family": "family-08",
+    "path": "corpus/family-08/change-notes.md",
+    "sourceId": "family-08-changes",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-08 change notes",
+    "serviceId": "PAYMENT-SERVICE-08",
+    "sha256": "97db4563b09da3ab137d07c3964102a48e063b92c63afeb4c33c0e3e0d1be132"
+  },
+  {
+    "family": "family-08",
+    "path": "corpus/family-08/control-procedure.docx",
+    "sourceId": "family-08-procedure",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-08 Procedure",
+    "serviceId": "PAYMENT-SERVICE-08",
+    "sha256": "df235841e7ddf3979574f8c67c1c00a559a32a34716114f921e1f0da9569c782"
+  },
+  {
+    "family": "family-08",
+    "path": "corpus/family-08/control-matrix.pdf",
+    "sourceId": "family-08-matrix",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-08 Control Matrix",
+    "serviceId": "PAYMENT-SERVICE-08",
+    "sha256": "209d03fce2a2770c346570d94b2220566cd3f2e12412729ed44a9855d144f6e1"
+  },
+  {
+    "family": "family-09",
+    "path": "corpus/family-09/runbook-v3.md",
+    "sourceId": "family-09-runbook",
+    "version": "v3",
+    "title": "PAYMENT-SERVICE-09 Runbook",
+    "serviceId": "PAYMENT-SERVICE-09",
+    "sha256": "77b7c70a1eea329698e168bce59674f7c88e0311ff802b5a9232a51d4900c790"
+  },
+  {
+    "family": "family-09",
+    "path": "corpus/family-09/runbook-v4.md",
+    "sourceId": "family-09-runbook",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-09 Runbook",
+    "serviceId": "PAYMENT-SERVICE-09",
+    "sha256": "57e73259651f361e896308a32b08086d136b58570c8f7dc94e68c2f4c2349897"
+  },
+  {
+    "family": "family-09",
+    "path": "corpus/family-09/change-notes.md",
+    "sourceId": "family-09-changes",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-09 change notes",
+    "serviceId": "PAYMENT-SERVICE-09",
+    "sha256": "80de054ffc96cb72f290836ac3c1b39dbc7b58bfc67dcfb11b5d2de3bd3920c2"
+  },
+  {
+    "family": "family-09",
+    "path": "corpus/family-09/control-procedure.docx",
+    "sourceId": "family-09-procedure",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-09 Procedure",
+    "serviceId": "PAYMENT-SERVICE-09",
+    "sha256": "dbe2432f9224d17354bf0c61c1e4e8cd7dd1cf3bd6a901833ed46af764e8624d"
+  },
+  {
+    "family": "family-09",
+    "path": "corpus/family-09/control-matrix.pdf",
+    "sourceId": "family-09-matrix",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-09 Control Matrix",
+    "serviceId": "PAYMENT-SERVICE-09",
+    "sha256": "702014d12e5cd886789c394bd7f5db39e78990a34ad0d5435a5b2d505843ac07"
+  },
+  {
+    "family": "family-10",
+    "path": "corpus/family-10/runbook-v3.md",
+    "sourceId": "family-10-runbook",
+    "version": "v3",
+    "title": "PAYMENT-SERVICE-10 Runbook",
+    "serviceId": "PAYMENT-SERVICE-10",
+    "sha256": "2c012cab5397e95a6114c76b117c75316be31b02e523e4cc0dd2c8bc8eefe419"
+  },
+  {
+    "family": "family-10",
+    "path": "corpus/family-10/runbook-v4.md",
+    "sourceId": "family-10-runbook",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-10 Runbook",
+    "serviceId": "PAYMENT-SERVICE-10",
+    "sha256": "5df4e0337edab579d66f414af0789797038f17ee065371402e77f3e45b0936d2"
+  },
+  {
+    "family": "family-10",
+    "path": "corpus/family-10/change-notes.md",
+    "sourceId": "family-10-changes",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-10 change notes",
+    "serviceId": "PAYMENT-SERVICE-10",
+    "sha256": "bc08c8f9bbf38d96f305f05435a786de3d25adbe60c0fc625690b6d6b3c16a70"
+  },
+  {
+    "family": "family-10",
+    "path": "corpus/family-10/control-procedure.docx",
+    "sourceId": "family-10-procedure",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-10 Procedure",
+    "serviceId": "PAYMENT-SERVICE-10",
+    "sha256": "61ab87c0d964759c13aa14fe1bd7c853e1f8e133e28381960e63b679117ed5ce"
+  },
+  {
+    "family": "family-10",
+    "path": "corpus/family-10/control-matrix.pdf",
+    "sourceId": "family-10-matrix",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-10 Control Matrix",
+    "serviceId": "PAYMENT-SERVICE-10",
+    "sha256": "a0924e120a2b98b2399c21691df5aee9bfa78e14908175f2e052ae3547ed7869"
+  },
+  {
+    "family": "family-11",
+    "path": "corpus/family-11/runbook-v3.md",
+    "sourceId": "family-11-runbook",
+    "version": "v3",
+    "title": "PAYMENT-SERVICE-11 Runbook",
+    "serviceId": "PAYMENT-SERVICE-11",
+    "sha256": "c405e44de9a5bcc2806adb2f63425aa31246320168e37acabcf0c2a85136533f"
+  },
+  {
+    "family": "family-11",
+    "path": "corpus/family-11/runbook-v4.md",
+    "sourceId": "family-11-runbook",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-11 Runbook",
+    "serviceId": "PAYMENT-SERVICE-11",
+    "sha256": "75b22e20ea773df928ed083f1e4d577babbc30530629ed6a4a5dc7ef18410e7d"
+  },
+  {
+    "family": "family-11",
+    "path": "corpus/family-11/change-notes.md",
+    "sourceId": "family-11-changes",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-11 change notes",
+    "serviceId": "PAYMENT-SERVICE-11",
+    "sha256": "649d361643e4ca09d404b7e8e7c6c7cabbf78929312afecf8dc83e398d31ab42"
+  },
+  {
+    "family": "family-11",
+    "path": "corpus/family-11/control-procedure.docx",
+    "sourceId": "family-11-procedure",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-11 Procedure",
+    "serviceId": "PAYMENT-SERVICE-11",
+    "sha256": "1dbfc1826087ade462f13f50eab38ea5846f0bd9846780e918c6444d8824f61f"
+  },
+  {
+    "family": "family-11",
+    "path": "corpus/family-11/control-matrix.pdf",
+    "sourceId": "family-11-matrix",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-11 Control Matrix",
+    "serviceId": "PAYMENT-SERVICE-11",
+    "sha256": "1794567a4a8cba0a9090fe0a0837014bef83988e77c6735ce1e85e6b33bf104d"
+  },
+  {
+    "family": "family-12",
+    "path": "corpus/family-12/runbook-v3.md",
+    "sourceId": "family-12-runbook",
+    "version": "v3",
+    "title": "PAYMENT-SERVICE-12 Runbook",
+    "serviceId": "PAYMENT-SERVICE-12",
+    "sha256": "06b259b188e426847cf9ca9e2162b8e52de8eb5b24c804f92c5a98a7d22e254d"
+  },
+  {
+    "family": "family-12",
+    "path": "corpus/family-12/runbook-v4.md",
+    "sourceId": "family-12-runbook",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-12 Runbook",
+    "serviceId": "PAYMENT-SERVICE-12",
+    "sha256": "45d217aa2c498a97600f455de8bdb33f845645d17818f80150d4221d7de182e7"
+  },
+  {
+    "family": "family-12",
+    "path": "corpus/family-12/change-notes.md",
+    "sourceId": "family-12-changes",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-12 change notes",
+    "serviceId": "PAYMENT-SERVICE-12",
+    "sha256": "a80806dad87786cd1d516145465c298f7653bdf4b815bcdcdd651f7a16c27a16"
+  },
+  {
+    "family": "family-12",
+    "path": "corpus/family-12/control-procedure.docx",
+    "sourceId": "family-12-procedure",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-12 Procedure",
+    "serviceId": "PAYMENT-SERVICE-12",
+    "sha256": "5c5ff3070892b183a8bd66e2f826b161b7e6aa3ac8394e224bd6c2e5fa6df673"
+  },
+  {
+    "family": "family-12",
+    "path": "corpus/family-12/control-matrix.pdf",
+    "sourceId": "family-12-matrix",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-12 Control Matrix",
+    "serviceId": "PAYMENT-SERVICE-12",
+    "sha256": "3cb920ea6614a32ab76fcd1a00abe138335c5f8e72a212943576fb60d7eab4f5"
+  },
+  {
+    "family": "family-13",
+    "path": "corpus/family-13/runbook-v3.md",
+    "sourceId": "family-13-runbook",
+    "version": "v3",
+    "title": "PAYMENT-SERVICE-13 Runbook",
+    "serviceId": "PAYMENT-SERVICE-13",
+    "sha256": "d7d942495fd7c9b8becc5609a7b36f95553fa1b0a433f043c14a4d7077609899"
+  },
+  {
+    "family": "family-13",
+    "path": "corpus/family-13/runbook-v4.md",
+    "sourceId": "family-13-runbook",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-13 Runbook",
+    "serviceId": "PAYMENT-SERVICE-13",
+    "sha256": "223abb75bc4c28bcac54a993e2877331fe5703eec7cccdccf94e36c62ef52429"
+  },
+  {
+    "family": "family-13",
+    "path": "corpus/family-13/change-notes.md",
+    "sourceId": "family-13-changes",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-13 change notes",
+    "serviceId": "PAYMENT-SERVICE-13",
+    "sha256": "8677af5229eaff459e5d36fc787bc1ec09139f8450cbee919c69a8669a850348"
+  },
+  {
+    "family": "family-13",
+    "path": "corpus/family-13/control-procedure.docx",
+    "sourceId": "family-13-procedure",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-13 Procedure",
+    "serviceId": "PAYMENT-SERVICE-13",
+    "sha256": "c0ed5cc357e7c09fe24ef7188c42ca1130e13e7b246fee4ba60ab3f33f83b393"
+  },
+  {
+    "family": "family-13",
+    "path": "corpus/family-13/control-matrix.pdf",
+    "sourceId": "family-13-matrix",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-13 Control Matrix",
+    "serviceId": "PAYMENT-SERVICE-13",
+    "sha256": "1e16678c32eadfadcc1c356fa5f300a7c7c6fbc25763002b2bd5bec92b1c851c"
+  },
+  {
+    "family": "family-14",
+    "path": "corpus/family-14/runbook-v3.md",
+    "sourceId": "family-14-runbook",
+    "version": "v3",
+    "title": "PAYMENT-SERVICE-14 Runbook",
+    "serviceId": "PAYMENT-SERVICE-14",
+    "sha256": "4cfc54623acb5fec855d00347b101eeac9e3cc07578af47c434632a5dbef4b3f"
+  },
+  {
+    "family": "family-14",
+    "path": "corpus/family-14/runbook-v4.md",
+    "sourceId": "family-14-runbook",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-14 Runbook",
+    "serviceId": "PAYMENT-SERVICE-14",
+    "sha256": "a8be8285a0b96d31864216259d5b13fca1c2ba80829e146a12106d3658cad23d"
+  },
+  {
+    "family": "family-14",
+    "path": "corpus/family-14/change-notes.md",
+    "sourceId": "family-14-changes",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-14 change notes",
+    "serviceId": "PAYMENT-SERVICE-14",
+    "sha256": "e3c4382be13b034490028162240f1d8911dfcc3ad91339b94542e69a791e99d7"
+  },
+  {
+    "family": "family-14",
+    "path": "corpus/family-14/control-procedure.docx",
+    "sourceId": "family-14-procedure",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-14 Procedure",
+    "serviceId": "PAYMENT-SERVICE-14",
+    "sha256": "67fd9cbe3b6e8d1569b0a945bdb9778a592adaa355bc589fe30120b7ffcf1bad"
+  },
+  {
+    "family": "family-14",
+    "path": "corpus/family-14/control-matrix.pdf",
+    "sourceId": "family-14-matrix",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-14 Control Matrix",
+    "serviceId": "PAYMENT-SERVICE-14",
+    "sha256": "67bb15a6dae30c098e21db70d0001a1dc72a43407bd78ad4098b547111f969a2"
+  },
+  {
+    "family": "family-15",
+    "path": "corpus/family-15/runbook-v3.md",
+    "sourceId": "family-15-runbook",
+    "version": "v3",
+    "title": "PAYMENT-SERVICE-15 Runbook",
+    "serviceId": "PAYMENT-SERVICE-15",
+    "sha256": "4ce16c979b3897353911ebdc655c3ca25d285ddcc87856ffc420f2b1f0651c55"
+  },
+  {
+    "family": "family-15",
+    "path": "corpus/family-15/runbook-v4.md",
+    "sourceId": "family-15-runbook",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-15 Runbook",
+    "serviceId": "PAYMENT-SERVICE-15",
+    "sha256": "227fad82106f1a1dbcd0a518050d7ff333c543534190d45ea3499dfae621f9f1"
+  },
+  {
+    "family": "family-15",
+    "path": "corpus/family-15/change-notes.md",
+    "sourceId": "family-15-changes",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-15 change notes",
+    "serviceId": "PAYMENT-SERVICE-15",
+    "sha256": "9eb9f3cfce6a8c9d64100abb26ea823ccdf4ad00374b3b5a7595ad19092e406f"
+  },
+  {
+    "family": "family-15",
+    "path": "corpus/family-15/control-procedure.docx",
+    "sourceId": "family-15-procedure",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-15 Procedure",
+    "serviceId": "PAYMENT-SERVICE-15",
+    "sha256": "aef617170807d18e54db020371a62c5d91e55d5e6cf053af131f5ad723dd8a50"
+  },
+  {
+    "family": "family-15",
+    "path": "corpus/family-15/control-matrix.pdf",
+    "sourceId": "family-15-matrix",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-15 Control Matrix",
+    "serviceId": "PAYMENT-SERVICE-15",
+    "sha256": "843d99322d6c18251fb0849a95f09f53c190ef921a4c9cc38affa00ee81508e1"
+  },
+  {
+    "family": "family-16",
+    "path": "corpus/family-16/runbook-v3.md",
+    "sourceId": "family-16-runbook",
+    "version": "v3",
+    "title": "PAYMENT-SERVICE-16 Runbook",
+    "serviceId": "PAYMENT-SERVICE-16",
+    "sha256": "c8fdd152a953f0098fd0eab388c9c1bf04fc9bb0e551e07ccbc7ad64aa738869"
+  },
+  {
+    "family": "family-16",
+    "path": "corpus/family-16/runbook-v4.md",
+    "sourceId": "family-16-runbook",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-16 Runbook",
+    "serviceId": "PAYMENT-SERVICE-16",
+    "sha256": "114f7ee9e881844ae259032cad05317d5120454b2d306a38089764e2807b2925"
+  },
+  {
+    "family": "family-16",
+    "path": "corpus/family-16/change-notes.md",
+    "sourceId": "family-16-changes",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-16 change notes",
+    "serviceId": "PAYMENT-SERVICE-16",
+    "sha256": "19ba764e76c3394268d76045c61258ebf74b0d3f0ec683adb1ced585b6d258ea"
+  },
+  {
+    "family": "family-16",
+    "path": "corpus/family-16/control-procedure.docx",
+    "sourceId": "family-16-procedure",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-16 Procedure",
+    "serviceId": "PAYMENT-SERVICE-16",
+    "sha256": "d845bf7ce4af9e7af3f0866ca325ea048e99b1fccecdd53057a0a1ac35b99029"
+  },
+  {
+    "family": "family-16",
+    "path": "corpus/family-16/control-matrix.pdf",
+    "sourceId": "family-16-matrix",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-16 Control Matrix",
+    "serviceId": "PAYMENT-SERVICE-16",
+    "sha256": "8d9cc8db7fb06500f82282f788eea31d741aef897f1f3424e854bbec57ff9d96"
+  },
+  {
+    "family": "family-17",
+    "path": "corpus/family-17/runbook-v3.md",
+    "sourceId": "family-17-runbook",
+    "version": "v3",
+    "title": "PAYMENT-SERVICE-17 Runbook",
+    "serviceId": "PAYMENT-SERVICE-17",
+    "sha256": "f0a61395dae5d76cb2d5f30cea66a416f22723993e8a35b2fa41229253f00c98"
+  },
+  {
+    "family": "family-17",
+    "path": "corpus/family-17/runbook-v4.md",
+    "sourceId": "family-17-runbook",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-17 Runbook",
+    "serviceId": "PAYMENT-SERVICE-17",
+    "sha256": "f4eb0e3ac9a819f94154304b67706aa9e106b68f2cfbc96aab2c5df55a094ce1"
+  },
+  {
+    "family": "family-17",
+    "path": "corpus/family-17/change-notes.md",
+    "sourceId": "family-17-changes",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-17 change notes",
+    "serviceId": "PAYMENT-SERVICE-17",
+    "sha256": "b465afbd906cfea05e9126e94d68d710e2fcaad07d00f9f5c43010ffa9d3bfb9"
+  },
+  {
+    "family": "family-17",
+    "path": "corpus/family-17/control-procedure.docx",
+    "sourceId": "family-17-procedure",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-17 Procedure",
+    "serviceId": "PAYMENT-SERVICE-17",
+    "sha256": "c0727cd4c6a5e040417ffa2ba435cafeb642668fd285e151338e4f7ba9055076"
+  },
+  {
+    "family": "family-17",
+    "path": "corpus/family-17/control-matrix.pdf",
+    "sourceId": "family-17-matrix",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-17 Control Matrix",
+    "serviceId": "PAYMENT-SERVICE-17",
+    "sha256": "52fd31b48ed0200b4401de9bde74c68e5cf892e006dee91eaaddad47e065e55f"
+  },
+  {
+    "family": "family-18",
+    "path": "corpus/family-18/runbook-v3.md",
+    "sourceId": "family-18-runbook",
+    "version": "v3",
+    "title": "PAYMENT-SERVICE-18 Runbook",
+    "serviceId": "PAYMENT-SERVICE-18",
+    "sha256": "c87770abb8dc0fa03c232e394abbbcc3b8ef833b7867d4b0d38182ac360aaee6"
+  },
+  {
+    "family": "family-18",
+    "path": "corpus/family-18/runbook-v4.md",
+    "sourceId": "family-18-runbook",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-18 Runbook",
+    "serviceId": "PAYMENT-SERVICE-18",
+    "sha256": "2ed42ef359efd1d36d588ad75645c1106938d2ed999c0eaee5b5eed6b454397b"
+  },
+  {
+    "family": "family-18",
+    "path": "corpus/family-18/change-notes.md",
+    "sourceId": "family-18-changes",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-18 change notes",
+    "serviceId": "PAYMENT-SERVICE-18",
+    "sha256": "57ef5e44450a1ec9eab43fb85d34a312aeb79bd06d1ac70a12e47841fc0dda9d"
+  },
+  {
+    "family": "family-18",
+    "path": "corpus/family-18/control-procedure.docx",
+    "sourceId": "family-18-procedure",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-18 Procedure",
+    "serviceId": "PAYMENT-SERVICE-18",
+    "sha256": "4315de818283b2ab6a206b0858c3f9b7c0f5fdaebadd853f99e320569af75619"
+  },
+  {
+    "family": "family-18",
+    "path": "corpus/family-18/control-matrix.pdf",
+    "sourceId": "family-18-matrix",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-18 Control Matrix",
+    "serviceId": "PAYMENT-SERVICE-18",
+    "sha256": "612efcce5fa01603caa2a1f12d4737cbd25cafc2febe223f15f265c1a513b0b3"
+  },
+  {
+    "family": "family-19",
+    "path": "corpus/family-19/runbook-v3.md",
+    "sourceId": "family-19-runbook",
+    "version": "v3",
+    "title": "PAYMENT-SERVICE-19 Runbook",
+    "serviceId": "PAYMENT-SERVICE-19",
+    "sha256": "fcab47830e5a6a9c780bede59bf0ca27bd1693370bb062c16a2a5cbf6f06e034"
+  },
+  {
+    "family": "family-19",
+    "path": "corpus/family-19/runbook-v4.md",
+    "sourceId": "family-19-runbook",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-19 Runbook",
+    "serviceId": "PAYMENT-SERVICE-19",
+    "sha256": "6d7b424fd1d98fba36fe0c0c2ab664bc9eda987f0d5376e9067761849e653de0"
+  },
+  {
+    "family": "family-19",
+    "path": "corpus/family-19/change-notes.md",
+    "sourceId": "family-19-changes",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-19 change notes",
+    "serviceId": "PAYMENT-SERVICE-19",
+    "sha256": "5e8e8a3bc6a782fefcfec6f48199e83ac3b14f7670b37b8b04932e67afa48324"
+  },
+  {
+    "family": "family-19",
+    "path": "corpus/family-19/control-procedure.docx",
+    "sourceId": "family-19-procedure",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-19 Procedure",
+    "serviceId": "PAYMENT-SERVICE-19",
+    "sha256": "eebc39e9c47f789638f63b3dd2f5b2fd938a6b55d1447da1728d5c6c28d3321e"
+  },
+  {
+    "family": "family-19",
+    "path": "corpus/family-19/control-matrix.pdf",
+    "sourceId": "family-19-matrix",
+    "version": "v4",
+    "title": "PAYMENT-SERVICE-19 Control Matrix",
+    "serviceId": "PAYMENT-SERVICE-19",
+    "sha256": "3d8b9d95e27dab6525544e836c05658e548c186284fee512e4e41ecf2c884bb0"
+  }
+]

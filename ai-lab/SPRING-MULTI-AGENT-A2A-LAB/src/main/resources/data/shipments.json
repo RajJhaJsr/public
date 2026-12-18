@@ -1,0 +1,56 @@
+[
+  {
+    "trackingId": "TRK-1",
+    "state": "IN_TRANSIT",
+    "reason": "Weather delay at sorting hub",
+    "eta": "2026-10-25",
+    "sourceVersion": 7,
+    "demoDelayMs": 120,
+    "demoFailure": false
+  },
+  {
+    "trackingId": "TRK-2",
+    "state": "IN_TRANSIT",
+    "reason": "Weather delay at sorting hub",
+    "eta": "2026-10-25",
+    "sourceVersion": 7,
+    "demoDelayMs": 10000,
+    "demoFailure": false
+  },
+  {
+    "trackingId": "TRK-3",
+    "state": "IN_TRANSIT",
+    "reason": "Weather delay at sorting hub",
+    "eta": "2026-10-25",
+    "sourceVersion": 7,
+    "demoDelayMs": 120,
+    "demoFailure": false
+  },
+  {
+    "trackingId": "TRK-4",
+    "state": "DELIVERED",
+    "reason": "Delivered to reception",
+    "eta": "2026-10-25",
+    "sourceVersion": 8,
+    "demoDelayMs": 120,
+    "demoFailure": false
+  },
+  {
+    "trackingId": "TRK-5",
+    "state": "IN_TRANSIT",
+    "reason": "Weather delay at sorting hub",
+    "eta": "2026-10-25",
+    "sourceVersion": 7,
+    "demoDelayMs": 120,
+    "demoFailure": false
+  },
+  {
+    "trackingId": "TRK-6",
+    "state": "IN_TRANSIT",
+    "reason": "Weather delay at sorting hub",
+    "eta": "2026-10-25",
+    "sourceVersion": 7,
+    "demoDelayMs": 120,
+    "demoFailure": true
+  }
+]

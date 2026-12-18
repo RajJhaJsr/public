@@ -1,0 +1,19 @@
+server:
+  address: 127.0.0.1
+  port: 8080
+spring:
+  application:
+    name: spring-rag-chunking-lab
+  ai:
+    model:
+      chat: none
+      embedding: none
+    ollama:
+      init:
+        pull-model-strategy: never
+lab:
+  # CHARACTER budgets for learning, not model token counts.
+  max-child-characters: 1800
+  max-parent-characters: 10000
+  max-context-characters: 22000
+  vector-min-score: 0.15

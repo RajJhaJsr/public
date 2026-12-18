@@ -1,0 +1,4 @@
+**/*
+!payment-app/target/*-exec.jar
+!review-app/target/*-exec.jar
+!policy-mcp/target/*-exec.jar

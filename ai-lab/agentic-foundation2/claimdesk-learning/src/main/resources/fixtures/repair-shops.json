@@ -1,0 +1,5 @@
+[
+  { "shopId": "RS-01", "name": "AquaDry Restorations", "approvedNetwork": false, "registeredOn": "2022-05-03", "note": "Drying and water-damage repairs; not on the approved network" },
+  { "shopId": "RS-02", "name": "FlowFix Plumbing",     "approvedNetwork": true,  "registeredOn": "2019-02-11", "note": "Emergency plumbing" },
+  { "shopId": "RS-03", "name": "Northgate Motors",     "approvedNetwork": true,  "registeredOn": "2017-09-30", "note": "Body shop" }
+]

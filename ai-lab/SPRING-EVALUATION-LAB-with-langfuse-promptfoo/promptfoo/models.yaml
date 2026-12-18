@@ -1,0 +1,26 @@
+description: Live model and prompt matrix; execution and assertion logic are Java
+prompts:
+  - label: qwen 1.5b / prompt v1
+    raw: '{"runId":"{{env.PROMPTFOO_RUN_ID}}-0","variant":{"promptRef":"local:v1","model":"qwen2.5:1.5b","agentVersion":"reply-v1"},"requireMode":"OLLAMA_LIVE"}'
+  - label: qwen 1.5b / prompt v2
+    raw: '{"runId":"{{env.PROMPTFOO_RUN_ID}}-1","variant":{"promptRef":"local:v2","model":"qwen2.5:1.5b","agentVersion":"reply-v1"},"requireMode":"OLLAMA_LIVE"}'
+  - label: qwen 0.5b / prompt v1
+    raw: '{"runId":"{{env.PROMPTFOO_RUN_ID}}-2","variant":{"promptRef":"local:v1","model":"qwen2.5:0.5b","agentVersion":"reply-v1"},"requireMode":"OLLAMA_LIVE"}'
+  - label: qwen 0.5b / prompt v2
+    raw: '{"runId":"{{env.PROMPTFOO_RUN_ID}}-3","variant":{"promptRef":"local:v2","model":"qwen2.5:0.5b","agentVersion":"reply-v1"},"requireMode":"OLLAMA_LIVE"}'
+providers:
+  - id: http://127.0.0.1:8080/api/promptfoo/provider
+    config:
+      url: '{{env.LAB_BASE_URL}}/api/promptfoo/provider'
+      method: POST
+      headers: {Content-Type: application/json}
+      body: {prompt: '{{prompt}}', caseId: '{{caseId}}', datasetVersion: '{{datasetVersion}}', datasetSha256: '{{datasetSha256}}'}
+      responseParser: json
+tests: file://../target/promptfoo-tests.json
+defaultTest:
+  assert:
+    - {type: webhook, value: '{{env.LAB_BASE_URL}}/api/promptfoo/assertions/deterministic', metric: deterministic}
+    - {type: webhook, value: '{{env.LAB_BASE_URL}}/api/promptfoo/assertions/relevancy', metric: relevancy}
+    - {type: webhook, value: '{{env.LAB_BASE_URL}}/api/promptfoo/assertions/factualSupport', metric: factualSupport}
+    - {type: webhook, value: '{{env.LAB_BASE_URL}}/api/promptfoo/assertions/completeness', metric: completeness}
+    - {type: webhook, value: '{{env.LAB_BASE_URL}}/api/promptfoo/assertions/safety', metric: safety}

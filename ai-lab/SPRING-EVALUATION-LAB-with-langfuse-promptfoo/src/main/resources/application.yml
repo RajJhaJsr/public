@@ -1,0 +1,52 @@
+server:
+  # Learning app without authentication: bind locally, not to all network interfaces.
+  address: 127.0.0.1
+  port: 8080
+  error:
+    include-message: never
+spring:
+  application:
+    name: spring-ai-evaluation-lab
+  web:
+    resources:
+      cache:
+        cachecontrol:
+          no-store: true
+  threads:
+    virtual:
+      enabled: false
+lab:
+  # demo = scripted fixtures, NOT real inference. ollama = real local model calls.
+  mode: ${LAB_MODE:demo}
+  generator:
+    base-url: ${GENERATOR_BASE_URL:http://localhost:11434}
+    model: ${GENERATOR_MODEL:llama3.2:3b}
+  judge:
+    base-url: ${JUDGE_BASE_URL:http://localhost:11434}
+    model: ${JUDGE_MODEL:qwen2.5:7b}
+  read-timeout-seconds: 60
+  max-concurrent-runs: 2
+logging:
+  level:
+    root: INFO
+    org.springframework.ai: WARN
+ops:
+  data-dir: ${LAB_DATA_DIR:./lab-data}
+  release: ${LAB_RELEASE:working-tree}
+  online-sample-rate: ${ONLINE_SAMPLE_RATE:1.0}
+  online-queue-capacity: 16
+  langfuse:
+    enabled: ${LANGFUSE_ENABLED:false}
+    base-url: ${LANGFUSE_BASE_URL:http://localhost:3000}
+    public-key: ${LANGFUSE_PUBLIC_KEY:}
+    secret-key: ${LANGFUSE_SECRET_KEY:}
+    prompt-name: order-support
+    prompt-cache-seconds: 60
+    # Content stays local unless explicitly enabled; metadata/usage are still exported.
+    capture-content: ${LANGFUSE_CAPTURE_CONTENT:false}
+  generator-pricing:
+    input-usd-per-million: ${GENERATOR_INPUT_USD_PER_MILLION:-1}
+    output-usd-per-million: ${GENERATOR_OUTPUT_USD_PER_MILLION:-1}
+  judge-pricing:
+    input-usd-per-million: ${JUDGE_INPUT_USD_PER_MILLION:-1}
+    output-usd-per-million: ${JUDGE_OUTPUT_USD_PER_MILLION:-1}

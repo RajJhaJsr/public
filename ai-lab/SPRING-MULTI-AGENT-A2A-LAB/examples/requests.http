@@ -1,0 +1,47 @@
+### Start the three processes with python3 scripts/lab.py first.
+@base = http://127.0.0.1:8080
+@runId = REPLACE_WITH_RUN_ID
+
+### Full investigation. Use a fresh request ID if you change the body.
+POST {{base}}/api/investigations
+Content-Type: application/json
+X-Request-Id: http-example-1
+
+{
+  "orderId": "ORD-1001",
+  "objective": "DELIVERY_AND_REFUND",
+  "question": "Why is the order late, and is a refund review appropriate?"
+}
+
+### Poll the coordinator (copy runId from the start response).
+GET {{base}}/api/investigations/{{runId}}
+
+### Slow delivery, suitable for the cancellation exercise.
+POST {{base}}/api/investigations
+Content-Type: application/json
+X-Request-Id: http-slow-1
+
+{
+  "orderId": "ORD-1002",
+  "objective": "DELIVERY_AND_REFUND",
+  "question": "Investigate this delayed order."
+}
+
+### Cancel the run identified above.
+POST {{base}}/api/investigations/{{runId}}/cancel
+
+### Discover the independent specialist, not the coordinator REST API.
+GET http://127.0.0.1:8081/.well-known/agent-card.json
+
+### For a raw SendMessage request, run scripts/make-a2a-request.py.
+### Replace the remote task ID; it differs from the coordinator runId.
+POST http://127.0.0.1:8081/a2a
+Content-Type: application/json
+A2A-Version: 1.0
+
+{
+  "jsonrpc": "2.0",
+  "id": "poll-1",
+  "method": "GetTask",
+  "params": {"id": "REPLACE_WITH_REMOTE_TASK_ID", "historyLength": 0}
+}

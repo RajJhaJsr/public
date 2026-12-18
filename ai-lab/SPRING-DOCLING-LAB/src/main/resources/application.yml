@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: claimdesk-docling
+  servlet:
+    multipart:
+      max-file-size: 20MB
+      max-request-size: 20MB
+
+docling:
+  base-url: ${DOCLING_URL:http://localhost:5001}
+  # How long to wait for one conversion. Keep it at or above DOCLING_SERVE_MAX_SYNC_WAIT in docker-compose.yml.
+  read-timeout: 300s
+
+claimdesk:
+  # mock = the no-API-key models in com.learn.docling.mock. provider = whatever Spring AI model starter is
+  # on the classpath (see pom.xml and README "Switch to a real model").
+  chat-model: mock
+  embedding-model: mock
+  demo: false
+  samples-dir: samples

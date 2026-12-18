@@ -1,0 +1,1 @@
+Build checkpoint: application compiles; 43 automated tests passed, 5 real-service tests explicitly skipped; packaged HTTP E2E passed 6 checks. Remaining: production service configuration, golden corpus/evaluation CLI, further fault tests, NFR docs and final packaging.

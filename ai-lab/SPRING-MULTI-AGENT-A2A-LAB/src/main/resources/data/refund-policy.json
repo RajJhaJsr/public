@@ -1,0 +1,6 @@
+{
+  "version": "refund-v1",
+  "minimumDaysLate": 3,
+  "maximumPaidMinor": 20000,
+  "currency": "USD"
+}

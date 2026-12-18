@@ -1,0 +1,17 @@
+[
+  {
+    "eventId": "WX-2611-A", "kind": "STORM", "region": "South West",
+    "from": "2026-11-22", "to": "2026-11-22",
+    "detail": "Storm Corran: gusts up to 52 mph inland, 61 mph on the coast"
+  },
+  {
+    "eventId": "WX-2611-B", "kind": "COLD_SNAP", "region": "National",
+    "from": "2026-11-25", "to": "2026-12-04",
+    "detail": "Ten nights below -6 C; Met Office warning for frozen and burst pipes"
+  },
+  {
+    "eventId": "WX-2609-C", "kind": "HEAVY_RAIN", "region": "North West",
+    "from": "2026-09-03", "to": "2026-09-04",
+    "detail": "45 mm of rain in 24 hours; local surface flooding"
+  }
+]

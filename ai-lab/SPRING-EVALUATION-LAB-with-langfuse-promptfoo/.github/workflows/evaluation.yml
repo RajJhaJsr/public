@@ -1,0 +1,64 @@
+name: Evaluation lab quality gate
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    # When this project is a subdirectory, copy this workflow to the repository root
+    # and set the repository variable EVALUATION_LAB_DIR to SPRING-EVALUATION-LAB.
+    defaults:
+      run:
+        working-directory: ${{ vars.EVALUATION_LAB_DIR || '.' }}
+    env:
+      LANGFUSE_ENABLED: 'false'
+      LAB_MODE: demo
+      LAB_RELEASE: ${{ github.sha }}
+      PROMPTFOO_DISABLE_TELEMETRY: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: maven
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: ${{ vars.EVALUATION_LAB_DIR || '.' }}/package-lock.json
+      - run: bash mvnw -B verify
+      - run: npm ci --no-audit --no-fund
+      - name: Start scripted application
+        run: |
+          java -jar target/spring-evaluation-lab-1.0.0.jar > target/ci-app.log 2>&1 &
+          echo $! > target/ci-app.pid
+          for attempt in $(seq 1 60); do
+            if curl --fail --silent http://127.0.0.1:8080/api/ops/status > /dev/null; then exit 0; fi
+            sleep 1
+          done
+          cat target/ci-app.log
+          exit 1
+      - run: sh lab promptfoo demo
+      - name: Gate against the frozen demo baseline
+        run: sh lab ci
+      - name: Verify the intentionally broken implementation is blocked
+        run: sh lab experiments --candidate-agent omit-refund-v0 --expect-regression
+      - run: sh lab smoke
+      - name: Preserve case results and logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: evaluation-evidence
+          path: |
+            ${{ vars.EVALUATION_LAB_DIR || '.' }}/reports/local-*.json
+            ${{ vars.EVALUATION_LAB_DIR || '.' }}/target/surefire-reports/
+            ${{ vars.EVALUATION_LAB_DIR || '.' }}/target/failsafe-reports/
+            ${{ vars.EVALUATION_LAB_DIR || '.' }}/target/ci-app.log
+      - name: Stop lab
+        if: always()
+        run: if [ -f target/ci-app.pid ]; then kill "$(cat target/ci-app.pid)" || true; fi
